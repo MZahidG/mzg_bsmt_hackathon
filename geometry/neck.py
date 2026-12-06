@@ -9,6 +9,7 @@ where hair, the jaw or clothing hide an edge do not constrain it, and rings with
 no measurement keep the head-proportional prior.
 """
 
+import cv2
 import numpy as np
 from scipy.optimize import least_squares
 
@@ -92,17 +93,38 @@ def segment_necks(observations, classify):
         if (labels == BODY_SKIN).sum() < 0.02 * labels.size:
             masks.append(None)
             continue
-        masks.append({"labels": labels, "offset": np.array([x0, y0]), "ratio": ratio})
+        # Texture may come from neck skin, a beard running down the throat or the short
+        # hair of the nape, but never from within a few pixels of the collar or the
+        # background: the label edge there is where the photo mixes shirt and skin.
+        usable = np.isin(labels, (HAIR, BODY_SKIN, FACE_SKIN)).astype(np.uint8)
+        k = max(3, int(round(0.018 * max(labels.shape))) | 1)
+        usable = cv2.erode(usable, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))).astype(bool)
+        masks.append({"labels": labels, "offset": np.array([x0, y0]), "ratio": ratio, "usable": usable})
     return masks
 
 
-def _label_at(mask, xy):
+def _label_at(mask, xy, key="labels"):
     p = np.rint((np.asarray(xy) - mask["offset"]) * mask["ratio"]).astype(int)
-    hh, ww = mask["labels"].shape
+    hh, ww = mask[key].shape
     inside = (p[..., 0] >= 0) & (p[..., 0] < ww) & (p[..., 1] >= 0) & (p[..., 1] < hh)
     out = np.full(p.shape[:-1], -1)
-    out[inside] = mask["labels"][p[inside][:, 1], p[inside][:, 0]]
+    out[inside] = mask[key][p[inside][:, 1], p[inside][:, 0]]
     return out
+
+
+def _head_occlusion(cam, head, image_shape):
+    """Depth buffer of the head below the eyes as seen by one camera (None without a head)."""
+    if head is None:
+        return None
+    from texture.atlas import source_depth_buffer
+
+    vertices, faces = head
+    eye = vertices[[33, 263], 1].mean()
+    low = faces[(vertices[faces, 1] < eye).any(axis=1)]
+    xy, depth = cam.project(vertices)
+    if (depth[np.unique(low)] <= 1).any():
+        return None
+    return source_depth_buffer(xy, depth, low, image_shape)
 
 
 def _edges(mask, row_px, centre_px, expected_px):
@@ -231,8 +253,13 @@ def neck_mesh(shape, start):
     return vertices, np.vstack([faces, cap]), uv
 
 
-def neck_texture(atlas, shape, cameras, observations, masks, detail=None):
-    """Bake visible neck skin into its UV strip; unseen texels take the observed skin colour."""
+def neck_texture(atlas, shape, cameras, observations, masks, detail=None, head=None, head_uv=None):
+    """Bake visible neck skin into its UV strip; unseen texels take the observed skin colour.
+
+    `head` (vertices, faces) hides neck texels behind the jaw and chin in each photo;
+    with `head_uv` the unseen texels just below where the neck leaves the head take
+    the head's own colour there (beard, nape hair) and fade into the neck skin.
+    """
     import cv2
 
     size = atlas.shape[0]
@@ -260,7 +287,15 @@ def neck_texture(atlas, shape, cameras, observations, masks, detail=None):
         xy, depth = cam.project(points)
         h, w = obs.rgb.shape[:2]
         ok = (facing > 0.25) & (depth > 1) & (xy[:, 0] >= 0) & (xy[:, 0] < w - 1) & (xy[:, 1] >= 0) & (xy[:, 1] < h - 1)
-        ok &= _label_at(mask, xy) == BODY_SKIN
+        ok &= _label_at(mask, xy, "usable") == 1
+        occluder = _head_occlusion(cam, head, obs.rgb.shape) if ok.any() else None
+        if occluder is not None:
+            buffer, scale = occluder
+            q = np.rint(xy[ok] * scale).astype(int)
+            q[:, 0] = q[:, 0].clip(0, buffer.shape[1] - 1)
+            q[:, 1] = q[:, 1].clip(0, buffer.shape[0] - 1)
+            hidden = depth[ok] > buffer[q[:, 1], q[:, 0]] + 3.0
+            ok[np.flatnonzero(ok)[hidden]] = False
         if not ok.any():
             continue
         px = np.rint(xy[ok]).astype(int)
@@ -284,10 +319,23 @@ def neck_texture(atlas, shape, cameras, observations, masks, detail=None):
     image = image.astype(np.float32)
     # Unseen skin: the observed colour field, smoothed (no smeared streaks), plus the
     # person's own skin micro-texture so the neck never reads as flat plastic.
-    low = cv2.GaussianBlur(image, (0, 0), sigmaX=max(2.0, cols / 120), sigmaY=max(1.5, rows / 60))
-    seen_img = (~hole.astype(bool)).astype(np.float32)
-    feather = np.clip(cv2.distanceTransform(seen_img.astype(np.uint8), cv2.DIST_L2, 5) / 10.0, 0, 1)
+    # The strip wraps around the neck: pad it with its own other end so blurs and the
+    # inpainting see across the seam at the back, then cut the pad off again.
+    pad = cols // 8
+    wrap = lambda a: np.concatenate([a[:, -pad:], a, a[:, :pad]], axis=1)  # noqa: E731
+    low = cv2.GaussianBlur(wrap(image), (0, 0), sigmaX=max(4.0, cols / 30), sigmaY=max(4.0, rows / 10))[:, pad:-pad]
+    seen_img = (~hole.astype(bool)).astype(np.uint8)
+    feather = np.clip(cv2.distanceTransform(wrap(seen_img), cv2.DIST_L2, 5)[:, pad:-pad] / 14.0, 0, 1)
     image = feather[..., None] * image + (1 - feather[..., None]) * low
+    if head is not None and head_uv is not None:
+        image = _head_fade(image, atlas, points.reshape(rows, cols, 3), head, head_uv, feather, float(np.ptp(shape["y"])))
+    # Both ends of the strip meet at the back of the neck: blend them into each other.
+    m = max(4, cols // 40)
+    ramp = np.linspace(0, 1, 2 * m)[None, :, None]
+    joined = np.concatenate([image[:, -m:], image[:, :m]], axis=1)
+    mean = 0.5 * (joined[:, :1] + joined[:, -1:])
+    blend = joined * (1 - np.sin(np.pi * ramp)) + mean * np.sin(np.pi * ramp)
+    image[:, -m:], image[:, :m] = blend[:, :m], blend[:, m:]
     if detail is not None:
         circumference = float(np.mean(np.pi * (3 * (params["a"] + params["b"]) - np.sqrt(
             (3 * params["a"] + params["b"]) * (params["a"] + 3 * params["b"])))))
@@ -296,6 +344,38 @@ def neck_texture(atlas, shape, cameras, observations, masks, detail=None):
         image *= 1 + (1 - 0.5 * feather[..., None]) * grain
     atlas[r0 : r1 + 1, c0 : c1 + 1] = np.rint(image).clip(0, 255).astype(np.uint8)
     return float(seen.mean())
+
+
+def _head_fade(image, atlas, points, head, head_uv, feather, length, fade_mm=22.0):
+    """Unseen neck texels just below the head take the head colour there, fading out.
+
+    Without it the cranium's hair or beard stops in a hard line where the neck tube
+    leaves the head (the nape, under the jaw); with it the hairline and the beard
+    taper into the neck like the photographed fade.
+    """
+    from scipy.spatial import cKDTree
+
+    from .surface import normals
+
+    vertices, faces = head
+    vn = normals(vertices, faces)
+    rows, cols = points.shape[:2]
+    dist, idx = cKDTree(vertices).query(points.reshape(-1, 3))
+    outside = np.einsum("ij,ij->i", points.reshape(-1, 3) - vertices[idx], vn[idx]) > 0
+    outside = outside.reshape(rows, cols)
+    # First row (from the top) where the neck is outside the head, per column.
+    first = np.where(outside.any(axis=0), outside.argmax(axis=0), rows - 1)
+    row_mm = length / max(rows - 1, 1)
+    r = np.arange(rows)[:, None]
+    below = (r - first[None, :]) * row_mm
+    start = idx.reshape(rows, cols)[first, np.arange(cols)]
+    colour = atlas_colour(atlas, head_uv[start]).astype(np.float32)
+    weight = np.where(below >= 0, 1 - _smooth(below, 0.0, fade_mm), 1.0)
+    # Photographed texels too get a short blend right at the join, so the crease where
+    # the tube meets the head never shows as a colour step.
+    join = np.where(below >= 0, 1 - _smooth(below, 0.0, 0.35 * fade_mm), 1.0)
+    weight = np.maximum(weight * (1 - feather), 0.6 * join)[..., None]
+    return image * (1 - weight) + colour[None, :, :] * weight
 
 
 def skin_detail(atlas, uv, faces, vertices, centres=(205, 425), half_mm=9.0):
@@ -395,7 +475,8 @@ def add_neck(vertices, faces, uv, confidence, atlas, cameras, observations, clas
     shape, info = fit_neck(vertices, cameras, masks)
     nv, nf, nuv = neck_mesh(shape, len(vertices))
     detail = skin_detail(atlas, uv, faces, vertices) if atlas is not None else None
-    info["texture_seen_fraction"] = neck_texture(atlas, shape, cameras, observations, masks, detail)
+    info["texture_seen_fraction"] = neck_texture(atlas, shape, cameras, observations, masks, detail,
+                                                 head=(vertices, faces), head_uv=uv)
     info["skin_detail"] = detail is not None
     if atlas is not None:
         from scipy.spatial import cKDTree

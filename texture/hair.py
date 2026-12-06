@@ -126,14 +126,46 @@ def hair_exemplar(observations, masks, sources):
     return np.clip(detail, -48.0, 48.0), best[2]
 
 
+def synthesize_tile(patch, size=512, window=64, step=24, seed=7):
+    """Tileable, non-repeating hair detail built from random pieces of the exemplar.
+
+    Mirroring one small patch makes a kaleidoscope on the back of the head. Here
+    windows cut at random places of the (zero-mean) patch are scattered with jitter
+    over a wrap-around canvas and blended with a smooth window; dividing by the root
+    of the summed squared weights keeps the detail contrast of the photo.
+    """
+    rng = np.random.default_rng(seed)
+    data = np.asarray(patch, np.float32)
+    n = data.shape[0]
+    window = min(window, n)
+    ramp = np.sin(np.linspace(0, np.pi, window)) ** 2
+    w2d = np.outer(ramp, ramp).astype(np.float32)
+    out = np.zeros((size, size, data.shape[2]), np.float32)
+    weight2 = np.zeros((size, size), np.float32)
+    idx = np.arange(window)
+    for gy in range(0, size, step):
+        for gx in range(0, size, step):
+            y0, x0 = rng.integers(0, n - window + 1, 2)
+            piece = data[y0 : y0 + window, x0 : x0 + window]
+            if rng.random() < 0.5:
+                piece = piece[:, ::-1]  # left/right only: hair keeps falling downwards
+            oy, ox = (gy + rng.integers(-step // 2, step // 2 + 1)) % size, (gx + rng.integers(-step // 2, step // 2 + 1)) % size
+            rows, cols = (oy + idx) % size, (ox + idx) % size
+            out[np.ix_(rows, cols)] += piece * w2d[..., None]
+            weight2[np.ix_(rows, cols)] += w2d**2
+    out /= np.sqrt(np.maximum(weight2, 1e-6))[..., None]
+    # Scattered pieces read busier than one coherent photo patch: soften them a little.
+    return 0.7 * (out - out.mean(axis=(0, 1)))
+
+
 def sample_exemplar(patch, xyz, vn, scale):
     """Object-space triplanar sampling keeps the hair detail continuous around the UV pole."""
     if patch is None:
         return np.zeros_like(xyz)
+    patch = synthesize_tile(patch)
 
-    def mirror(x):
-        e = patch.shape[0] - 1
-        return (e - abs((x % (2 * e)) - e)).astype(np.float32)
+    def mirror(x):  # the synthesized tile wraps around seamlessly
+        return (x % patch.shape[0]).astype(np.float32)
 
     axes = ((2, 1), (0, 2), (0, 1))
     weight = np.maximum(abs(vn) ** 3, 1.0e-8)
@@ -146,6 +178,6 @@ def sample_exemplar(patch, xyz, vn, scale):
         for i, (a, b) in enumerate(axes):
             x = mirror(points[:, a] + 0.22 * points[:, b] + i * 37)
             y = mirror(-points[:, b] + i * 19)
-            sample = cv2.remap(patch, x[:, None], y[:, None], cv2.INTER_LINEAR)[:, 0]
+            sample = cv2.remap(patch, x[:, None], y[:, None], cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)[:, 0]
             colors[start:end] += sample * weight[start:end, i, None]
     return colors
