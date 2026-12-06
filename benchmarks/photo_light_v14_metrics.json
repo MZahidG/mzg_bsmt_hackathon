@@ -1,0 +1,123 @@
+{
+  "protocol": "Same 1.3 geometry, atlas, source cameras and UVs for both draws. Chrome/Metal uses the actual Three.js StudioRenderer material and fittedCamera() at native source dimensions. V2 re-lights the textured mesh with the original ambient/key pair. V3 enables photo_light and its neutral differential gain at rest. Both render the same face triangles and original shading normals. Exclude background and a three-pixel silhouette margin. RGB MAE is mean absolute 8-bit channel difference. Luma bias uses sRGB channel luma. These compare source-camera texture rendering, not novel views or surgical outcomes.",
+  "browser": "158.0.8127.108",
+  "rows": [
+    {
+      "subject": "173",
+      "slot": "front",
+      "pixels": 185581,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 13.842261151015707,
+      "v3_rgb_mae": 18.373014119621054,
+      "v2_mean_luma_bias": -1.5648829783220528,
+      "v3_mean_luma_bias": 10.893280852027983
+    },
+    {
+      "subject": "173",
+      "slot": "left45",
+      "pixels": 157613,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 25.812248989613696,
+      "v3_rgb_mae": 10.464435040256435,
+      "v2_mean_luma_bias": -20.059233525151285,
+      "v3_mean_luma_bias": -2.8958417681286424
+    },
+    {
+      "subject": "173",
+      "slot": "right45",
+      "pixels": 163646,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 18.047054821586528,
+      "v3_rgb_mae": 9.457475282011067,
+      "v2_mean_luma_bias": -10.863074921478855,
+      "v3_mean_luma_bias": 0.9480769319148927
+    },
+    {
+      "subject": "083",
+      "slot": "front",
+      "pixels": 183392,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 15.118165823300583,
+      "v3_rgb_mae": 16.67016736462667,
+      "v2_mean_luma_bias": -7.746629541092819,
+      "v3_mean_luma_bias": 10.694589512081428
+    },
+    {
+      "subject": "083",
+      "slot": "left45",
+      "pixels": 158516,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 34.8481457182041,
+      "v3_rgb_mae": 12.945971805161873,
+      "v2_mean_luma_bias": -28.833338875574977,
+      "v3_mean_luma_bias": -4.067004463904336
+    },
+    {
+      "subject": "083",
+      "slot": "right45",
+      "pixels": 154802,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 23.48949410645102,
+      "v3_rgb_mae": 9.942754830903315,
+      "v2_mean_luma_bias": -13.174121497139412,
+      "v3_mean_luma_bias": 5.124012362889792
+    },
+    {
+      "subject": "001",
+      "slot": "front",
+      "pixels": 189482,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 17.552221319175672,
+      "v3_rgb_mae": 17.947706554361307,
+      "v2_mean_luma_bias": -6.4870108200252865,
+      "v3_mean_luma_bias": 9.543476728132498
+    },
+    {
+      "subject": "001",
+      "slot": "left45",
+      "pixels": 176353,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 37.06165474928049,
+      "v3_rgb_mae": 19.604459994064396,
+      "v2_mean_luma_bias": -28.524072933263437,
+      "v3_mean_luma_bias": -6.672915799560009
+    },
+    {
+      "subject": "001",
+      "slot": "right45",
+      "pixels": 180382,
+      "image_size": [
+        1350,
+        1350
+      ],
+      "v2_rgb_mae": 19.947029082723837,
+      "v3_rgb_mae": 19.500912877483522,
+      "v2_mean_luma_bias": -4.98075930192572,
+      "v3_mean_luma_bias": 10.775331629545542
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "protocol": "Five-photo integration, not held out: three dense facial landmark photos plus two measured sparse full profiles. Eye/mouth and non-nasal silhouette fit the profile pose. Forty eligible nasal silhouette rows per side adjust depth locally. Residuals are in-sample, in pixels. Weights are fractional observed face atlas contributions. Three-photo-only quality benchmark is recorded separately in london_heldout_profiles.json.",
+  "rows": [
+    {
+      "subject": "001",
+      "engine": "fast",
+      "landmark_counts": [
+        0,
+        0
+      ],
+      "input_to_texture_s": 2.190796875045635,
+      "sparse_profile": {
+        "accepted": [
+          {
+            "profile_yaw_deg": 76.82175653010495,
+            "profile_pitch_deg": 3.809973306500415,
+            "eye_mouth_reprojection_median_px": 13.325978615694106,
+            "slot": "right90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 14.632885687503006,
+            "after_median_abs_contour_px": 7.314623908488102,
+            "face_atlas_share": 0.12177810233370104
+          },
+          {
+            "profile_yaw_deg": -66.86458901651555,
+            "profile_pitch_deg": 6.707863055898341,
+            "eye_mouth_reprojection_median_px": 4.348293475682185,
+            "slot": "left90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 7.946318267044887,
+            "after_median_abs_contour_px": 2.7370261713534774,
+            "face_atlas_share": 0.09691083218525276
+          }
+        ],
+        "excluded": [],
+        "max_profile_displacement_mm": 3.052505697199443
+      },
+      "quality": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 3975575.905938693,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      }
+    },
+    {
+      "subject": "083",
+      "engine": "fast",
+      "landmark_counts": [
+        0,
+        0
+      ],
+      "input_to_texture_s": 2.1606095420429483,
+      "sparse_profile": {
+        "accepted": [
+          {
+            "profile_yaw_deg": 81.73644483108772,
+            "profile_pitch_deg": -1.4456737401629247,
+            "eye_mouth_reprojection_median_px": 7.035395597258665,
+            "slot": "right90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 18.971605264447817,
+            "after_median_abs_contour_px": 7.7901001193354205,
+            "face_atlas_share": 0.07551998509544251
+          },
+          {
+            "profile_yaw_deg": -78.73409821847486,
+            "profile_pitch_deg": -4.280507822699768,
+            "eye_mouth_reprojection_median_px": 20.74227000260049,
+            "slot": "left90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 12.062719466231698,
+            "after_median_abs_contour_px": 1.7982570552483423,
+            "face_atlas_share": 0.08713705847391744
+          }
+        ],
+        "excluded": [],
+        "max_profile_displacement_mm": 3.986944745688021
+      },
+      "quality": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 4104820.3543304596,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      }
+    },
+    {
+      "subject": "173",
+      "engine": "fast",
+      "landmark_counts": [
+        0,
+        0
+      ],
+      "input_to_texture_s": 2.6587881670566276,
+      "sparse_profile": {
+        "accepted": [
+          {
+            "profile_yaw_deg": 81.43683396881258,
+            "profile_pitch_deg": 2.253518996180542,
+            "eye_mouth_reprojection_median_px": 3.766275076838363,
+            "slot": "right90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 17.69081116366948,
+            "after_median_abs_contour_px": 7.331273019837624,
+            "face_atlas_share": 0.08734442411532972
+          },
+          {
+            "profile_yaw_deg": -75.41333712694019,
+            "profile_pitch_deg": 2.2663344694977203,
+            "eye_mouth_reprojection_median_px": 9.354670175692188,
+            "slot": "left90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 14.989547140587206,
+            "after_median_abs_contour_px": 4.354507692230584,
+            "face_atlas_share": 0.10091277171736707
+          }
+        ],
+        "excluded": [],
+        "max_profile_displacement_mm": 4.37547026720047
+      },
+      "quality": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 4050218.644364662,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      }
+    }
+  ]
+}

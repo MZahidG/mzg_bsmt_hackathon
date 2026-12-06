@@ -1,0 +1,106 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0015/HSR0015-Body-009/source/HSR0015-Body-009-Photos.zip",
+    "files": [
+      {
+        "member": "HSR0015-Body-009_A05.jpg",
+        "offset": 34718982,
+        "compressed": 10348116,
+        "sha256": "cfd6b574e32ab2cc38a785b65c3f68fd214dedb1804c12134266cef652c3cec4",
+        "destination": "HSR0015-Body-009/A05.jpg"
+      },
+      {
+        "member": "HSR0015-Body-009_AB04.jpg",
+        "offset": 185639491,
+        "compressed": 12413749,
+        "sha256": "6c9114ed31d99caa1ada61b7588ef7ccb85b4c149b65e52d3dbaad73e7015ea1",
+        "destination": "HSR0015-Body-009/AB04.jpg"
+      },
+      {
+        "member": "HSR0015-Body-009_B03.jpg",
+        "offset": 215446278,
+        "compressed": 10054604,
+        "sha256": "3fef22523a35a062bcb6daf11ab847f8111dda56ae6348c468f82cd57d1ac2af",
+        "destination": "HSR0015-Body-009/B03.jpg"
+      },
+      {
+        "member": "HSR0015-Body-009_B04.jpg",
+        "offset": 225560761,
+        "compressed": 8884425,
+        "sha256": "6d01d2bc31eda11a0972212ed076aca3f55d905ee20158f287190163843d5fa5",
+        "destination": "HSR0015-Body-009/B04.jpg"
+      },
+      {
+        "member": "HSR0015-Body-009_B05.jpg",
+        "offset": 234530709,
+        "compressed": 10682586,
+        "sha256": "f1d729c494c7d93595f78b3a1434a362ac4ddaf228c1212c5ec11892f418fd15",
+        "destination": "HSR0015-Body-009/B05.jpg"
+      },
+      {
+        "member": "HSR0015-Body-009_B06.jpg",
+        "offset": 245283141,
+        "compressed": 9424739,
+        "sha256": "0bebc05da1c3650d0ed572aaa1a308dc08528795bf9c031fa3789472f100968a",
+        "destination": "HSR0015-Body-009/B06.jpg"
+      },
+      {
+        "member": "HSR0015-Body-009_F06.jpg",
+        "offset": 922826900,
+        "compressed": 9287648,
+        "sha256": "1fa90664132c70217a1aac9f408b80fdb069bd936a34e9fb5720b9c9fc4418d6",
+        "destination": "HSR0015-Body-009/F06.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0015/HSR0015-Body-009/scans/HSR0015-Body-009-Scan-LOD1.zip",
+    "files": [
+      {
+        "member": "HSR0015-Body-009_LOD1.obj",
+        "offset": 0,
+        "compressed": 3829736,
+        "sha256": "82b2f4d603fd305d507f83f492e90604458a8c5c15f86f7e5ea53028ffbaf6ea",
+        "destination": "HSR0015-Body-009/LOD1.obj"
+      }
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0023/HSR0023-Body-017/source/HSR0023-Body-017-Photos.zip",
+    "files": [
+      {
+        "member": "HSR0023-Body-017_A05.jpg",
+        "offset": 41210015,
+        "compressed": 11772764,
+        "sha256": "79ec032e2b41ec8c3cfa63bb83420001311fb6b2a52e2b30e94b2f9f06c2d57b",
+        "destination": "HSR0023-Body-017/A05.jpg"
+      },
+      {
+        "member": "HSR0023-Body-017_B04.jpg",
+        "offset": 266921800,
+        "compressed": 11291218,
+        "sha256": "b44f0de8a513d6abdea27cab33f0d232806ba2126af02fee9069e6159fee2b40",
+        "destination": "HSR0023-Body-017/B04.jpg"
+      },
+      {
+        "member": "HSR0023-Body-017_F06.jpg",
+        "offset": 1111420198,
+        "compressed": 11004177,
+        "sha256": "cbec3e9d674aa9fc45a483090ec018d3676fd484e7672a902e5c37c5bb41f83d",
+        "destination": "HSR0023-Body-017/F06.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0023/HSR0023-Body-017/scans/HSR0023-Body-017-Scan-LOD1.zip",
+    "files": [
+      {
+        "member": "HSR0023-Body-017_LOD1.obj",
+        "offset": 0,
+        "compressed": 3833620,
+        "sha256": "25c7f3f8967aec561c593e799bb3ad8f0a4c78e32fe1cdaf415eab26d6d5c172",
+        "destination": "HSR0023-Body-017/LOD1.obj"
+      }
+    ]
+  }
+]

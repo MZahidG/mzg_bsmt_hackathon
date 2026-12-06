@@ -1,0 +1,200 @@
+{
+  "protocol": "Fixed fitted facial mesh, fixed calibrated perspective cameras, native photos and 2048 × 2048 UV samples. Replayed v1.4 and revised static face atlas projection in isolation, before the subsequent scalp/nostril/UV-seam pass. Rendered each result in the same three input cameras for four local scenes. Dense chart and output mesh held constant. RGB error and 1.65-pixel high-pass fidelity inside eroded visible facial coverage as in benchmarks/face_texture.py. These are input-photo reproduction tests for the static texture, excluding view-dependent layers and novel poses. Three London sets contain three stills each. The separate local set contains three stills and six selected video frames.",
+  "view_count": 12,
+  "mean_across_views": {
+    "highpass_rms_relative_to_source": {
+      "before": 1.05108,
+      "after": 1.04579
+    },
+    "highpass_cosine_to_source": {
+      "before": 0.51265,
+      "after": 0.55238
+    },
+    "mean_abs_rgb_error": {
+      "before": 15.05417,
+      "after": 14.13592
+    }
+  },
+  "views": [
+    {
+      "slot": "front",
+      "pixels": 187507,
+      "before": {
+        "highpass_rms_relative_to_source": 1.032,
+        "highpass_cosine_to_source": 0.5222,
+        "mean_abs_rgb_error": 17.693
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.0341,
+        "highpass_cosine_to_source": 0.513,
+        "mean_abs_rgb_error": 19.022
+      },
+      "subject": "London 001"
+    },
+    {
+      "slot": "left45",
+      "pixels": 174387,
+      "before": {
+        "highpass_rms_relative_to_source": 0.9097,
+        "highpass_cosine_to_source": 0.4501,
+        "mean_abs_rgb_error": 19.501
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 0.9209,
+        "highpass_cosine_to_source": 0.5319,
+        "mean_abs_rgb_error": 15.082
+      },
+      "subject": "London 001"
+    },
+    {
+      "slot": "right45",
+      "pixels": 178431,
+      "before": {
+        "highpass_rms_relative_to_source": 0.9706,
+        "highpass_cosine_to_source": 0.4401,
+        "mean_abs_rgb_error": 19.127
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 0.9608,
+        "highpass_cosine_to_source": 0.5394,
+        "mean_abs_rgb_error": 17.458
+      },
+      "subject": "London 001"
+    },
+    {
+      "slot": "front",
+      "pixels": 181540,
+      "before": {
+        "highpass_rms_relative_to_source": 1.0656,
+        "highpass_cosine_to_source": 0.5846,
+        "mean_abs_rgb_error": 16.393
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.0505,
+        "highpass_cosine_to_source": 0.5998,
+        "mean_abs_rgb_error": 16.664
+      },
+      "subject": "London 083"
+    },
+    {
+      "slot": "left45",
+      "pixels": 156779,
+      "before": {
+        "highpass_rms_relative_to_source": 1.0753,
+        "highpass_cosine_to_source": 0.4001,
+        "mean_abs_rgb_error": 12.81
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.0719,
+        "highpass_cosine_to_source": 0.4585,
+        "mean_abs_rgb_error": 10.547
+      },
+      "subject": "London 083"
+    },
+    {
+      "slot": "right45",
+      "pixels": 153037,
+      "before": {
+        "highpass_rms_relative_to_source": 1.0985,
+        "highpass_cosine_to_source": 0.4485,
+        "mean_abs_rgb_error": 9.677
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.073,
+        "highpass_cosine_to_source": 0.4958,
+        "mean_abs_rgb_error": 10.956
+      },
+      "subject": "London 083"
+    },
+    {
+      "slot": "front",
+      "pixels": 185097,
+      "before": {
+        "highpass_rms_relative_to_source": 1.159,
+        "highpass_cosine_to_source": 0.4601,
+        "mean_abs_rgb_error": 17.352
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.1732,
+        "highpass_cosine_to_source": 0.4481,
+        "mean_abs_rgb_error": 17.291
+      },
+      "subject": "London 016"
+    },
+    {
+      "slot": "left45",
+      "pixels": 164199,
+      "before": {
+        "highpass_rms_relative_to_source": 0.9757,
+        "highpass_cosine_to_source": 0.5896,
+        "mean_abs_rgb_error": 12.368
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 0.995,
+        "highpass_cosine_to_source": 0.6624,
+        "mean_abs_rgb_error": 12.619
+      },
+      "subject": "London 016"
+    },
+    {
+      "slot": "right45",
+      "pixels": 168381,
+      "before": {
+        "highpass_rms_relative_to_source": 1.0456,
+        "highpass_cosine_to_source": 0.6237,
+        "mean_abs_rgb_error": 11.662
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.0709,
+        "highpass_cosine_to_source": 0.6738,
+        "mean_abs_rgb_error": 11.557
+      },
+      "subject": "London 016"
+    },
+    {
+      "slot": "front",
+      "pixels": 52127,
+      "before": {
+        "highpass_rms_relative_to_source": 0.9489,
+        "highpass_cosine_to_source": 0.6247,
+        "mean_abs_rgb_error": 14.356
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 0.9144,
+        "highpass_cosine_to_source": 0.6543,
+        "mean_abs_rgb_error": 13.463
+      },
+      "subject": "local photos and video"
+    },
+    {
+      "slot": "left45",
+      "pixels": 39428,
+      "before": {
+        "highpass_rms_relative_to_source": 1.0822,
+        "highpass_cosine_to_source": 0.5115,
+        "mean_abs_rgb_error": 13.997
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.0545,
+        "highpass_cosine_to_source": 0.5382,
+        "mean_abs_rgb_error": 13.877
+      },
+      "subject": "local photos and video"
+    },
+    {
+      "slot": "right45",
+      "pixels": 37313,
+      "before": {
+        "highpass_rms_relative_to_source": 1.2499,
+        "highpass_cosine_to_source": 0.4966,
+        "mean_abs_rgb_error": 15.714
+      },
+      "after": {
+        "highpass_rms_relative_to_source": 1.2303,
+        "highpass_cosine_to_source": 0.5134,
+        "mean_abs_rgb_error": 11.095
+      },
+      "subject": "local photos and video"
+    }
+  ]
+}

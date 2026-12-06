@@ -1,0 +1,657 @@
+{
+  "protocol": "Same immutable rest mesh for v3 and v4. Local vectors are [subject-left, superior, anterior], in model mm. The ring metric samples the same 72 UV sites in each aperture at rest and after each change. Area is the polygon vector area projected on its own rest plane. Endpoint sweep uses both ends of all 12 tools plus all-minimum, all-maximum and 24 seeded mixed extreme sets, followed by a separate 32-way factorial of hump, rotation, projection, columella and flare with stored label/brush settings. Intersections and flips are checked after the runtime orientation guard. These measurements describe the model, not clinical outcomes.",
+  "deformation_version": 4,
+  "summary": {
+    "models": 4,
+    "extreme_cases": 328,
+    "cases_limited_by_geometry_guard": 5,
+    "intersections": 0,
+    "flips": 0
+  },
+  "cases": [
+    {
+      "case": "current",
+      "at_hump_plus2_local_mm": {
+        "nasion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rhinion": [
+          -0.0,
+          -0.0,
+          2.0
+        ],
+        "pronasale": [
+          0.0,
+          -0.16925,
+          0.87574
+        ],
+        "subnasale": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "supratip": [
+          0.0,
+          0.0,
+          1.18
+        ],
+        "columella": [
+          -0.0,
+          -0.05695,
+          0.38249
+        ],
+        "alare_right": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "alare_left": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wing_right": [
+          0.03921,
+          -0.03046,
+          0.15763
+        ],
+        "wing_left": [
+          -0.03372,
+          -0.03046,
+          0.15763
+        ],
+        "nostril_right": [
+          0.06776,
+          -0.06262,
+          0.32402
+        ],
+        "nostril_left": [
+          -0.0551,
+          -0.06262,
+          0.32402
+        ],
+        "sidewall_right": [
+          -0.32991,
+          0.0,
+          1.00865
+        ],
+        "sidewall_left": [
+          0.36438,
+          0.0,
+          0.97245
+        ],
+        "tip_right": [
+          0.0,
+          -0.14786,
+          0.80198
+        ],
+        "tip_left": [
+          -0.0,
+          -0.13053,
+          0.77761
+        ],
+        "dorsum": [
+          0.0,
+          -0.0,
+          1.78
+        ],
+        "upper_lip": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v3_plus2_displacement_length_mm": {
+        "nasion": 0.203024,
+        "rhinion": 2.0,
+        "pronasale": 0.0,
+        "subnasale": 0.0,
+        "supratip": 0.58,
+        "columella": 0.0,
+        "alare_right": 0.0,
+        "alare_left": 0.0,
+        "wing_right": 0.0,
+        "wing_left": 0.0,
+        "nostril_right": 0.0,
+        "nostril_left": 0.0,
+        "sidewall_right": 1.061236,
+        "sidewall_left": 1.038476,
+        "tip_right": 0.0,
+        "tip_left": 0.0,
+        "dorsum": 1.78,
+        "upper_lip": 0.0
+      },
+      "separate_tools_unchanged": true,
+      "mixed_endpoint_baseline_sweep": {
+        "cases": 50,
+        "failures": [],
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 0
+      },
+      "additional_hump_combined_with_rotation_projection_columella_flare": {
+        "cases": 32,
+        "intersections": 0,
+        "flips": 0,
+        "limited": 0,
+        "minimum_guard_fraction": 1.0,
+        "minimum_fraction_of_rest_signed_area": 0.3124100906066786
+      },
+      "aperture_ring_response": {
+        "right": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 0.91692,
+            "mean_forward_displacement_model_mm": -0.89695,
+            "aperture_area_change_percent_in_rest_plane": -2.1255,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.45846,
+            "mean_forward_displacement_model_mm": 0.44847,
+            "aperture_area_change_percent_in_rest_plane": 1.0448,
+            "guard": 1.0
+          }
+        },
+        "left": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 0.90921,
+            "mean_forward_displacement_model_mm": -0.8956,
+            "aperture_area_change_percent_in_rest_plane": -1.6171,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.45461,
+            "mean_forward_displacement_model_mm": 0.4478,
+            "aperture_area_change_percent_in_rest_plane": 0.7895,
+            "guard": 1.0
+          }
+        }
+      }
+    },
+    {
+      "case": "london016",
+      "at_hump_plus2_local_mm": {
+        "nasion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rhinion": [
+          -0.0,
+          -0.0,
+          2.0
+        ],
+        "pronasale": [
+          -0.0,
+          -0.15259,
+          0.89209
+        ],
+        "subnasale": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "supratip": [
+          0.0,
+          0.0,
+          1.18
+        ],
+        "columella": [
+          0.0,
+          -0.05021,
+          0.37448
+        ],
+        "alare_right": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "alare_left": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wing_right": [
+          0.03736,
+          -0.02747,
+          0.16058
+        ],
+        "wing_left": [
+          -0.03677,
+          -0.02747,
+          0.16058
+        ],
+        "nostril_right": [
+          0.06121,
+          -0.05646,
+          0.33007
+        ],
+        "nostril_left": [
+          -0.06015,
+          -0.05646,
+          0.33007
+        ],
+        "sidewall_right": [
+          -0.32676,
+          -0.0,
+          1.0116
+        ],
+        "sidewall_left": [
+          0.3268,
+          0.0,
+          1.01157
+        ],
+        "tip_right": [
+          0.0,
+          -0.12781,
+          0.81312
+        ],
+        "tip_left": [
+          0.0,
+          -0.12488,
+          0.80069
+        ],
+        "dorsum": [
+          -0.0,
+          -0.0,
+          1.78
+        ],
+        "upper_lip": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v3_plus2_displacement_length_mm": {
+        "nasion": 0.227043,
+        "rhinion": 2.0,
+        "pronasale": 0.0,
+        "subnasale": 0.0,
+        "supratip": 0.58,
+        "columella": 0.0,
+        "alare_right": 0.0,
+        "alare_left": 0.0,
+        "wing_right": 0.0,
+        "wing_left": 0.0,
+        "nostril_right": 0.0,
+        "nostril_left": 0.0,
+        "sidewall_right": 1.06307,
+        "sidewall_left": 1.063051,
+        "tip_right": 0.0,
+        "tip_left": 0.0,
+        "dorsum": 1.78,
+        "upper_lip": 0.0
+      },
+      "separate_tools_unchanged": true,
+      "mixed_endpoint_baseline_sweep": {
+        "cases": 50,
+        "failures": [],
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 2
+      },
+      "additional_hump_combined_with_rotation_projection_columella_flare": {
+        "cases": 32,
+        "intersections": 0,
+        "flips": 0,
+        "limited": 0,
+        "minimum_guard_fraction": 1.0,
+        "minimum_fraction_of_rest_signed_area": 0.14893793856721288
+      },
+      "aperture_ring_response": {
+        "right": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 0.9956,
+            "mean_forward_displacement_model_mm": -0.97958,
+            "aperture_area_change_percent_in_rest_plane": -2.3756,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.4978,
+            "mean_forward_displacement_model_mm": 0.48979,
+            "aperture_area_change_percent_in_rest_plane": 1.1865,
+            "guard": 1.0
+          }
+        },
+        "left": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 1.02219,
+            "mean_forward_displacement_model_mm": -1.00706,
+            "aperture_area_change_percent_in_rest_plane": -1.8282,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.51109,
+            "mean_forward_displacement_model_mm": 0.50353,
+            "aperture_area_change_percent_in_rest_plane": 0.9061,
+            "guard": 1.0
+          }
+        }
+      }
+    },
+    {
+      "case": "london083",
+      "at_hump_plus2_local_mm": {
+        "nasion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rhinion": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "pronasale": [
+          0.0,
+          -0.15529,
+          0.88966
+        ],
+        "subnasale": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "supratip": [
+          -0.0,
+          0.0,
+          1.18
+        ],
+        "columella": [
+          -0.0,
+          -0.05131,
+          0.37632
+        ],
+        "alare_right": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "alare_left": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wing_right": [
+          0.0346,
+          -0.02795,
+          0.16014
+        ],
+        "wing_left": [
+          -0.03376,
+          -0.02795,
+          0.16014
+        ],
+        "nostril_right": [
+          0.05612,
+          -0.05746,
+          0.32918
+        ],
+        "nostril_left": [
+          -0.05429,
+          -0.05746,
+          0.32918
+        ],
+        "sidewall_right": [
+          -0.34032,
+          0.0,
+          0.9985
+        ],
+        "sidewall_left": [
+          0.34859,
+          -0.0,
+          0.98998
+        ],
+        "tip_right": [
+          -0.0,
+          -0.12964,
+          0.80841
+        ],
+        "tip_left": [
+          -0.0,
+          -0.12236,
+          0.79573
+        ],
+        "dorsum": [
+          0.0,
+          0.0,
+          1.78
+        ],
+        "upper_lip": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v3_plus2_displacement_length_mm": {
+        "nasion": 0.219112,
+        "rhinion": 2.0,
+        "pronasale": 0.0,
+        "subnasale": 0.0,
+        "supratip": 0.58,
+        "columella": 0.0,
+        "alare_right": 0.0,
+        "alare_left": 0.0,
+        "wing_right": 0.0,
+        "wing_left": 0.0,
+        "nostril_right": 0.0,
+        "nostril_left": 0.0,
+        "sidewall_right": 1.054902,
+        "sidewall_left": 1.049559,
+        "tip_right": 0.0,
+        "tip_left": 0.0,
+        "dorsum": 1.78,
+        "upper_lip": 0.0
+      },
+      "separate_tools_unchanged": true,
+      "mixed_endpoint_baseline_sweep": {
+        "cases": 50,
+        "failures": [],
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 3
+      },
+      "additional_hump_combined_with_rotation_projection_columella_flare": {
+        "cases": 32,
+        "intersections": 0,
+        "flips": 0,
+        "limited": 0,
+        "minimum_guard_fraction": 1.0,
+        "minimum_fraction_of_rest_signed_area": 0.14979077321783166
+      },
+      "aperture_ring_response": {
+        "right": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 0.90281,
+            "mean_forward_displacement_model_mm": -0.88775,
+            "aperture_area_change_percent_in_rest_plane": -2.8865,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.4514,
+            "mean_forward_displacement_model_mm": 0.44387,
+            "aperture_area_change_percent_in_rest_plane": 1.4485,
+            "guard": 1.0
+          }
+        },
+        "left": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 0.99998,
+            "mean_forward_displacement_model_mm": -0.98744,
+            "aperture_area_change_percent_in_rest_plane": -2.0275,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.49999,
+            "mean_forward_displacement_model_mm": 0.49372,
+            "aperture_area_change_percent_in_rest_plane": 1.0087,
+            "guard": 1.0
+          }
+        }
+      }
+    },
+    {
+      "case": "hsrd0040",
+      "at_hump_plus2_local_mm": {
+        "nasion": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rhinion": [
+          -0.0,
+          0.0,
+          2.0
+        ],
+        "pronasale": [
+          -0.0,
+          -0.16284,
+          0.88243
+        ],
+        "subnasale": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "supratip": [
+          0.0,
+          0.0,
+          1.18
+        ],
+        "columella": [
+          -0.0,
+          -0.05211,
+          0.38581
+        ],
+        "alare_right": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "alare_left": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wing_right": [
+          0.03569,
+          -0.02931,
+          0.15884
+        ],
+        "wing_left": [
+          -0.03512,
+          -0.02931,
+          0.15884
+        ],
+        "nostril_right": [
+          0.05941,
+          -0.06025,
+          0.3265
+        ],
+        "nostril_left": [
+          -0.0595,
+          -0.06025,
+          0.3265
+        ],
+        "sidewall_right": [
+          -0.35704,
+          0.0,
+          0.98072
+        ],
+        "sidewall_left": [
+          0.34698,
+          -0.0,
+          0.99165
+        ],
+        "tip_right": [
+          0.0,
+          -0.13805,
+          0.79272
+        ],
+        "tip_left": [
+          -0.0,
+          -0.12864,
+          0.79676
+        ],
+        "dorsum": [
+          -0.0,
+          0.0,
+          1.78
+        ],
+        "upper_lip": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "v3_plus2_displacement_length_mm": {
+        "nasion": 0.205869,
+        "rhinion": 2.0,
+        "pronasale": 0.0,
+        "subnasale": 0.0,
+        "supratip": 0.58,
+        "columella": 0.0,
+        "alare_right": 0.0,
+        "alare_left": 0.0,
+        "wing_right": 0.0,
+        "wing_left": 0.0,
+        "nostril_right": 0.0,
+        "nostril_left": 0.0,
+        "sidewall_right": 1.043659,
+        "sidewall_left": 1.050588,
+        "tip_right": 0.0,
+        "tip_left": 0.0,
+        "dorsum": 1.78,
+        "upper_lip": 0.0
+      },
+      "separate_tools_unchanged": true,
+      "mixed_endpoint_baseline_sweep": {
+        "cases": 50,
+        "failures": [],
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 0
+      },
+      "additional_hump_combined_with_rotation_projection_columella_flare": {
+        "cases": 32,
+        "intersections": 0,
+        "flips": 0,
+        "limited": 0,
+        "minimum_guard_fraction": 1.0,
+        "minimum_fraction_of_rest_signed_area": 0.2554789069462645
+      },
+      "aperture_ring_response": {
+        "right": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 0.88433,
+            "mean_forward_displacement_model_mm": -0.86684,
+            "aperture_area_change_percent_in_rest_plane": -1.5643,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.44216,
+            "mean_forward_displacement_model_mm": 0.43342,
+            "aperture_area_change_percent_in_rest_plane": 0.795,
+            "guard": 1.0
+          }
+        },
+        "left": {
+          "-4": {
+            "mean_rim_displacement_model_mm": 0.90028,
+            "mean_forward_displacement_model_mm": -0.88579,
+            "aperture_area_change_percent_in_rest_plane": -1.3866,
+            "guard": 1.0
+          },
+          "2": {
+            "mean_rim_displacement_model_mm": 0.45014,
+            "mean_forward_displacement_model_mm": 0.44289,
+            "aperture_area_change_percent_in_rest_plane": 0.6932,
+            "guard": 1.0
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "person": "001",
+    "condition": "baseline",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "001",
+    "condition": "light_x0.75",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "001",
+    "condition": "low_light_x0.07",
+    "accepted": false,
+    "reasons": [
+      "Burun bölgesi bulanık. Lütfen daha net bir fotoğraf yükleyin.",
+      "Burun bölgesindeki ışık yetersiz veya çok parlak. Dağınık ışıkta tekrar çekin."
+    ],
+    "warnings": [
+      "Göz çevresinde gölge veya parlama var. Gözlük ya da kapanma olup olmadığını kontrol edin."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "001",
+    "condition": "overexposed",
+    "accepted": false,
+    "reasons": [
+      "Burun bölgesindeki ışık yetersiz veya çok parlak. Dağınık ışıkta tekrar çekin."
+    ],
+    "warnings": [
+      "Burun bölgesinin netliği düşük.",
+      "Göz çevresinde gölge veya parlama var. Gözlük ya da kapanma olup olmadığını kontrol edin."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "001",
+    "condition": "mobile_resize_640px",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "001",
+    "condition": "low_resolution_160px",
+    "accepted": false,
+    "reasons": [
+      "Çözünürlük düşük. Kısa kenarı en az 220 piksel olan bir fotoğraf yükleyin.",
+      "Yüzünüzü biraz daha kameraya yaklaştırın."
+    ],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "001",
+    "condition": "defocus_sigma_28px",
+    "accepted": false,
+    "reasons": [
+      "Burun bölgesi bulanık. Lütfen daha net bir fotoğraf yükleyin."
+    ],
+    "warnings": [
+      "Nötr bir yüz ifadesi daha tutarlı geometri sağlar."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "083",
+    "condition": "baseline",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "083",
+    "condition": "light_x0.75",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "083",
+    "condition": "low_light_x0.07",
+    "accepted": false,
+    "reasons": [
+      "Burun bölgesi bulanık. Lütfen daha net bir fotoğraf yükleyin.",
+      "Burun bölgesindeki ışık yetersiz veya çok parlak. Dağınık ışıkta tekrar çekin."
+    ],
+    "warnings": [
+      "Göz çevresinde gölge veya parlama var. Gözlük ya da kapanma olup olmadığını kontrol edin."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "083",
+    "condition": "overexposed",
+    "accepted": false,
+    "reasons": [
+      "Fotoğraf aşırı karanlık veya parlak. Daha dengeli ışık kullanın.",
+      "Burun bölgesindeki ışık yetersiz veya çok parlak. Dağınık ışıkta tekrar çekin."
+    ],
+    "warnings": [
+      "Burun bölgesinin netliği düşük.",
+      "Göz çevresinde gölge veya parlama var. Gözlük ya da kapanma olup olmadığını kontrol edin."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "083",
+    "condition": "mobile_resize_640px",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "083",
+    "condition": "low_resolution_160px",
+    "accepted": false,
+    "reasons": [
+      "Çözünürlük düşük. Kısa kenarı en az 220 piksel olan bir fotoğraf yükleyin.",
+      "Yüzünüzü biraz daha kameraya yaklaştırın."
+    ],
+    "warnings": [
+      "Burun bölgesinin netliği düşük."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "083",
+    "condition": "defocus_sigma_28px",
+    "accepted": false,
+    "reasons": [
+      "Burun bölgesi bulanık. Lütfen daha net bir fotoğraf yükleyin."
+    ],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "173",
+    "condition": "baseline",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "173",
+    "condition": "light_x0.75",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "173",
+    "condition": "low_light_x0.07",
+    "accepted": false,
+    "reasons": [
+      "Burun bölgesi bulanık. Lütfen daha net bir fotoğraf yükleyin.",
+      "Burun bölgesindeki ışık yetersiz veya çok parlak. Dağınık ışıkta tekrar çekin."
+    ],
+    "warnings": [
+      "Göz çevresinde gölge veya parlama var. Gözlük ya da kapanma olup olmadığını kontrol edin."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "173",
+    "condition": "overexposed",
+    "accepted": false,
+    "reasons": [
+      "Fotoğraf aşırı karanlık veya parlak. Daha dengeli ışık kullanın.",
+      "Burun bölgesindeki ışık yetersiz veya çok parlak. Dağınık ışıkta tekrar çekin."
+    ],
+    "warnings": [
+      "Göz çevresinde gölge veya parlama var. Gözlük ya da kapanma olup olmadığını kontrol edin."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "173",
+    "condition": "mobile_resize_640px",
+    "accepted": true,
+    "reasons": [],
+    "warnings": [],
+    "face_count": 1
+  },
+  {
+    "person": "173",
+    "condition": "low_resolution_160px",
+    "accepted": false,
+    "reasons": [
+      "Çözünürlük düşük. Kısa kenarı en az 220 piksel olan bir fotoğraf yükleyin.",
+      "Yüzünüzü biraz daha kameraya yaklaştırın."
+    ],
+    "warnings": [
+      "Burun bölgesinin netliği düşük."
+    ],
+    "face_count": 1
+  },
+  {
+    "person": "173",
+    "condition": "defocus_sigma_28px",
+    "accepted": false,
+    "reasons": [
+      "Burun bölgesi bulanık. Lütfen daha net bir fotoğraf yükleyin."
+    ],
+    "warnings": [
+      "Nötr bir yüz ifadesi daha tutarlı geometri sağlar."
+    ],
+    "face_count": 1
+  }
+]

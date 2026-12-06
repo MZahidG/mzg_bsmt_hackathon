@@ -1,0 +1,230 @@
+{
+  "protocol": "Three input photos per person in both models. Source-camera render and two true profiles never used to fit the models. Withheld camera poses registered on visible eye, mouth and non-nasal facial contour. Same camera applied to both. IoU on photograph skin+hair segmentation above eye. RGB absolute and high-pass magnitude ratio on eroded hair pixels visible on both rendered heads. Rendered without lighting.",
+  "rows": [
+    {
+      "subject": "001",
+      "views": [
+        {
+          "slot": "front",
+          "common_interior_hair_pixels": 37288,
+          "baseline": {
+            "upper_head_iou": 0.436,
+            "hair_rgb_mae": 15.348,
+            "hair_highpass_to_source": 0.873
+          },
+          "revised": {
+            "upper_head_iou": 0.7697,
+            "hair_rgb_mae": 9.96,
+            "hair_highpass_to_source": 0.647
+          }
+        },
+        {
+          "slot": "right45",
+          "common_interior_hair_pixels": 67591,
+          "baseline": {
+            "upper_head_iou": 0.5153,
+            "hair_rgb_mae": 13.741,
+            "hair_highpass_to_source": 0.55
+          },
+          "revised": {
+            "upper_head_iou": 0.8059,
+            "hair_rgb_mae": 10.675,
+            "hair_highpass_to_source": 0.561
+          }
+        },
+        {
+          "slot": "left45",
+          "common_interior_hair_pixels": 72423,
+          "baseline": {
+            "upper_head_iou": 0.4681,
+            "hair_rgb_mae": 12.464,
+            "hair_highpass_to_source": 0.569
+          },
+          "revised": {
+            "upper_head_iou": 0.7691,
+            "hair_rgb_mae": 9.742,
+            "hair_highpass_to_source": 0.533
+          }
+        },
+        {
+          "slot": "right90",
+          "common_interior_hair_pixels": 112751,
+          "baseline": {
+            "upper_head_iou": 0.6332,
+            "hair_rgb_mae": 17.531,
+            "hair_highpass_to_source": 0.324
+          },
+          "revised": {
+            "upper_head_iou": 0.7727,
+            "hair_rgb_mae": 20.061,
+            "hair_highpass_to_source": 0.518
+          }
+        },
+        {
+          "slot": "left90",
+          "common_interior_hair_pixels": 94118,
+          "baseline": {
+            "upper_head_iou": 0.6004,
+            "hair_rgb_mae": 18.954,
+            "hair_highpass_to_source": 0.586
+          },
+          "revised": {
+            "upper_head_iou": 0.7545,
+            "hair_rgb_mae": 17.85,
+            "hair_highpass_to_source": 0.673
+          }
+        }
+      ]
+    },
+    {
+      "subject": "083",
+      "views": [
+        {
+          "slot": "front",
+          "common_interior_hair_pixels": 14259,
+          "baseline": {
+            "upper_head_iou": 0.7602,
+            "hair_rgb_mae": 24.226,
+            "hair_highpass_to_source": 1.256
+          },
+          "revised": {
+            "upper_head_iou": 0.95,
+            "hair_rgb_mae": 15.225,
+            "hair_highpass_to_source": 0.715
+          }
+        },
+        {
+          "slot": "right45",
+          "common_interior_hair_pixels": 45712,
+          "baseline": {
+            "upper_head_iou": 0.6999,
+            "hair_rgb_mae": 11.635,
+            "hair_highpass_to_source": 0.572
+          },
+          "revised": {
+            "upper_head_iou": 0.8641,
+            "hair_rgb_mae": 7.077,
+            "hair_highpass_to_source": 0.617
+          }
+        },
+        {
+          "slot": "left45",
+          "common_interior_hair_pixels": 47443,
+          "baseline": {
+            "upper_head_iou": 0.7272,
+            "hair_rgb_mae": 14.86,
+            "hair_highpass_to_source": 0.558
+          },
+          "revised": {
+            "upper_head_iou": 0.8538,
+            "hair_rgb_mae": 8.991,
+            "hair_highpass_to_source": 0.606
+          }
+        },
+        {
+          "slot": "right90",
+          "common_interior_hair_pixels": 106527,
+          "baseline": {
+            "upper_head_iou": 0.8053,
+            "hair_rgb_mae": 29.769,
+            "hair_highpass_to_source": 0.255
+          },
+          "revised": {
+            "upper_head_iou": 0.8342,
+            "hair_rgb_mae": 35.315,
+            "hair_highpass_to_source": 0.372
+          }
+        },
+        {
+          "slot": "left90",
+          "common_interior_hair_pixels": 89219,
+          "baseline": {
+            "upper_head_iou": 0.8254,
+            "hair_rgb_mae": 39.882,
+            "hair_highpass_to_source": 0.236
+          },
+          "revised": {
+            "upper_head_iou": 0.7796,
+            "hair_rgb_mae": 45.337,
+            "hair_highpass_to_source": 0.331
+          }
+        }
+      ]
+    },
+    {
+      "subject": "173",
+      "views": [
+        {
+          "slot": "front",
+          "common_interior_hair_pixels": 13755,
+          "baseline": {
+            "upper_head_iou": 0.6368,
+            "hair_rgb_mae": 11.07,
+            "hair_highpass_to_source": 1.825
+          },
+          "revised": {
+            "upper_head_iou": 0.9523,
+            "hair_rgb_mae": 8.6,
+            "hair_highpass_to_source": 0.799
+          }
+        },
+        {
+          "slot": "right45",
+          "common_interior_hair_pixels": 43143,
+          "baseline": {
+            "upper_head_iou": 0.6401,
+            "hair_rgb_mae": 6.081,
+            "hair_highpass_to_source": 0.656
+          },
+          "revised": {
+            "upper_head_iou": 0.8882,
+            "hair_rgb_mae": 4.971,
+            "hair_highpass_to_source": 0.664
+          }
+        },
+        {
+          "slot": "left45",
+          "common_interior_hair_pixels": 44758,
+          "baseline": {
+            "upper_head_iou": 0.6524,
+            "hair_rgb_mae": 8.123,
+            "hair_highpass_to_source": 0.603
+          },
+          "revised": {
+            "upper_head_iou": 0.8813,
+            "hair_rgb_mae": 6.072,
+            "hair_highpass_to_source": 0.64
+          }
+        },
+        {
+          "slot": "right90",
+          "common_interior_hair_pixels": 105202,
+          "baseline": {
+            "upper_head_iou": 0.8236,
+            "hair_rgb_mae": 24.233,
+            "hair_highpass_to_source": 0.198
+          },
+          "revised": {
+            "upper_head_iou": 0.7654,
+            "hair_rgb_mae": 22.798,
+            "hair_highpass_to_source": 0.369
+          }
+        },
+        {
+          "slot": "left90",
+          "common_interior_hair_pixels": 78096,
+          "baseline": {
+            "upper_head_iou": 0.723,
+            "hair_rgb_mae": 17.405,
+            "hair_highpass_to_source": 0.341
+          },
+          "revised": {
+            "upper_head_iou": 0.8594,
+            "hair_rgb_mae": 19.518,
+            "hair_highpass_to_source": 0.544
+          }
+        }
+      ]
+    }
+  ]
+}

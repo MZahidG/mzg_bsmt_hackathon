@@ -1,0 +1,52 @@
+{
+  "dataset": "Digital Reality Lab HSRD-100 / CC BY 4.0",
+  "pose": "HSR0040-Body-004",
+  "cameras": {
+    "front": "A05",
+    "right45": "F06",
+    "left45": "B04"
+  },
+  "engine": "fast",
+  "scan_faces": 99994,
+  "reconstruction": {
+    "visible_face_chamfer_mean_mm": 1.89,
+    "visible_face_sample_count": 9493,
+    "visible_face_shared_fraction": 0.9979,
+    "mean_unsigned_normal_cosine": 0.8885,
+    "face_vertex_to_scan": {
+      "count": 468,
+      "median_mm": 1.671,
+      "p95_mm": 4.588,
+      "mean_mm": 1.901
+    },
+    "nose_vertex_to_scan": {
+      "count": 28,
+      "median_mm": 2.033,
+      "p95_mm": 4.608,
+      "mean_mm": 2.164
+    },
+    "alignment_scale": 1.02591,
+    "anchor_rms_mm": 4.018
+  },
+  "unaltered_template": {
+    "visible_face_chamfer_mean_mm": 1.834,
+    "visible_face_sample_count": 9306,
+    "visible_face_shared_fraction": 0.9782,
+    "mean_unsigned_normal_cosine": 0.88,
+    "face_vertex_to_scan": {
+      "count": 468,
+      "median_mm": 1.518,
+      "p95_mm": 4.348,
+      "mean_mm": 1.78
+    },
+    "nose_vertex_to_scan": {
+      "count": 28,
+      "median_mm": 0.672,
+      "p95_mm": 4.448,
+      "mean_mm": 1.221
+    },
+    "alignment_scale": 1.06156,
+    "anchor_rms_mm": 3.852
+  },
+  "protocol": "One-sided distance to LOD1 scan triangles after independent 7-DOF similarity alignment on 18 non-nasal scan-render landmarks. Approximate scan-scale millimetres; no physical scale accuracy claim. Chamfer: symmetric mean of unsquared distances on a shared 3px frontal grid. Normal consistency: mean absolute normal dot at 468 closest triangles. One adult, one static rig."
+}

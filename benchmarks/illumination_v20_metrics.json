@@ -1,0 +1,99 @@
+{
+  "protocol": {
+    "captures": "Three original calibrated front/left/right photographs per person. Fitted geometry and cameras were fixed during this check to isolate the photometric stage. Scores use 43 separate diffuse-surface triangles excluded from calibration and projected in the saved cameras. Only patches visible from both cameras entered their comparison.",
+    "perturbations": "Four additional exposure, channel-balance and broad spatial-gradient conditions per person. The left oblique or front received +0.72/+0.36/+0.09 exposure stops per RGB channel, plus a 0.58 horizontal and -0.24 vertical gradient in face-relative coordinates. The right oblique received -0.83/-0.43/-0.14 stops with a -0.39 horizontal and +0.17 vertical gradient. The fourth condition changed both obliques simultaneously. Images were re-encoded to sRGB.",
+    "metric": "Per camera pair, median absolute RGB channel difference on disjoint skin samples, in 8-bit levels (0–255). Report the mean of the three pair medians for each scenario. No clinical accuracy or invariant albedo is implied. Saturated observations cannot recover the missing colour.",
+    "within_identity": "For both-oblique perturbations, compare each camera patch with the same ray under the original captures, before and after balancing independently. Mean absolute channel change over visible patches."
+  },
+  "subjects": {
+    "uploaded_office": {
+      "original_captures": {
+        "before": 50.333,
+        "after": 13.333
+      },
+      "lighting_changes": {
+        "left45": {
+          "before": 36.333,
+          "after": 12.667
+        },
+        "right45": {
+          "before": 38.667,
+          "after": 12.333
+        },
+        "front": {
+          "before": 56.5,
+          "after": 14.5
+        },
+        "both": {
+          "before": 30.167,
+          "after": 12.833
+        }
+      },
+      "perturbation_against_nominal": {
+        "before": 11.81,
+        "after": 2.58
+      }
+    },
+    "HSRD0027": {
+      "original_captures": {
+        "before": 14.333,
+        "after": 8.667
+      },
+      "lighting_changes": {
+        "left45": {
+          "before": 24.167,
+          "after": 8.833
+        },
+        "right45": {
+          "before": 14.167,
+          "after": 8.333
+        },
+        "front": {
+          "before": 14.333,
+          "after": 8.667
+        },
+        "both": {
+          "before": 28.0,
+          "after": 8.333
+        }
+      },
+      "perturbation_against_nominal": {
+        "before": 12.41,
+        "after": 2.88
+      }
+    },
+    "uploaded_studio": {
+      "original_captures": {
+        "before": 11.833,
+        "after": 10.333
+      },
+      "lighting_changes": {
+        "left45": {
+          "before": 14.0,
+          "after": 14.333
+        },
+        "right45": {
+          "before": 24.0,
+          "after": 10.667
+        },
+        "front": {
+          "before": 17.167,
+          "after": 14.5
+        },
+        "both": {
+          "before": 32.0,
+          "after": 15.0
+        }
+      },
+      "perturbation_against_nominal": {
+        "before": 12.32,
+        "after": 5.55
+      }
+    }
+  },
+  "median_over_12_perturbations": {
+    "before": 26.084,
+    "after": 12.5
+  },
+  "improved_scenarios": 11
+}

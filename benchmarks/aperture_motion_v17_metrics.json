@@ -1,0 +1,2625 @@
+{
+  "method": "72 UV ring samples per opening, barycentrically tracked on the final facial surface. Long and short spans are support widths along fixed neutral 3D principal axes. Advance is signed along the person's anterior axis at the same two neutral ring poles. Safety tests 24 single extrema, all-min/max, 24 seeded mixed extrema and all 32 hump/projection/rotation/columella/flare endpoint combinations after the editor guard. All distances and gains describe the constructed model.",
+  "summary": {
+    "models": 4,
+    "checked_poses": 328,
+    "limited_by_guard": 15,
+    "maximum_intersections": 0,
+    "maximum_flips": 0,
+    "failed_poses": 0
+  },
+  "cases": {
+    "current": {
+      "v4": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.1804,
+              -0.1073
+            ],
+            "span_change_long_short_percent": [
+              -9.672,
+              -2.299
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.7339,
+              -1.1731
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.1779,
+              -0.0327
+            ],
+            "span_change_long_short_percent": [
+              -11.094,
+              -0.832
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.5886,
+              -1.2817
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.5946,
+              -0.0721
+            ],
+            "span_change_long_short_percent": [
+              -4.872,
+              -1.544
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.367,
+              -0.5866
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.589,
+              -0.018
+            ],
+            "span_change_long_short_percent": [
+              -5.547,
+              -0.459
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.2943,
+              -0.6409
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.5948,
+              0.1125
+            ],
+            "span_change_long_short_percent": [
+              4.874,
+              2.41
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.367,
+              0.5866
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.5949,
+              0.0232
+            ],
+            "span_change_long_short_percent": [
+              5.603,
+              0.59
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.2943,
+              0.6409
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.1895,
+              0.2385
+            ],
+            "span_change_long_short_percent": [
+              9.747,
+              5.111
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.7339,
+              1.1731
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              1.1903,
+              0.0486
+            ],
+            "span_change_long_short_percent": [
+              11.211,
+              1.238
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.5886,
+              1.2817
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.2206,
+              -0.0132
+            ],
+            "span_change_long_short_percent": [
+              -1.808,
+              -0.283
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.1037,
+              -0.7272
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.1851,
+              0.0196
+            ],
+            "span_change_long_short_percent": [
+              -1.744,
+              0.499
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0233,
+              -0.7806
+            ]
+          },
+          "columella_travel_model_mm": 0.7734,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.1103,
+              -0.0085
+            ],
+            "span_change_long_short_percent": [
+              -0.904,
+              -0.183
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5518,
+              -0.3636
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.0926,
+              0.0081
+            ],
+            "span_change_long_short_percent": [
+              -0.872,
+              0.206
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5116,
+              -0.3903
+            ]
+          },
+          "columella_travel_model_mm": 0.3867,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.0551,
+              0.0043
+            ],
+            "span_change_long_short_percent": [
+              0.452,
+              0.091
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.2759,
+              0.1818
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.0467,
+              -0.004
+            ],
+            "span_change_long_short_percent": [
+              0.44,
+              -0.102
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.2558,
+              0.1951
+            ]
+          },
+          "columella_travel_model_mm": 0.1934,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.1103,
+              0.0091
+            ],
+            "span_change_long_short_percent": [
+              0.904,
+              0.195
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5518,
+              0.3636
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.094,
+              -0.008
+            ],
+            "span_change_long_short_percent": [
+              0.886,
+              -0.203
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5116,
+              0.3903
+            ]
+          },
+          "columella_travel_model_mm": 0.3867,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.8822,
+              0.2342
+            ],
+            "span_change_long_short_percent": [
+              7.229,
+              5.019
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.5002,
+              0.929
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.684,
+              0.0543
+            ],
+            "span_change_long_short_percent": [
+              6.442,
+              1.383
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.4536,
+              1.015
+            ]
+          },
+          "columella_travel_model_mm": 1.5785,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.9575,
+              -0.0566
+            ],
+            "span_change_long_short_percent": [
+              -7.846,
+              -1.213
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.6613,
+              -0.9147
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.7497,
+              0.0279
+            ],
+            "span_change_long_short_percent": [
+              -7.061,
+              0.712
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.5648,
+              -0.9912
+            ]
+          },
+          "columella_travel_model_mm": 1.4859,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -2.7399,
+              0.1848
+            ],
+            "span_change_long_short_percent": [
+              -22.451,
+              3.961
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -3.7606,
+              -0.9923
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -2.5339,
+              0.2183
+            ],
+            "span_change_long_short_percent": [
+              -23.865,
+              5.559
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -3.6361,
+              -1.0963
+            ]
+          },
+          "columella_travel_model_mm": 1.7215,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.3715,
+              0.0766
+            ],
+            "span_change_long_short_percent": [
+              -11.238,
+              1.642
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.8803,
+              -0.4962
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.2669,
+              0.1075
+            ],
+            "span_change_long_short_percent": [
+              -11.932,
+              2.736
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.818,
+              -0.5481
+            ]
+          },
+          "columella_travel_model_mm": 0.8608,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.3715,
+              -0.0363
+            ],
+            "span_change_long_short_percent": [
+              11.238,
+              -0.778
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.8803,
+              0.4962
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              1.2729,
+              -0.1024
+            ],
+            "span_change_long_short_percent": [
+              11.989,
+              -2.608
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.818,
+              0.5481
+            ]
+          },
+          "columella_travel_model_mm": 0.8608,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              2.743,
+              -0.0574
+            ],
+            "span_change_long_short_percent": [
+              22.477,
+              -1.23
+            ],
+            "advance_anterior_posterior_model_mm": [
+              3.7606,
+              0.9923
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              2.5464,
+              -0.2016
+            ],
+            "span_change_long_short_percent": [
+              23.983,
+              -5.134
+            ],
+            "advance_anterior_posterior_model_mm": [
+              3.6361,
+              1.0963
+            ]
+          },
+          "columella_travel_model_mm": 1.7215,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.6688,
+              0.1531
+            ],
+            "span_change_long_short_percent": [
+              -13.674,
+              3.28
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.4178,
+              -0.8187
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.4591,
+              0.1648
+            ],
+            "span_change_long_short_percent": [
+              -13.743,
+              4.196
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.3339,
+              -0.8987
+            ]
+          },
+          "columella_travel_model_mm": 1.1467,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.8344,
+              0.0701
+            ],
+            "span_change_long_short_percent": [
+              -6.837,
+              1.501
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.2089,
+              -0.4094
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.7296,
+              0.0807
+            ],
+            "span_change_long_short_percent": [
+              -6.871,
+              2.054
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.1669,
+              -0.4494
+            ]
+          },
+          "columella_travel_model_mm": 0.5733,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.4172,
+              -0.035
+            ],
+            "span_change_long_short_percent": [
+              3.419,
+              -0.751
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.6045,
+              0.2047
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.3657,
+              -0.0397
+            ],
+            "span_change_long_short_percent": [
+              3.444,
+              -1.01
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5835,
+              0.2247
+            ]
+          },
+          "columella_travel_model_mm": 0.2867,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.8344,
+              -0.0666
+            ],
+            "span_change_long_short_percent": [
+              6.837,
+              -1.428
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.2089,
+              0.4094
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.7319,
+              -0.0793
+            ],
+            "span_change_long_short_percent": [
+              6.894,
+              -2.019
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.1669,
+              0.4494
+            ]
+          },
+          "columella_travel_model_mm": 0.5733,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              2.7699,
+              0.1209
+            ],
+            "span_change_long_short_percent": [
+              22.696,
+              2.592
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.8859,
+              0.8426
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              2.3293,
+              -0.0318
+            ],
+            "span_change_long_short_percent": [
+              21.938,
+              -0.809
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.8589,
+              0.9389
+            ]
+          },
+          "columella_travel_model_mm": 1.7459,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -2.8278,
+              0.0711
+            ],
+            "span_change_long_short_percent": [
+              -23.171,
+              1.523
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -3.0958,
+              -0.8221
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -2.3855,
+              0.1321
+            ],
+            "span_change_long_short_percent": [
+              -22.467,
+              3.365
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -3.0151,
+              -0.9082
+            ]
+          },
+          "columella_travel_model_mm": 1.6533,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5_endpoint_and_random_safety": {
+        "cases": 82,
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 5,
+        "failures": []
+      }
+    },
+    "london016": {
+      "v4": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.0348,
+              0.0303
+            ],
+            "span_change_long_short_percent": [
+              -10.45,
+              0.916
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.4163,
+              -1.1536
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.8428,
+              0.043
+            ],
+            "span_change_long_short_percent": [
+              -10.451,
+              1.254
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.4965,
+              -1.3977
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.5174,
+              0.006
+            ],
+            "span_change_long_short_percent": [
+              -5.225,
+              0.18
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.2081,
+              -0.5768
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.4214,
+              0.0193
+            ],
+            "span_change_long_short_percent": [
+              -5.226,
+              0.563
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.2483,
+              -0.6988
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.5174,
+              0.031
+            ],
+            "span_change_long_short_percent": [
+              5.225,
+              0.936
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.2081,
+              0.5768
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.4215,
+              -0.0026
+            ],
+            "span_change_long_short_percent": [
+              5.226,
+              -0.077
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.2483,
+              0.6988
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.0361,
+              0.0975
+            ],
+            "span_change_long_short_percent": [
+              10.463,
+              2.949
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.4163,
+              1.1536
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.8466,
+              0.0058
+            ],
+            "span_change_long_short_percent": [
+              10.497,
+              0.169
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.4965,
+              1.3977
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.28,
+              0.0297
+            ],
+            "span_change_long_short_percent": [
+              -2.828,
+              0.899
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.1721,
+              -0.7729
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.1584,
+              0.0444
+            ],
+            "span_change_long_short_percent": [
+              -1.964,
+              1.298
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.1263,
+              -0.8589
+            ]
+          },
+          "columella_travel_model_mm": 0.7557,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.14,
+              0.014
+            ],
+            "span_change_long_short_percent": [
+              -1.414,
+              0.423
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5861,
+              -0.3865
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.0792,
+              0.0222
+            ],
+            "span_change_long_short_percent": [
+              -0.982,
+              0.649
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5631,
+              -0.4295
+            ]
+          },
+          "columella_travel_model_mm": 0.3778,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.07,
+              -0.0041
+            ],
+            "span_change_long_short_percent": [
+              0.707,
+              -0.123
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.293,
+              0.1932
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.0396,
+              -0.0111
+            ],
+            "span_change_long_short_percent": [
+              0.491,
+              -0.324
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.2816,
+              0.2147
+            ]
+          },
+          "columella_travel_model_mm": 0.1889,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.14,
+              -0.0077
+            ],
+            "span_change_long_short_percent": [
+              1.414,
+              -0.234
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5861,
+              0.3865
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.0792,
+              -0.0211
+            ],
+            "span_change_long_short_percent": [
+              0.982,
+              -0.615
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5631,
+              0.4295
+            ]
+          },
+          "columella_travel_model_mm": 0.3778,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.6566,
+              0.0569
+            ],
+            "span_change_long_short_percent": [
+              6.631,
+              1.721
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.0938,
+              0.8392
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.5248,
+              0.0139
+            ],
+            "span_change_long_short_percent": [
+              6.508,
+              0.405
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.2771,
+              0.9737
+            ]
+          },
+          "columella_travel_model_mm": 1.4965,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.6931,
+              0.0219
+            ],
+            "span_change_long_short_percent": [
+              -7.0,
+              0.663
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.2074,
+              -0.8176
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.6047,
+              0.0893
+            ],
+            "span_change_long_short_percent": [
+              -7.499,
+              2.607
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.4088,
+              -0.9614
+            ]
+          },
+          "columella_travel_model_mm": 1.4202,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -2.3,
+              0.2401
+            ],
+            "span_change_long_short_percent": [
+              -23.227,
+              7.262
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -3.3157,
+              -0.9939
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.8728,
+              0.2609
+            ],
+            "span_change_long_short_percent": [
+              -23.221,
+              7.618
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -3.1865,
+              -1.2737
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.15,
+              0.1113
+            ],
+            "span_change_long_short_percent": [
+              -11.613,
+              3.366
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.6579,
+              -0.4969
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.9364,
+              0.1286
+            ],
+            "span_change_long_short_percent": [
+              -11.611,
+              3.755
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.5932,
+              -0.6368
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.15,
+              -0.0736
+            ],
+            "span_change_long_short_percent": [
+              11.613,
+              -2.227
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.6579,
+              0.4969
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.9364,
+              -0.1119
+            ],
+            "span_change_long_short_percent": [
+              11.611,
+              -3.267
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.5932,
+              0.6368
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              2.3003,
+              -0.1105
+            ],
+            "span_change_long_short_percent": [
+              23.23,
+              -3.341
+            ],
+            "advance_anterior_posterior_model_mm": [
+              3.3157,
+              0.9939
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              1.8763,
+              -0.2112
+            ],
+            "span_change_long_short_percent": [
+              23.265,
+              -6.168
+            ],
+            "advance_anterior_posterior_model_mm": [
+              3.1865,
+              1.2737
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.4977,
+              0.1575
+            ],
+            "span_change_long_short_percent": [
+              -15.125,
+              4.764
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.3918,
+              -0.9025
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.1402,
+              0.1823
+            ],
+            "span_change_long_short_percent": [
+              -14.138,
+              5.324
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.1754,
+              -1.0621
+            ]
+          },
+          "columella_travel_model_mm": 1.1162,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.7488,
+              0.0779
+            ],
+            "span_change_long_short_percent": [
+              -7.562,
+              2.356
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.1959,
+              -0.4513
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.5701,
+              0.0912
+            ],
+            "span_change_long_short_percent": [
+              -7.069,
+              2.662
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0877,
+              -0.5311
+            ]
+          },
+          "columella_travel_model_mm": 0.5581,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.3744,
+              -0.0344
+            ],
+            "span_change_long_short_percent": [
+              3.781,
+              -1.042
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.598,
+              0.2256
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.285,
+              -0.0456
+            ],
+            "span_change_long_short_percent": [
+              3.535,
+              -1.331
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5439,
+              0.2655
+            ]
+          },
+          "columella_travel_model_mm": 0.2791,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.7488,
+              -0.0685
+            ],
+            "span_change_long_short_percent": [
+              7.562,
+              -2.071
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.1959,
+              0.4513
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.5701,
+              -0.0879
+            ],
+            "span_change_long_short_percent": [
+              7.069,
+              -2.566
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.0877,
+              0.5311
+            ]
+          },
+          "columella_travel_model_mm": 0.5581,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              2.208,
+              -0.0135
+            ],
+            "span_change_long_short_percent": [
+              22.298,
+              -0.407
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.3295,
+              0.7892
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              1.7816,
+              -0.0406
+            ],
+            "span_change_long_short_percent": [
+              22.091,
+              -1.185
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.2971,
+              0.9863
+            ]
+          },
+          "columella_travel_model_mm": 1.663,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -2.2298,
+              0.1165
+            ],
+            "span_change_long_short_percent": [
+              -22.518,
+              3.524
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.5088,
+              -0.7593
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.8535,
+              0.1784
+            ],
+            "span_change_long_short_percent": [
+              -22.983,
+              5.208
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.4487,
+              -0.9681
+            ]
+          },
+          "columella_travel_model_mm": 1.5873,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5_endpoint_and_random_safety": {
+        "cases": 82,
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 4,
+        "failures": []
+      }
+    },
+    "london083": {
+      "v4": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.7709,
+              -0.0612
+            ],
+            "span_change_long_short_percent": [
+              -9.313,
+              -1.691
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.0002,
+              -1.053
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.8247,
+              0.008
+            ],
+            "span_change_long_short_percent": [
+              -11.526,
+              0.227
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.3048,
+              -1.3571
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.3854,
+              -0.0389
+            ],
+            "span_change_long_short_percent": [
+              -4.657,
+              -1.074
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0001,
+              -0.5265
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.4134,
+              0.004
+            ],
+            "span_change_long_short_percent": [
+              -5.777,
+              0.113
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.1524,
+              -0.6786
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.3854,
+              0.0434
+            ],
+            "span_change_long_short_percent": [
+              4.657,
+              1.198
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.0001,
+              0.5265
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.4134,
+              0.0011
+            ],
+            "span_change_long_short_percent": [
+              5.777,
+              0.032
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.1524,
+              0.6786
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.7709,
+              0.0909
+            ],
+            "span_change_long_short_percent": [
+              9.313,
+              2.513
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.0002,
+              1.053
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.8267,
+              0.003
+            ],
+            "span_change_long_short_percent": [
+              11.554,
+              0.084
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.3048,
+              1.3571
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.2712,
+              -0.0067
+            ],
+            "span_change_long_short_percent": [
+              -3.276,
+              -0.186
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0794,
+              -0.7047
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.1724,
+              0.0225
+            ],
+            "span_change_long_short_percent": [
+              -2.409,
+              0.636
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.1165,
+              -0.8866
+            ]
+          },
+          "columella_travel_model_mm": 0.7596,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.1356,
+              -0.0052
+            ],
+            "span_change_long_short_percent": [
+              -1.638,
+              -0.143
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5397,
+              -0.3524
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.0862,
+              0.0112
+            ],
+            "span_change_long_short_percent": [
+              -1.205,
+              0.318
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5582,
+              -0.4433
+            ]
+          },
+          "columella_travel_model_mm": 0.3798,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.0678,
+              0.0026
+            ],
+            "span_change_long_short_percent": [
+              0.819,
+              0.072
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.2698,
+              0.1762
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.0431,
+              -0.0051
+            ],
+            "span_change_long_short_percent": [
+              0.602,
+              -0.143
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.2791,
+              0.2216
+            ]
+          },
+          "columella_travel_model_mm": 0.1899,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.1356,
+              0.0052
+            ],
+            "span_change_long_short_percent": [
+              1.638,
+              0.143
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5397,
+              0.3524
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.0862,
+              -0.0094
+            ],
+            "span_change_long_short_percent": [
+              1.205,
+              -0.267
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5582,
+              0.4433
+            ]
+          },
+          "columella_travel_model_mm": 0.3798,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.5391,
+              0.0189
+            ],
+            "span_change_long_short_percent": [
+              6.513,
+              0.522
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.9911,
+              0.7936
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.4636,
+              -0.0266
+            ],
+            "span_change_long_short_percent": [
+              6.479,
+              -0.753
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.1319,
+              0.962
+            ]
+          },
+          "columella_travel_model_mm": 1.5074,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.5341,
+              -0.0011
+            ],
+            "span_change_long_short_percent": [
+              -6.453,
+              -0.031
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0354,
+              -0.7713
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.4912,
+              0.025
+            ],
+            "span_change_long_short_percent": [
+              -6.865,
+              0.706
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.218,
+              -0.9398
+            ]
+          },
+          "columella_travel_model_mm": 1.4307,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.8246,
+              0.1685
+            ],
+            "span_change_long_short_percent": [
+              -22.044,
+              4.655
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.7397,
+              -0.9216
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.7335,
+              0.2343
+            ],
+            "span_change_long_short_percent": [
+              -24.226,
+              6.619
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.9916,
+              -1.2357
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.9124,
+              0.0763
+            ],
+            "span_change_long_short_percent": [
+              -11.023,
+              2.109
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.3698,
+              -0.4608
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.8687,
+              0.1171
+            ],
+            "span_change_long_short_percent": [
+              -12.14,
+              3.31
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.4958,
+              -0.6179
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.9124,
+              -0.0723
+            ],
+            "span_change_long_short_percent": [
+              11.023,
+              -1.999
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.3698,
+              0.4608
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.8688,
+              -0.112
+            ],
+            "span_change_long_short_percent": [
+              12.143,
+              -3.164
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.4958,
+              0.6179
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.8247,
+              -0.1393
+            ],
+            "span_change_long_short_percent": [
+              22.045,
+              -3.848
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.7397,
+              0.9216
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              1.7377,
+              -0.2233
+            ],
+            "span_change_long_short_percent": [
+              24.286,
+              -6.308
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.9916,
+              1.2357
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.293,
+              0.122
+            ],
+            "span_change_long_short_percent": [
+              -15.621,
+              3.37
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.1189,
+              -0.834
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.0522,
+              0.1554
+            ],
+            "span_change_long_short_percent": [
+              -14.706,
+              4.389
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.1501,
+              -1.1047
+            ]
+          },
+          "columella_travel_model_mm": 1.1225,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.6465,
+              0.058
+            ],
+            "span_change_long_short_percent": [
+              -7.81,
+              1.604
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0594,
+              -0.417
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.5261,
+              0.0777
+            ],
+            "span_change_long_short_percent": [
+              -7.353,
+              2.195
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0751,
+              -0.5524
+            ]
+          },
+          "columella_travel_model_mm": 0.5613,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.3232,
+              -0.0286
+            ],
+            "span_change_long_short_percent": [
+              3.905,
+              -0.79
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5297,
+              0.2085
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.2631,
+              -0.0378
+            ],
+            "span_change_long_short_percent": [
+              3.676,
+              -1.068
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5375,
+              0.2762
+            ]
+          },
+          "columella_travel_model_mm": 0.2806,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.6465,
+              -0.0572
+            ],
+            "span_change_long_short_percent": [
+              7.81,
+              -1.58
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.0594,
+              0.417
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.5261,
+              -0.0749
+            ],
+            "span_change_long_short_percent": [
+              7.353,
+              -2.117
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.0751,
+              0.5524
+            ]
+          },
+          "columella_travel_model_mm": 0.5613,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.8378,
+              -0.0737
+            ],
+            "span_change_long_short_percent": [
+              22.204,
+              -2.036
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.0294,
+              0.7633
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              1.5809,
+              -0.1322
+            ],
+            "span_change_long_short_percent": [
+              22.095,
+              -3.736
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.1295,
+              0.9839
+            ]
+          },
+          "columella_travel_model_mm": 1.6749,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.8208,
+              0.1136
+            ],
+            "span_change_long_short_percent": [
+              -21.998,
+              3.138
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.1274,
+              -0.7339
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.5982,
+              0.1282
+            ],
+            "span_change_long_short_percent": [
+              -22.337,
+              3.621
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.2612,
+              -0.9534
+            ]
+          },
+          "columella_travel_model_mm": 1.5988,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5_endpoint_and_random_safety": {
+        "cases": 82,
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 4,
+        "failures": []
+      }
+    },
+    "hsrd0040": {
+      "v4": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.7686,
+              -0.0732
+            ],
+            "span_change_long_short_percent": [
+              -8.315,
+              -2.067
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.6231,
+              -0.7467
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.8139,
+              -0.0175
+            ],
+            "span_change_long_short_percent": [
+              -8.903,
+              -0.47
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.6942,
+              -0.7304
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.3843,
+              -0.04
+            ],
+            "span_change_long_short_percent": [
+              -4.158,
+              -1.13
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.8116,
+              -0.3733
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.407,
+              -0.0112
+            ],
+            "span_change_long_short_percent": [
+              -4.451,
+              -0.3
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.8471,
+              -0.3652
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.3843,
+              0.0419
+            ],
+            "span_change_long_short_percent": [
+              4.158,
+              1.181
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.8116,
+              0.3733
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.4123,
+              0.0112
+            ],
+            "span_change_long_short_percent": [
+              4.509,
+              0.3
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.8471,
+              0.3652
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.7686,
+              0.0871
+            ],
+            "span_change_long_short_percent": [
+              8.315,
+              2.458
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.6231,
+              0.7467
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.8383,
+              0.0263
+            ],
+            "span_change_long_short_percent": [
+              9.17,
+              0.706
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.6942,
+              0.7304
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.2081,
+              -0.0005
+            ],
+            "span_change_long_short_percent": [
+              -2.252,
+              -0.013
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0095,
+              -0.7356
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.1715,
+              0.0199
+            ],
+            "span_change_long_short_percent": [
+              -1.876,
+              0.535
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0172,
+              -0.7743
+            ]
+          },
+          "columella_travel_model_mm": 0.7786,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.1041,
+              -0.0002
+            ],
+            "span_change_long_short_percent": [
+              -1.126,
+              -0.007
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5048,
+              -0.3678
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.0858,
+              0.01
+            ],
+            "span_change_long_short_percent": [
+              -0.938,
+              0.268
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.5086,
+              -0.3871
+            ]
+          },
+          "columella_travel_model_mm": 0.3893,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.052,
+              0.0001
+            ],
+            "span_change_long_short_percent": [
+              0.563,
+              0.003
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.2524,
+              0.1839
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.0429,
+              -0.005
+            ],
+            "span_change_long_short_percent": [
+              0.469,
+              -0.134
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.2543,
+              0.1936
+            ]
+          },
+          "columella_travel_model_mm": 0.1947,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.1041,
+              0.0002
+            ],
+            "span_change_long_short_percent": [
+              1.126,
+              0.007
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5048,
+              0.3678
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.0858,
+              -0.01
+            ],
+            "span_change_long_short_percent": [
+              0.938,
+              -0.268
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5086,
+              0.3871
+            ]
+          },
+          "columella_travel_model_mm": 0.3893,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.4974,
+              0.0563
+            ],
+            "span_change_long_short_percent": [
+              5.381,
+              1.589
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.6958,
+              0.5137
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.4988,
+              0.0397
+            ],
+            "span_change_long_short_percent": [
+              5.456,
+              1.068
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5671,
+              0.5213
+            ]
+          },
+          "columella_travel_model_mm": 1.5002,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.5492,
+              -0.0454
+            ],
+            "span_change_long_short_percent": [
+              -5.942,
+              -1.281
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.7791,
+              -0.497
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.4957,
+              -0.0303
+            ],
+            "span_change_long_short_percent": [
+              -5.422,
+              -0.816
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -0.6402,
+              -0.5009
+            ]
+          },
+          "columella_travel_model_mm": 1.4101,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5": {
+        "projection_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.9479,
+              0.1529
+            ],
+            "span_change_long_short_percent": [
+              -21.074,
+              4.315
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.5171,
+              -0.5908
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.9834,
+              0.2197
+            ],
+            "span_change_long_short_percent": [
+              -21.695,
+              5.907
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.5425,
+              -0.581
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "projection_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.974,
+              0.073
+            ],
+            "span_change_long_short_percent": [
+              -10.537,
+              2.061
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.2586,
+              -0.2954
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.9917,
+              0.1078
+            ],
+            "span_change_long_short_percent": [
+              -10.847,
+              2.898
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.2713,
+              -0.2905
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.974,
+              -0.0714
+            ],
+            "span_change_long_short_percent": [
+              10.537,
+              -2.015
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.2586,
+              0.2954
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.9961,
+              -0.1078
+            ],
+            "span_change_long_short_percent": [
+              10.895,
+              -2.898
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.2713,
+              0.2905
+            ]
+          },
+          "columella_travel_model_mm": 0.86,
+          "guard_fraction": 1.0
+        },
+        "projection_4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.9479,
+              -0.1387
+            ],
+            "span_change_long_short_percent": [
+              21.074,
+              -3.912
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.5171,
+              0.5908
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              2.006,
+              -0.2108
+            ],
+            "span_change_long_short_percent": [
+              21.941,
+              -5.667
+            ],
+            "advance_anterior_posterior_model_mm": [
+              2.5425,
+              0.581
+            ]
+          },
+          "columella_travel_model_mm": 1.72,
+          "guard_fraction": 1.0
+        },
+        "hump_-4": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.3164,
+              0.1296
+            ],
+            "span_change_long_short_percent": [
+              -14.242,
+              3.656
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.1549,
+              -0.8576
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.26,
+              0.1583
+            ],
+            "span_change_long_short_percent": [
+              -13.782,
+              4.256
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.1333,
+              -0.9165
+            ]
+          },
+          "columella_travel_model_mm": 1.1512,
+          "guard_fraction": 1.0
+        },
+        "hump_-2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -0.6582,
+              0.0646
+            ],
+            "span_change_long_short_percent": [
+              -7.121,
+              1.822
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0775,
+              -0.4288
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -0.63,
+              0.0792
+            ],
+            "span_change_long_short_percent": [
+              -6.891,
+              2.128
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.0667,
+              -0.4582
+            ]
+          },
+          "columella_travel_model_mm": 0.5756,
+          "guard_fraction": 1.0
+        },
+        "hump_1": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.3291,
+              -0.0323
+            ],
+            "span_change_long_short_percent": [
+              3.56,
+              -0.911
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5387,
+              0.2144
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.315,
+              -0.0396
+            ],
+            "span_change_long_short_percent": [
+              3.445,
+              -1.064
+            ],
+            "advance_anterior_posterior_model_mm": [
+              0.5333,
+              0.2291
+            ]
+          },
+          "columella_travel_model_mm": 0.2878,
+          "guard_fraction": 1.0
+        },
+        "hump_2": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              0.6582,
+              -0.0646
+            ],
+            "span_change_long_short_percent": [
+              7.121,
+              -1.822
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.0775,
+              0.4288
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              0.6313,
+              -0.0792
+            ],
+            "span_change_long_short_percent": [
+              6.905,
+              -2.128
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.0667,
+              0.4582
+            ]
+          },
+          "columella_travel_model_mm": 0.5756,
+          "guard_fraction": 1.0
+        },
+        "project_raise_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              1.9311,
+              -0.0434
+            ],
+            "span_change_long_short_percent": [
+              20.892,
+              -1.224
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.904,
+              0.4614
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              1.9181,
+              -0.0658
+            ],
+            "span_change_long_short_percent": [
+              20.98,
+              -1.77
+            ],
+            "advance_anterior_posterior_model_mm": [
+              1.7066,
+              0.4859
+            ]
+          },
+          "columella_travel_model_mm": 1.6675,
+          "guard_fraction": 1.0
+        },
+        "retract_lower_rotate": {
+          "right": {
+            "span_delta_long_short_model_mm": [
+              -1.9743,
+              0.0676
+            ],
+            "span_change_long_short_percent": [
+              -21.36,
+              1.907
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -2.0333,
+              -0.4376
+            ]
+          },
+          "left": {
+            "span_delta_long_short_model_mm": [
+              -1.9004,
+              0.0832
+            ],
+            "span_change_long_short_percent": [
+              -20.787,
+              2.237
+            ],
+            "advance_anterior_posterior_model_mm": [
+              -1.8692,
+              -0.4543
+            ]
+          },
+          "columella_travel_model_mm": 1.5778,
+          "guard_fraction": 1.0
+        }
+      },
+      "v5_endpoint_and_random_safety": {
+        "cases": 82,
+        "maximum_intersections": 0,
+        "maximum_flips": 0,
+        "cases_limited_by_geometry_guard": 2,
+        "failures": []
+      }
+    }
+  }
+}

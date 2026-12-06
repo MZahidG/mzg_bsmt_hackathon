@@ -1,0 +1,20 @@
+{
+  "torch": "2.15.0",
+  "cuda": false,
+  "mps_built": true,
+  "mps_available": true,
+  "mlx": "0.32.5",
+  "mlx_device": "Device(gpu, 0)",
+  "mps_float32": 2.0,
+  "mps_float64": "Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.",
+  "mlx_product": [
+    [
+      2.0,
+      2.0
+    ],
+    [
+      2.0,
+      2.0
+    ]
+  ]
+}

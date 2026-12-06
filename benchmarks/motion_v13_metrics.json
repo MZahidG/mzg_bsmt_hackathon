@@ -1,0 +1,130 @@
+{
+  "protocol": {
+    "browser": "Production Chrome on the same Mac, isolated London 083 model, head framed identically. Input dispatch once per requestAnimationFrame over 81 native range values from −4 mm through +4 mm at 0.1 mm, 80 intervals. Count actual WebGL2 createBuffer calls during rendering. No capture or model edits sent externally.",
+    "motion": "Motion QA uses true London head meshes, three people in two engines. Each enters 24 mixed extremes, all-low, all-high and 24 individual extremes. Test all moving triangles for flips and collisions after the bound. Ridge gradient is neighbouring displacement change divided by edge length at 100% straightening, edges above 0.1 mm with at least one vertex moving >0.02 mm in either version. These are mesh diagnostics and timings, not clinical accuracy measures."
+  },
+  "browser_subject": "London 083",
+  "before": {
+    "original_changed_fraction": 0,
+    "edited_changed_fraction": 0.00107143,
+    "updated_frames": 80,
+    "median_frame_ms": 16.7,
+    "p95_frame_ms": 16.8,
+    "worst_frame_ms": 16.8,
+    "frames_over_33ms": 0,
+    "webgl_buffer_allocations": 81,
+    "page_errors": []
+  },
+  "after": {
+    "focused_coverage": 0.46529762,
+    "full_head_coverage": 0.24011905,
+    "original_changed_fraction": 0,
+    "edited_changed_fraction": 0.00119048,
+    "api_parity_max_mm": 3.81e-06,
+    "updated_frames": 80,
+    "median_frame_ms": 16.7,
+    "p95_frame_ms": 16.8,
+    "worst_frame_ms": 16.8,
+    "frames_over_33ms": 0,
+    "webgl_buffer_allocations": 0,
+    "page_errors": []
+  },
+  "ridge_gradient": [
+    {
+      "subject": "001",
+      "edges": 8556,
+      "v1": {
+        "p95": 0.10609519,
+        "p99": 0.1128365,
+        "max": 0.1659062
+      },
+      "v2": {
+        "p95": 0.10556604,
+        "p99": 0.11537658,
+        "max": 0.13457676
+      }
+    },
+    {
+      "subject": "083",
+      "edges": 7610,
+      "v1": {
+        "p95": 0.02150475,
+        "p99": 0.02552558,
+        "max": 0.03965088
+      },
+      "v2": {
+        "p95": 0.02140146,
+        "p99": 0.0250166,
+        "max": 0.03452105
+      }
+    },
+    {
+      "subject": "173",
+      "edges": 6790,
+      "v1": {
+        "p95": 0.02784319,
+        "p99": 0.04973242,
+        "max": 0.17948414
+      },
+      "v2": {
+        "p95": 0.02774894,
+        "p99": 0.03512749,
+        "max": 0.05657701
+      }
+    }
+  ],
+  "extreme_sweeps": {
+    "fast": [
+      {
+        "subject": "001",
+        "cases": 50,
+        "maximum_flips": 0,
+        "maximum_intersections": 0,
+        "cases_limited_by_geometry_guard": 0
+      },
+      {
+        "subject": "083",
+        "cases": 50,
+        "maximum_flips": 0,
+        "maximum_intersections": 0,
+        "cases_limited_by_geometry_guard": 2
+      },
+      {
+        "subject": "173",
+        "cases": 50,
+        "maximum_flips": 0,
+        "maximum_intersections": 0,
+        "cases_limited_by_geometry_guard": 2
+      }
+    ],
+    "detail": [
+      {
+        "subject": "001",
+        "cases": 50,
+        "maximum_flips": 0,
+        "maximum_intersections": 0,
+        "cases_limited_by_geometry_guard": 0
+      },
+      {
+        "subject": "083",
+        "cases": 50,
+        "maximum_flips": 0,
+        "maximum_intersections": 0,
+        "cases_limited_by_geometry_guard": 0
+      },
+      {
+        "subject": "173",
+        "cases": 50,
+        "maximum_flips": 0,
+        "maximum_intersections": 0,
+        "cases_limited_by_geometry_guard": 0
+      }
+    ]
+  },
+  "preset_transitions": {
+    "protocol": "Compare WebGL foreground coverage after switching immediately from a focused side-by-side to single and a profile preset, versus the same profile after a framing reset. Compare the six-view grid reached from nostril close-up with a grid reached from a wide profile.",
+    "previous_bundle_failed_immediate_profile_check": true,
+    "profile_coverage_absolute_difference": 0,
+    "grid_coverage_absolute_difference": 0
+  }
+}

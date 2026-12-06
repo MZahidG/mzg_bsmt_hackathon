@@ -1,0 +1,222 @@
+{
+  "protocol": "London neutral faces. Five prespecified people with no tuning on these identities. For each accepted real browser head reconstruct a coarse control from the identical final facial mesh, crown height and six shape parameters with no local outline correction or curved ring refinement. Compare head occupancy in the image above eye level to segmented skin plus hair. Source-camera reproduction and separately registered left and right profiles withheld from reconstruction are reported separately. Curvature statistic is the 90th percentile of adjacent meridian segment turn angles on the exact same fitted shape with 14 vs 28 strips. The independent HSRD-100 comparison uses one scan registered to 18 non-nasal landmarks, comparing common upper and lateral scalp knots to nearest scan triangles after 7-DOF similarity alignment. It measures a single research subject in approximate scan-scale millimeters.",
+  "selected_subjects": [
+    "120",
+    "026",
+    "115",
+    "037",
+    "041"
+  ],
+  "subjects": {
+    "120": {
+      "views": [
+        {
+          "slot": "front",
+          "coarse_iou": 0.9187,
+          "revised_iou": 0.9189
+        },
+        {
+          "slot": "right45",
+          "coarse_iou": 0.927,
+          "revised_iou": 0.952
+        },
+        {
+          "slot": "left45",
+          "coarse_iou": 0.9089,
+          "revised_iou": 0.9321
+        },
+        {
+          "slot": "right90",
+          "coarse_iou": 0.8586,
+          "revised_iou": 0.8574
+        },
+        {
+          "slot": "left90",
+          "coarse_iou": 0.8641,
+          "revised_iou": 0.8616
+        }
+      ],
+      "meridian_turn_p90_deg": {
+        "before": 16.765,
+        "after": 8.435
+      }
+    },
+    "026": {
+      "views": [
+        {
+          "slot": "front",
+          "coarse_iou": 0.9614,
+          "revised_iou": 0.9496
+        },
+        {
+          "slot": "right45",
+          "coarse_iou": 0.9179,
+          "revised_iou": 0.9263
+        },
+        {
+          "slot": "left45",
+          "coarse_iou": 0.9145,
+          "revised_iou": 0.9201
+        },
+        {
+          "slot": "right90",
+          "coarse_iou": 0.8816,
+          "revised_iou": 0.8829
+        },
+        {
+          "slot": "left90",
+          "unscored": "Profil kameras\u0131 ba\u011f\u0131ms\u0131z kaydedilemedi."
+        }
+      ],
+      "meridian_turn_p90_deg": {
+        "before": 15.899,
+        "after": 7.78
+      }
+    },
+    "115": {
+      "views": [
+        {
+          "slot": "front",
+          "coarse_iou": 0.9322,
+          "revised_iou": 0.931
+        },
+        {
+          "slot": "right45",
+          "coarse_iou": 0.8714,
+          "revised_iou": 0.8749
+        },
+        {
+          "slot": "left45",
+          "coarse_iou": 0.8851,
+          "revised_iou": 0.887
+        },
+        {
+          "slot": "right90",
+          "coarse_iou": 0.7424,
+          "revised_iou": 0.7411
+        },
+        {
+          "slot": "left90",
+          "coarse_iou": 0.7844,
+          "revised_iou": 0.7839
+        }
+      ],
+      "meridian_turn_p90_deg": {
+        "before": 16.752,
+        "after": 8.752
+      }
+    },
+    "037": {
+      "views": [
+        {
+          "slot": "front",
+          "coarse_iou": 0.9534,
+          "revised_iou": 0.9428
+        },
+        {
+          "slot": "right45",
+          "coarse_iou": 0.9251,
+          "revised_iou": 0.9338
+        },
+        {
+          "slot": "left45",
+          "coarse_iou": 0.9325,
+          "revised_iou": 0.9349
+        },
+        {
+          "slot": "right90",
+          "coarse_iou": 0.6006,
+          "revised_iou": 0.5975
+        },
+        {
+          "slot": "left90",
+          "coarse_iou": 0.7012,
+          "revised_iou": 0.7022
+        }
+      ],
+      "meridian_turn_p90_deg": {
+        "before": 13.683,
+        "after": 7.01
+      }
+    },
+    "041": {
+      "views": [
+        {
+          "slot": "front",
+          "coarse_iou": 0.9098,
+          "revised_iou": 0.9564
+        },
+        {
+          "slot": "right45",
+          "coarse_iou": 0.8116,
+          "revised_iou": 0.822
+        },
+        {
+          "slot": "left45",
+          "coarse_iou": 0.7984,
+          "revised_iou": 0.795
+        },
+        {
+          "slot": "right90",
+          "coarse_iou": 0.6706,
+          "revised_iou": 0.6645
+        },
+        {
+          "slot": "left90",
+          "coarse_iou": 0.7138,
+          "revised_iou": 0.7097
+        }
+      ],
+      "meridian_turn_p90_deg": {
+        "before": 17.447,
+        "after": 8.838
+      }
+    }
+  },
+  "source": {
+    "views": 15,
+    "improved_views": 11,
+    "coarse_mean_iou": 0.9045,
+    "revised_mean_iou": 0.9118
+  },
+  "withheld_profiles": {
+    "views": 9,
+    "improved_views": 2,
+    "coarse_mean_iou": 0.7575,
+    "revised_mean_iou": 0.7556
+  },
+  "hsrd_upper_scan": {
+    "before": {
+      "n": 991,
+      "median_scan_mm": 8.236,
+      "p90_scan_mm": 16.371,
+      "mean_scan_mm": 8.503,
+      "validation": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 5964067.613098011,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      }
+    },
+    "after": {
+      "n": 991,
+      "median_scan_mm": 7.974,
+      "p90_scan_mm": 16.157,
+      "mean_scan_mm": 8.284,
+      "validation": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 5942837.9256092,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      }
+    }
+  }
+}

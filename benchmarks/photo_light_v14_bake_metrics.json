@@ -1,0 +1,19 @@
+{
+  "protocol": "Real Chrome/Metal StudioRenderer in the Vite source build. Render the same final edited geometry with source texture and zero lighting coefficient, source texture and fitted differential lighting, and an exported 8-bit texture baked by texture.relight.edited_texture with zero live lighting. Compare channel-mean absolute differences inside the union of pixels which changed from the first render. All three renders share the original K/R/t and native image size. The model's fitted light vector in object space was [-0.0531383, -0.110984, 0.1849215].",
+  "subject": "083",
+  "parameters": {
+    "hump": 2,
+    "projection": 2,
+    "rotation": 8,
+    "tip_width": -1
+  },
+  "slot": "left45",
+  "pixels_in_relative_light_union": 8719,
+  "pixels_changed_in_live": 8481,
+  "pixels_changed_in_export": 5509,
+  "mean_abs_rgb_live_relight_vs_frozen": 0.7641931414152666,
+  "p95_abs_rgb_live_relight_vs_frozen": 1.6666666666666667,
+  "mean_rgb_live_vs_baked": 0.32029667010743884,
+  "p95_rgb_live_vs_baked": 0.6666666666666666,
+  "max_rgb_live_vs_baked": 1
+}

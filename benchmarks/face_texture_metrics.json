@@ -1,0 +1,146 @@
+{
+  "protocol": "Three London volunteers. v1.1 texture versus revised original-colour texture at 2048²; identical immutable source images and matched v1.1 geometry and camera matrices. All three dense input photos per person independently compared in their native pixel coordinates, over the common rendered facial surface (3 px eroded boundary). Camera-lighting differences are present. This measures input view reproduction, not held-out prediction or 3D shape accuracy. High-pass uses Gaussian sigma 1.65 source pixels. Correlation is the cosine between source and rendering high-pass samples.",
+  "rows": [
+    {
+      "subject": "173",
+      "views": [
+        {
+          "slot": "front",
+          "pixels": 182893,
+          "before": {
+            "highpass_rms_relative_to_source": 0.9078,
+            "highpass_cosine_to_source": 0.1629,
+            "mean_abs_rgb_error": 17.766
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 1.2809,
+            "highpass_cosine_to_source": 0.3174,
+            "mean_abs_rgb_error": 18.313
+          }
+        },
+        {
+          "slot": "left45",
+          "pixels": 155164,
+          "before": {
+            "highpass_rms_relative_to_source": 0.6875,
+            "highpass_cosine_to_source": 0.1329,
+            "mean_abs_rgb_error": 11.363
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 0.9803,
+            "highpass_cosine_to_source": 0.7373,
+            "mean_abs_rgb_error": 9.969
+          }
+        },
+        {
+          "slot": "right45",
+          "pixels": 161153,
+          "before": {
+            "highpass_rms_relative_to_source": 0.6861,
+            "highpass_cosine_to_source": 0.0609,
+            "mean_abs_rgb_error": 11.232
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 0.9761,
+            "highpass_cosine_to_source": 0.7714,
+            "mean_abs_rgb_error": 8.455
+          }
+        }
+      ]
+    },
+    {
+      "subject": "083",
+      "views": [
+        {
+          "slot": "front",
+          "pixels": 180772,
+          "before": {
+            "highpass_rms_relative_to_source": 0.7218,
+            "highpass_cosine_to_source": 0.0841,
+            "mean_abs_rgb_error": 16.444
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 1.0271,
+            "highpass_cosine_to_source": 0.5798,
+            "mean_abs_rgb_error": 16.335
+          }
+        },
+        {
+          "slot": "left45",
+          "pixels": 156168,
+          "before": {
+            "highpass_rms_relative_to_source": 0.733,
+            "highpass_cosine_to_source": 0.0676,
+            "mean_abs_rgb_error": 13.349
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 1.044,
+            "highpass_cosine_to_source": 0.3834,
+            "mean_abs_rgb_error": 12.844
+          }
+        },
+        {
+          "slot": "right45",
+          "pixels": 152442,
+          "before": {
+            "highpass_rms_relative_to_source": 0.7695,
+            "highpass_cosine_to_source": 0.1074,
+            "mean_abs_rgb_error": 10.692
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 1.0837,
+            "highpass_cosine_to_source": 0.4402,
+            "mean_abs_rgb_error": 9.666
+          }
+        }
+      ]
+    },
+    {
+      "subject": "001",
+      "views": [
+        {
+          "slot": "front",
+          "pixels": 186699,
+          "before": {
+            "highpass_rms_relative_to_source": 0.6986,
+            "highpass_cosine_to_source": 0.1257,
+            "mean_abs_rgb_error": 17.677
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 1.0015,
+            "highpass_cosine_to_source": 0.5103,
+            "mean_abs_rgb_error": 17.689
+          }
+        },
+        {
+          "slot": "left45",
+          "pixels": 173655,
+          "before": {
+            "highpass_rms_relative_to_source": 0.6285,
+            "highpass_cosine_to_source": 0.138,
+            "mean_abs_rgb_error": 19.987
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 0.8937,
+            "highpass_cosine_to_source": 0.4512,
+            "mean_abs_rgb_error": 19.385
+          }
+        },
+        {
+          "slot": "right45",
+          "pixels": 177631,
+          "before": {
+            "highpass_rms_relative_to_source": 0.6676,
+            "highpass_cosine_to_source": 0.1104,
+            "mean_abs_rgb_error": 19.337
+          },
+          "after": {
+            "highpass_rms_relative_to_source": 0.9535,
+            "highpass_cosine_to_source": 0.4385,
+            "mean_abs_rgb_error": 18.801
+          }
+        }
+      ]
+    }
+  ]
+}

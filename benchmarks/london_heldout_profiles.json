@@ -1,0 +1,303 @@
+{
+  "dataset": "Face Research Lab London Set v5, neutral_left_profile and neutral_right_profile",
+  "reconstruction_inputs": [
+    "front",
+    "right45",
+    "left45"
+  ],
+  "evaluation_inputs": [
+    "left90",
+    "right90"
+  ],
+  "rows": [
+    {
+      "subject": "001",
+      "slot": "left90",
+      "validation_accepted": false,
+      "landmarks_detected": 0,
+      "dense_landmarker_detected": false,
+      "validation_method": "mediapipe",
+      "validation_errors": [
+        "Yüz bulunamadı. Yüzünüzü kadrajın ortasına alın."
+      ],
+      "fitted_surface": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": -1,
+        "non_nasal_anchor_samples": 152,
+        "nasal_samples": 74,
+        "segmented_face_height_px": 571.6,
+        "alignment_median_abs_x_px": 2.01,
+        "scale_px_per_model_mm": 2.413,
+        "roll_deg": 5.15,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 5.65,
+        "nasal_p95_abs_x_px": 27.54,
+        "nasal_mean_signed_x_px": -1.37,
+        "nasal_median_percent_of_segmented_face_height": 0.99
+      },
+      "template_control": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": -1,
+        "non_nasal_anchor_samples": 150,
+        "nasal_samples": 75,
+        "segmented_face_height_px": 571.6,
+        "alignment_median_abs_x_px": 1.9,
+        "scale_px_per_model_mm": 2.569,
+        "roll_deg": 4.44,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 21.74,
+        "nasal_p95_abs_x_px": 27.36,
+        "nasal_mean_signed_x_px": 12.55,
+        "nasal_median_percent_of_segmented_face_height": 3.8
+      },
+      "same_source_rows": {
+        "source_scanlines": 118,
+        "y_start": 664,
+        "y_end": 781,
+        "fitted_median_abs_x_px": 5.4,
+        "template_median_abs_x_px": 22.99
+      }
+    },
+    {
+      "subject": "001",
+      "slot": "right90",
+      "validation_accepted": false,
+      "landmarks_detected": 0,
+      "dense_landmarker_detected": false,
+      "validation_method": "mediapipe",
+      "validation_errors": [
+        "Yüz bulunamadı. Yüzünüzü kadrajın ortasına alın."
+      ],
+      "fitted_surface": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": 1,
+        "non_nasal_anchor_samples": 152,
+        "nasal_samples": 74,
+        "segmented_face_height_px": 588.5,
+        "alignment_median_abs_x_px": 4.43,
+        "scale_px_per_model_mm": 3.412,
+        "roll_deg": 1.95,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 17.32,
+        "nasal_p95_abs_x_px": 25.34,
+        "nasal_mean_signed_x_px": 5.58,
+        "nasal_median_percent_of_segmented_face_height": 2.94
+      },
+      "template_control": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": 1,
+        "non_nasal_anchor_samples": 150,
+        "nasal_samples": 75,
+        "segmented_face_height_px": 588.5,
+        "alignment_median_abs_x_px": 3.87,
+        "scale_px_per_model_mm": 3.141,
+        "roll_deg": 0.89,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 31.24,
+        "nasal_p95_abs_x_px": 44.34,
+        "nasal_mean_signed_x_px": 22.38,
+        "nasal_median_percent_of_segmented_face_height": 5.31
+      },
+      "same_source_rows": {
+        "source_scanlines": 155,
+        "y_start": 564,
+        "y_end": 718,
+        "fitted_median_abs_x_px": 16.66,
+        "template_median_abs_x_px": 32.2
+      }
+    },
+    {
+      "subject": "083",
+      "slot": "left90",
+      "validation_accepted": false,
+      "landmarks_detected": 0,
+      "dense_landmarker_detected": false,
+      "validation_method": "mediapipe",
+      "validation_errors": [
+        "Yüz bulunamadı. Yüzünüzü kadrajın ortasına alın."
+      ],
+      "fitted_surface": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": -1,
+        "non_nasal_anchor_samples": 151,
+        "nasal_samples": 73,
+        "segmented_face_height_px": 563.2,
+        "alignment_median_abs_x_px": 1.63,
+        "scale_px_per_model_mm": 2.782,
+        "roll_deg": -7.89,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 14.98,
+        "nasal_p95_abs_x_px": 17.84,
+        "nasal_mean_signed_x_px": -14.0,
+        "nasal_median_percent_of_segmented_face_height": 2.66
+      },
+      "template_control": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": -1,
+        "non_nasal_anchor_samples": 150,
+        "nasal_samples": 75,
+        "segmented_face_height_px": 563.2,
+        "alignment_median_abs_x_px": 4.41,
+        "scale_px_per_model_mm": 2.309,
+        "roll_deg": -9.06,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 25.37,
+        "nasal_p95_abs_x_px": 28.05,
+        "nasal_mean_signed_x_px": -16.3,
+        "nasal_median_percent_of_segmented_face_height": 4.5
+      },
+      "same_source_rows": {
+        "source_scanlines": 97,
+        "y_start": 574,
+        "y_end": 670,
+        "fitted_median_abs_x_px": 14.19,
+        "template_median_abs_x_px": 26.3
+      }
+    },
+    {
+      "subject": "083",
+      "slot": "right90",
+      "validation_accepted": false,
+      "landmarks_detected": 0,
+      "dense_landmarker_detected": false,
+      "validation_method": "mediapipe",
+      "validation_errors": [
+        "Yüz bulunamadı. Yüzünüzü kadrajın ortasına alın."
+      ],
+      "fitted_surface": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": 1,
+        "non_nasal_anchor_samples": 151,
+        "nasal_samples": 73,
+        "segmented_face_height_px": 582.2,
+        "alignment_median_abs_x_px": 2.25,
+        "scale_px_per_model_mm": 2.89,
+        "roll_deg": -5.3,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 14.89,
+        "nasal_p95_abs_x_px": 18.13,
+        "nasal_mean_signed_x_px": -14.72,
+        "nasal_median_percent_of_segmented_face_height": 2.56
+      },
+      "template_control": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": 1,
+        "non_nasal_anchor_samples": 150,
+        "nasal_samples": 75,
+        "segmented_face_height_px": 582.2,
+        "alignment_median_abs_x_px": 12.12,
+        "scale_px_per_model_mm": 3.015,
+        "roll_deg": -0.24,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 39.08,
+        "nasal_p95_abs_x_px": 50.73,
+        "nasal_mean_signed_x_px": 30.4,
+        "nasal_median_percent_of_segmented_face_height": 6.71
+      },
+      "same_source_rows": {
+        "source_scanlines": 111,
+        "y_start": 580,
+        "y_end": 690,
+        "fitted_median_abs_x_px": 15.45,
+        "template_median_abs_x_px": 30.89
+      }
+    },
+    {
+      "subject": "173",
+      "slot": "left90",
+      "validation_accepted": false,
+      "landmarks_detected": 0,
+      "dense_landmarker_detected": false,
+      "validation_method": "mediapipe",
+      "validation_errors": [
+        "Yüz bulunamadı. Yüzünüzü kadrajın ortasına alın."
+      ],
+      "fitted_surface": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": -1,
+        "non_nasal_anchor_samples": 154,
+        "nasal_samples": 71,
+        "segmented_face_height_px": 628.6,
+        "alignment_median_abs_x_px": 4.55,
+        "scale_px_per_model_mm": 3.297,
+        "roll_deg": 4.76,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 5.59,
+        "nasal_p95_abs_x_px": 41.83,
+        "nasal_mean_signed_x_px": -11.61,
+        "nasal_median_percent_of_segmented_face_height": 0.89
+      },
+      "template_control": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": -1,
+        "non_nasal_anchor_samples": 150,
+        "nasal_samples": 75,
+        "segmented_face_height_px": 628.6,
+        "alignment_median_abs_x_px": 5.04,
+        "scale_px_per_model_mm": 2.809,
+        "roll_deg": 1.08,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 11.48,
+        "nasal_p95_abs_x_px": 36.59,
+        "nasal_mean_signed_x_px": 1.74,
+        "nasal_median_percent_of_segmented_face_height": 1.83
+      },
+      "same_source_rows": {
+        "source_scanlines": 141,
+        "y_start": 589,
+        "y_end": 729,
+        "fitted_median_abs_x_px": 5.03,
+        "template_median_abs_x_px": 11.42
+      }
+    },
+    {
+      "subject": "173",
+      "slot": "right90",
+      "validation_accepted": false,
+      "landmarks_detected": 0,
+      "dense_landmarker_detected": false,
+      "validation_method": "mediapipe",
+      "validation_errors": [
+        "Yüz bulunamadı. Yüzünüzü kadrajın ortasına alın."
+      ],
+      "fitted_surface": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": 1,
+        "non_nasal_anchor_samples": 154,
+        "nasal_samples": 71,
+        "segmented_face_height_px": 622.3,
+        "alignment_median_abs_x_px": 5.54,
+        "scale_px_per_model_mm": 3.262,
+        "roll_deg": 3.63,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 7.37,
+        "nasal_p95_abs_x_px": 37.71,
+        "nasal_mean_signed_x_px": -5.78,
+        "nasal_median_percent_of_segmented_face_height": 1.19
+      },
+      "template_control": {
+        "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+        "signed_orientation": 1,
+        "non_nasal_anchor_samples": 150,
+        "nasal_samples": 75,
+        "segmented_face_height_px": 622.3,
+        "alignment_median_abs_x_px": 4.06,
+        "scale_px_per_model_mm": 2.551,
+        "roll_deg": 2.14,
+        "scoreable": true,
+        "nasal_median_abs_x_px": 7.5,
+        "nasal_p95_abs_x_px": 35.77,
+        "nasal_mean_signed_x_px": 0.33,
+        "nasal_median_percent_of_segmented_face_height": 1.21
+      },
+      "same_source_rows": {
+        "source_scanlines": 129,
+        "y_start": 590,
+        "y_end": 718,
+        "fitted_median_abs_x_px": 5.83,
+        "template_median_abs_x_px": 7.56
+      }
+    }
+  ],
+  "protocol": "Frozen neutral three-view reconstruction. No profile contributed to geometry, UV texture or training. MediaPipe validation success is reported independently. Profile comparison uses the 2D outer RGB/background boundary near the independently segmented foreground, fixed nominal ±90° orthographic view and scale, roll and translation fitted on forehead/lip/chin rows only. The nasal band is excluded from that fit. Pixel errors are horizontal silhouette disagreements, not anatomical landmark reprojection or 3D distances. Camera yaw, projection, skin masks, crop and pose residuals may bias results. Template is aligned by the same rule."
+}

@@ -1,0 +1,161 @@
+{
+  "protocol": "Three real London adults. Compare output vertices to the exact same tessellated, unopened alar surface. Depth is a prior. In the separate photographic check, leave frontal RGB out of aperture fitting and compare estimated center to the intensity-derived shadow center in that frontal image; the shared baseline shape and cameras still use three-view landmarks. Distances are projected pixels. No independent anatomical lumen scan or depth labels.",
+  "rows": [
+    {
+      "person": "001",
+      "sides": {
+        "right": {
+          "opening_sources": [
+            "front",
+            "right45"
+          ],
+          "depth_method": "bounded_anatomical_prior",
+          "estimated_inward_depth_mm": 4.102,
+          "estimated_rim_height_mm": 0.579,
+          "aperture_vertices": 104,
+          "median_mesh_change_at_core_mm": 3.859,
+          "core_confidence_cap": 0.18,
+          "core_mean_rgb_level_before_after": [
+            53.95,
+            34.74
+          ],
+          "withheld_frontal_shadow_center_error_px": {
+            "anatomical_seed": 6.251,
+            "other_views_fit": 7.66,
+            "other_views_used": [
+              "right45"
+            ]
+          }
+        },
+        "left": {
+          "opening_sources": [
+            "front",
+            "left45"
+          ],
+          "depth_method": "bounded_anatomical_prior",
+          "estimated_inward_depth_mm": 1.966,
+          "estimated_rim_height_mm": 0.277,
+          "aperture_vertices": 77,
+          "median_mesh_change_at_core_mm": 1.862,
+          "core_confidence_cap": 0.18,
+          "core_mean_rgb_level_before_after": [
+            83.39,
+            53.61
+          ],
+          "withheld_frontal_shadow_center_error_px": {
+            "anatomical_seed": 9.598,
+            "other_views_fit": 13.68,
+            "other_views_used": [
+              "left45"
+            ]
+          }
+        }
+      },
+      "surface_intersections": 0
+    },
+    {
+      "person": "083",
+      "sides": {
+        "right": {
+          "opening_sources": [
+            "front",
+            "right45"
+          ],
+          "depth_method": "bounded_anatomical_prior",
+          "estimated_inward_depth_mm": 3.543,
+          "estimated_rim_height_mm": 0.5,
+          "aperture_vertices": 109,
+          "median_mesh_change_at_core_mm": 3.443,
+          "core_confidence_cap": 0.18,
+          "core_mean_rgb_level_before_after": [
+            49.48,
+            31.69
+          ],
+          "withheld_frontal_shadow_center_error_px": {
+            "anatomical_seed": 5.382,
+            "other_views_fit": 6.907,
+            "other_views_used": [
+              "right45"
+            ]
+          }
+        },
+        "left": {
+          "opening_sources": [
+            "front",
+            "left45"
+          ],
+          "depth_method": "bounded_anatomical_prior",
+          "estimated_inward_depth_mm": 3.543,
+          "estimated_rim_height_mm": 0.5,
+          "aperture_vertices": 82,
+          "median_mesh_change_at_core_mm": 3.433,
+          "core_confidence_cap": 0.18,
+          "core_mean_rgb_level_before_after": [
+            57.78,
+            37.44
+          ],
+          "withheld_frontal_shadow_center_error_px": {
+            "anatomical_seed": 10.349,
+            "other_views_fit": 9.127,
+            "other_views_used": [
+              "left45"
+            ]
+          }
+        }
+      },
+      "surface_intersections": 0
+    },
+    {
+      "person": "173",
+      "sides": {
+        "right": {
+          "opening_sources": [
+            "front",
+            "right45"
+          ],
+          "depth_method": "bounded_anatomical_prior",
+          "estimated_inward_depth_mm": 3.883,
+          "estimated_rim_height_mm": 0.548,
+          "aperture_vertices": 98,
+          "median_mesh_change_at_core_mm": 3.726,
+          "core_confidence_cap": 0.18,
+          "core_mean_rgb_level_before_after": [
+            55.56,
+            35.48
+          ],
+          "withheld_frontal_shadow_center_error_px": {
+            "anatomical_seed": 10.165,
+            "other_views_fit": 7.172,
+            "other_views_used": [
+              "right45"
+            ]
+          }
+        },
+        "left": {
+          "opening_sources": [
+            "front",
+            "left45"
+          ],
+          "depth_method": "bounded_anatomical_prior",
+          "estimated_inward_depth_mm": 3.61,
+          "estimated_rim_height_mm": 0.51,
+          "aperture_vertices": 85,
+          "median_mesh_change_at_core_mm": 3.36,
+          "core_confidence_cap": 0.18,
+          "core_mean_rgb_level_before_after": [
+            95.88,
+            61.52
+          ],
+          "withheld_frontal_shadow_center_error_px": {
+            "anatomical_seed": 9.167,
+            "other_views_fit": 11.892,
+            "other_views_used": [
+              "left45"
+            ]
+          }
+        }
+      },
+      "surface_intersections": 0
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "dataset": "Face Research Lab London Set v5",
+  "protocol": "All five photos served as reconstruction inputs. These are functional input-fit measurements, not withheld accuracy or clinical measurements.",
+  "cases": [
+    {
+      "subject": "001",
+      "profiles": [
+        {
+          "slot": "right90",
+          "detector_score": 0.91431,
+          "dense_landmarks": 0,
+          "source_outline_rows": 214,
+          "geometry_constraint_accepted": true,
+          "camera_metrics": {
+            "profile_yaw_deg": 76.8217642160954,
+            "profile_pitch_deg": 3.8099827334382,
+            "eye_mouth_reprojection_median_px": 13.325984486935853,
+            "slot": "right90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 14.63286608805771,
+            "after_median_abs_contour_px": 7.314605815878622
+          },
+          "texture_contribution_fraction": 0.12177808359706571
+        },
+        {
+          "slot": "left90",
+          "detector_score": 0.89827,
+          "dense_landmarks": 0,
+          "source_outline_rows": 212,
+          "geometry_constraint_accepted": true,
+          "camera_metrics": {
+            "profile_yaw_deg": -66.86458510656162,
+            "profile_pitch_deg": 6.707856472564016,
+            "eye_mouth_reprojection_median_px": 4.348291923010417,
+            "slot": "left90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 7.946323126882135,
+            "after_median_abs_contour_px": 2.7370257143337255
+          },
+          "texture_contribution_fraction": 0.09691084423549069
+        }
+      ],
+      "excluded": [],
+      "max_profile_displacement_mm": 3.0525034731033074,
+      "edited_glb_bytes": 600824,
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "dense_edit_on_sparse_http_status": 422,
+      "http_upload_to_export_s": 2.564
+    },
+    {
+      "subject": "083",
+      "profiles": [
+        {
+          "slot": "right90",
+          "detector_score": 0.86577,
+          "dense_landmarks": 0,
+          "source_outline_rows": 246,
+          "geometry_constraint_accepted": true,
+          "camera_metrics": {
+            "profile_yaw_deg": 81.73644812059894,
+            "profile_pitch_deg": -1.445668130140515,
+            "eye_mouth_reprojection_median_px": 7.035402015570533,
+            "slot": "right90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 18.971589633601866,
+            "after_median_abs_contour_px": 7.790085264187383
+          },
+          "texture_contribution_fraction": 0.07551997353717507
+        },
+        {
+          "slot": "left90",
+          "detector_score": 0.87119,
+          "dense_landmarks": 0,
+          "source_outline_rows": 225,
+          "geometry_constraint_accepted": true,
+          "camera_metrics": {
+            "profile_yaw_deg": -78.73409361228215,
+            "profile_pitch_deg": -4.280502809291454,
+            "eye_mouth_reprojection_median_px": 20.742272810357935,
+            "slot": "left90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 12.062709044692895,
+            "after_median_abs_contour_px": 1.798265090575967
+          },
+          "texture_contribution_fraction": 0.0871370679818814
+        }
+      ],
+      "excluded": [],
+      "max_profile_displacement_mm": 3.986943226553059,
+      "edited_glb_bytes": 570072,
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "dense_edit_on_sparse_http_status": 422,
+      "http_upload_to_export_s": 2.886
+    },
+    {
+      "subject": "173",
+      "profiles": [
+        {
+          "slot": "right90",
+          "detector_score": 0.89298,
+          "dense_landmarks": 0,
+          "source_outline_rows": 211,
+          "geometry_constraint_accepted": true,
+          "camera_metrics": {
+            "profile_yaw_deg": 81.43683407885604,
+            "profile_pitch_deg": 2.2535305651668964,
+            "eye_mouth_reprojection_median_px": 3.7662773016971465,
+            "slot": "right90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 17.69080225014045,
+            "after_median_abs_contour_px": 7.331255090830382
+          },
+          "texture_contribution_fraction": 0.08734441976867423
+        },
+        {
+          "slot": "left90",
+          "detector_score": 0.89746,
+          "dense_landmarks": 0,
+          "source_outline_rows": 213,
+          "geometry_constraint_accepted": true,
+          "camera_metrics": {
+            "profile_yaw_deg": -75.41333247834328,
+            "profile_pitch_deg": 2.2663285419015864,
+            "eye_mouth_reprojection_median_px": 9.354666460529664,
+            "slot": "left90",
+            "contour_samples": 40,
+            "before_median_abs_contour_px": 14.989560416652495,
+            "after_median_abs_contour_px": 4.35452251527812
+          },
+          "texture_contribution_fraction": 0.10091278216400329
+        }
+      ],
+      "excluded": [],
+      "max_profile_displacement_mm": 4.375472711902461,
+      "edited_glb_bytes": 725692,
+      "texture_size": [
+        1024,
+        1024
+      ],
+      "dense_edit_on_sparse_http_status": 422,
+      "http_upload_to_export_s": 2.63
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "measurement": "Mean and median absolute projected dorsal-fold discrepancy in measured camera pixels. The same input-photo traces and image scanlines are used before and after. This is an in-sample image-fit metric.",
+  "subjects": {
+    "uploaded": {
+      "method": "oblique_dorsal_contour",
+      "views": [
+        {
+          "slot": "left45",
+          "supported_rows": 59,
+          "before_mean_px": 8.67517702825429,
+          "after_mean_px": 0.9918487385301116,
+          "before_median_px": 8.931191894531215,
+          "after_median_px": 0.9939262612227822
+        },
+        {
+          "slot": "right45",
+          "supported_rows": 58,
+          "before_mean_px": 6.568770583160733,
+          "after_mean_px": 0.8220933554722772,
+          "before_median_px": 6.017268925895438,
+          "after_median_px": 0.5881343868496174
+        }
+      ],
+      "max_displacement_mm": 6.795712414475265,
+      "status": "fitted"
+    },
+    "london016": {
+      "method": "oblique_dorsal_contour",
+      "views": [],
+      "max_displacement_mm": 0.0,
+      "status": "inconsistent_or_already_aligned"
+    },
+    "london083": {
+      "method": "oblique_dorsal_contour",
+      "views": [
+        {
+          "slot": "left45",
+          "supported_rows": 43,
+          "before_mean_px": 16.8691676989882,
+          "after_mean_px": 5.476105381095506,
+          "before_median_px": 17.99182414336957,
+          "after_median_px": 6.637246796040927
+        },
+        {
+          "slot": "right45",
+          "supported_rows": 47,
+          "before_mean_px": 18.65180091503527,
+          "after_mean_px": 5.721640537583682,
+          "before_median_px": 20.006665210992455,
+          "after_median_px": 4.701404909437201
+        }
+      ],
+      "max_displacement_mm": 5.857752525704523,
+      "status": "fitted"
+    },
+    "hsrd0040": {
+      "method": "oblique_dorsal_contour",
+      "views": [
+        {
+          "slot": "left45",
+          "supported_rows": 58,
+          "before_mean_px": 8.374259211296481,
+          "after_mean_px": 2.0476302749460378,
+          "before_median_px": 5.494176319581481,
+          "after_median_px": 1.0830954866253535
+        },
+        {
+          "slot": "right45",
+          "supported_rows": 57,
+          "before_mean_px": 8.575934541181088,
+          "after_mean_px": 1.9536483924049535,
+          "before_median_px": 5.037840950791317,
+          "after_median_px": 1.1629766872050595
+        }
+      ],
+      "max_displacement_mm": 6.431377206901699,
+      "status": "fitted"
+    },
+    "london120": {
+      "method": "oblique_dorsal_contour",
+      "views": [
+        {
+          "slot": "left45",
+          "supported_rows": 37,
+          "before_mean_px": 10.574938554930817,
+          "after_mean_px": 7.43052790647134,
+          "before_median_px": 4.336051779733623,
+          "after_median_px": 4.928854707799076
+        },
+        {
+          "slot": "right45",
+          "supported_rows": 58,
+          "before_mean_px": 6.896025063402172,
+          "after_mean_px": 3.011262679455007,
+          "before_median_px": 6.720759055983876,
+          "after_median_px": 2.9706486232546467
+        }
+      ],
+      "max_displacement_mm": 3.2042435915989707,
+      "status": "fitted"
+    },
+    "bottom_capture": {
+      "method": "oblique_dorsal_contour",
+      "views": [
+        {
+          "slot": "left45",
+          "supported_rows": 59,
+          "before_mean_px": 11.359725421849456,
+          "after_mean_px": 3.2766174576019647,
+          "before_median_px": 11.169567073768253,
+          "after_median_px": 3.1126506215114773
+        },
+        {
+          "slot": "right45",
+          "supported_rows": 57,
+          "before_mean_px": 7.061782494537521,
+          "after_mean_px": 1.405518485524555,
+          "before_median_px": 6.723213178294539,
+          "after_median_px": 1.1068538160926664
+        }
+      ],
+      "max_displacement_mm": 5.818661361002581,
+      "status": "fitted"
+    }
+  }
+}

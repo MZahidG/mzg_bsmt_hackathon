@@ -1,0 +1,65 @@
+{
+  "source": "Gros & Straub 2019 / Mendeley xgg8xcscr5.v1 / volunteer 5 / CC BY 4.0",
+  "still_source": "Separate 5/high.MP4 take; JPEG stills extracted, not separate phone photos.",
+  "still_frame_indices": {
+    "front": 240,
+    "right45": 40,
+    "left45": 180
+  },
+  "clip_source": "5/med.MP4; contiguous start at 0.0 s; resized only",
+  "clip_frames": 240,
+  "clip_fps": 29.97002997002997,
+  "duration_s": 8.008,
+  "codec": "avc1",
+  "selected": [
+    {
+      "index": 92,
+      "second": 3.0697,
+      "yaw": 22.25,
+      "pitch": -5.26
+    },
+    {
+      "index": 100,
+      "second": 3.3367,
+      "yaw": 8.29,
+      "pitch": -6.06
+    },
+    {
+      "index": 131,
+      "second": 4.371,
+      "yaw": -18.35,
+      "pitch": -5.47
+    },
+    {
+      "index": 154,
+      "second": 5.1385,
+      "yaw": -30.64,
+      "pitch": -2.3
+    }
+  ],
+  "video_texture_fractions": [
+    0.13498616336877112,
+    0.0872140186454213,
+    0.09396008368128293,
+    0.11357054057986575
+  ],
+  "selection_s": 0.685,
+  "engine": "fast",
+  "photo_only_s": {
+    "multiview_fit_calibration_s": 0.0786430409643799,
+    "texture_s": 0.37477379105985165,
+    "scalp_segmentation_projection_s": 0.8546818330651149,
+    "dense_refinement_s": 3.33995558321476e-07,
+    "mesh_and_atlas_write_s": 0.055391250061802566,
+    "reconstruction_total_s": 1.3646646660054103
+  },
+  "photo_plus_video_s": {
+    "multiview_fit_calibration_s": 0.1333614579634741,
+    "texture_s": 0.5801664169412106,
+    "scalp_segmentation_projection_s": 1.4962097080424428,
+    "dense_refinement_s": 6.25033862888813e-07,
+    "mesh_and_atlas_write_s": 0.025472500012256205,
+    "reconstruction_total_s": 2.2365982909686863
+  },
+  "median_observed_face_coordinate_change_estimated_mm": 1.5236
+}

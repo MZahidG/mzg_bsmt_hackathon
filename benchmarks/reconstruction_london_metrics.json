@@ -1,0 +1,200 @@
+[
+  {
+    "subject": "001",
+    "engine": "fast",
+    "texture": 1024,
+    "timings_s": {
+      "multiview_fit_calibration_s": 0.07656004093587399,
+      "texture_s": 0.28808199998456985,
+      "scalp_segmentation_projection_s": 0.6178414999740198,
+      "dense_refinement_s": 4.169996827840805e-07,
+      "mesh_and_atlas_write_s": 0.037211625021882355,
+      "reconstruction_total_s": 1.0209687909809873
+    },
+    "preprocessing_s": 0.12573191605042666,
+    "input_to_texture_s": 1.2106922500533983,
+    "quality": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4210834.00248343,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "reprojection": {
+      "median_landmark_reprojection_px": 2.080520176072866,
+      "median_nose_reprojection_px": 1.525692426960302,
+      "visible_face_atlas_fraction": 0.9999421464850997,
+      "minimum_triangle_area_mm2": 0.8552530083075751
+    },
+    "source_render": [
+      {
+        "slot": "front",
+        "visible_face_pixels": 192518,
+        "median_rgb_abs_difference_0_to_255": 12.0
+      },
+      {
+        "slot": "right45",
+        "visible_face_pixels": 183365,
+        "median_rgb_abs_difference_0_to_255": 9.666666984558105
+      },
+      {
+        "slot": "left45",
+        "visible_face_pixels": 179413,
+        "median_rgb_abs_difference_0_to_255": 19.66666603088379
+      }
+    ],
+    "contribution_fractions": [
+      0.25948384220590925,
+      0.3907033546519417,
+      0.349812803142149
+    ],
+    "dense_refinement": null,
+    "scalp": {
+      "cranial_uv_observed_fraction": 0.15641993119520586,
+      "source_weights": [
+        0.26166089223735617,
+        0.3404079964767901,
+        0.3979311112858537
+      ],
+      "unobserved_texture_completion": "observed_hair_colour_and_boundary_skin",
+      "crown_adjust_mm": 48.67124474104327,
+      "silhouette_views": 3,
+      "warning": null
+    }
+  },
+  {
+    "subject": "083",
+    "engine": "fast",
+    "texture": 1024,
+    "timings_s": {
+      "multiview_fit_calibration_s": 0.07636229204945266,
+      "texture_s": 0.25047958304639906,
+      "scalp_segmentation_projection_s": 0.6005001660669222,
+      "dense_refinement_s": 3.3294782042503357e-07,
+      "mesh_and_atlas_write_s": 0.024629833991639316,
+      "reconstruction_total_s": 0.9532123750541359
+    },
+    "preprocessing_s": 0.08292449999134988,
+    "input_to_texture_s": 1.0363707090727985,
+    "quality": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4263503.409135289,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "reprojection": {
+      "median_landmark_reprojection_px": 2.292050411351837,
+      "median_nose_reprojection_px": 1.5965292739641193,
+      "visible_face_atlas_fraction": 1.0,
+      "minimum_triangle_area_mm2": 0.7364086530363498
+    },
+    "source_render": [
+      {
+        "slot": "front",
+        "visible_face_pixels": 186401,
+        "median_rgb_abs_difference_0_to_255": 12.0
+      },
+      {
+        "slot": "right45",
+        "visible_face_pixels": 157784,
+        "median_rgb_abs_difference_0_to_255": 4.666666507720947
+      },
+      {
+        "slot": "left45",
+        "visible_face_pixels": 161530,
+        "median_rgb_abs_difference_0_to_255": 11.333333015441895
+      }
+    ],
+    "contribution_fractions": [
+      0.2515219632319065,
+      0.3710201273964919,
+      0.3774579093716015
+    ],
+    "dense_refinement": null,
+    "scalp": {
+      "cranial_uv_observed_fraction": 0.17814338031295085,
+      "source_weights": [
+        0.10747591217834863,
+        0.45701346028854334,
+        0.435510627533108
+      ],
+      "unobserved_texture_completion": "observed_hair_colour_and_boundary_skin",
+      "crown_adjust_mm": 49.08357481351521,
+      "silhouette_views": 3,
+      "warning": null
+    }
+  },
+  {
+    "subject": "173",
+    "engine": "fast",
+    "texture": 1024,
+    "timings_s": {
+      "multiview_fit_calibration_s": 0.07560899993404746,
+      "texture_s": 0.24067025003023446,
+      "scalp_segmentation_projection_s": 0.5656132500153035,
+      "dense_refinement_s": 6.669433787465096e-07,
+      "mesh_and_atlas_write_s": 0.02682129095774144,
+      "reconstruction_total_s": 0.9099460409488529
+    },
+    "preprocessing_s": 0.0616440410958603,
+    "input_to_texture_s": 0.9717934160726145,
+    "quality": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4043087.353449531,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "reprojection": {
+      "median_landmark_reprojection_px": 1.9960378814774165,
+      "median_nose_reprojection_px": 1.6518987433895584,
+      "visible_face_atlas_fraction": 1.0,
+      "minimum_triangle_area_mm2": 0.6001394461002877
+    },
+    "source_render": [
+      {
+        "slot": "front",
+        "visible_face_pixels": 188596,
+        "median_rgb_abs_difference_0_to_255": 14.666666984558105
+      },
+      {
+        "slot": "right45",
+        "visible_face_pixels": 166673,
+        "median_rgb_abs_difference_0_to_255": 7.333333492279053
+      },
+      {
+        "slot": "left45",
+        "visible_face_pixels": 160606,
+        "median_rgb_abs_difference_0_to_255": 9.0
+      }
+    ],
+    "contribution_fractions": [
+      0.1997645638998924,
+      0.40701863296028545,
+      0.39321680313982216
+    ],
+    "dense_refinement": null,
+    "scalp": {
+      "cranial_uv_observed_fraction": 0.17563668645619487,
+      "source_weights": [
+        0.12602509038605736,
+        0.44897245428364335,
+        0.4250024553302992
+      ],
+      "unobserved_texture_completion": "observed_hair_colour_and_boundary_skin",
+      "crown_adjust_mm": 38.26349729670495,
+      "silhouette_views": 3,
+      "warning": null
+    }
+  }
+]

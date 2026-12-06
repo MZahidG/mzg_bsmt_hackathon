@@ -1,0 +1,71 @@
+[
+  {
+    "subject": "001",
+    "vertices": 10842,
+    "triangles": 21392,
+    "cases": 50,
+    "original": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 7748748.185190164,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "failures": [],
+    "cases_limited_by_geometry_guard": 0,
+    "maximum_intersections": 0,
+    "maximum_flips": 0,
+    "max_displacement_mm": 15.356230739119926,
+    "random_seed": 20261205,
+    "random_mixed_extremes": 24
+  },
+  {
+    "subject": "083",
+    "vertices": 10842,
+    "triangles": 21392,
+    "cases": 50,
+    "original": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 5375537.500637539,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "failures": [],
+    "cases_limited_by_geometry_guard": 0,
+    "maximum_intersections": 0,
+    "maximum_flips": 0,
+    "max_displacement_mm": 15.044723113425793,
+    "random_seed": 20261205,
+    "random_mixed_extremes": 24
+  },
+  {
+    "subject": "173",
+    "vertices": 10842,
+    "triangles": 21392,
+    "cases": 50,
+    "original": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 5766367.896787769,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "failures": [],
+    "cases_limited_by_geometry_guard": 0,
+    "maximum_intersections": 0,
+    "maximum_flips": 0,
+    "max_displacement_mm": 15.364901422801783,
+    "random_seed": 20261205,
+    "random_mixed_extremes": 24
+  }
+]

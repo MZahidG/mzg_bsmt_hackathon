@@ -1,0 +1,68 @@
+[
+  {
+    "subject": "001",
+    "vertices": 9274,
+    "triangles": 18256,
+    "cases": 50,
+    "original": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4210077.190421831,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "failures": [],
+    "maximum_intersections": 0,
+    "maximum_flips": 0,
+    "max_displacement_mm": 15.356230739119926,
+    "random_seed": 20261205,
+    "random_mixed_extremes": 24
+  },
+  {
+    "subject": "083",
+    "vertices": 9274,
+    "triangles": 18256,
+    "cases": 50,
+    "original": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4263018.732146555,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "failures": [],
+    "maximum_intersections": 0,
+    "maximum_flips": 0,
+    "max_displacement_mm": 15.044723113425793,
+    "random_seed": 20261205,
+    "random_mixed_extremes": 24
+  },
+  {
+    "subject": "173",
+    "vertices": 9274,
+    "triangles": 18256,
+    "cases": 50,
+    "original": {
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4042557.73039075,
+      "valid_uv": true,
+      "self_intersecting_pairs": 0,
+      "first_intersections": []
+    },
+    "failures": [],
+    "maximum_intersections": 0,
+    "maximum_flips": 0,
+    "max_displacement_mm": 15.364901422801783,
+    "random_seed": 20261205,
+    "random_mixed_extremes": 24
+  }
+]

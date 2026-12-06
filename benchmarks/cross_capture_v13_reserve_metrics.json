@@ -1,0 +1,133 @@
+{
+  "source": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+  "revision": "fe753f2eb34ec0194511eecebbcbffa2fddb67e1",
+  "license": "CC BY 4.0, Digital Reality Lab, consenting participants, research and development use",
+  "cohort": "reserve",
+  "detector_sources_sha256": {
+    "vision.py": "9d7daf202d234e46ebfef8a2860285438adaa2bc4da46383a9ef646643f7d917",
+    "localization.py": "05e2b35b42e2bddbd40c9a2fd394897d3ad88453be7f55f966dfbc3cc208d7c0"
+  },
+  "selection": "Next two unseen person IDs by the same pinned catalogue order and lowest-indexed published pose each, selected after the initial cohort but before inspecting either new identity. No participants replaced. These subjects were not used in development or threshold tuning. The HSRD capture rig has been used previously on a different person.",
+  "captures": "Same three camera designations used on HSR0040. If the left photo is rejected, try adjacent left camera designations in fixed order, taking the first passing the ordinary validator. Errors and replacement recorded. No registration, subject parameters or capture settings tuned to scan scores.",
+  "distance": "LOD1 scan opened after reconstruction. Fit rotation, translation and isotropic scale to 18 non-nasal landmarks on the coloured scan projection. Report nearest scan-triangle distance from regular facial surface samples across 468 points (fast) or 7,257 (dense); dense nasal subset uses original 28 nasal landmark labels propagated over two subdivisions with cutoff 0.5. Excludes auxiliary alar/cranium vertices. Millimetres are in the aligned reference scan coordinates; includes scan processing, correspondence and registration error. No direct physical scale or clinical accuracy test.",
+  "counts": {
+    "attempted_people": 2,
+    "reconstructed_people": 1,
+    "scored_people": 1
+  },
+  "results": [
+    {
+      "pose": "HSR0027-Body-004",
+      "attempts": [
+        {
+          "slot": "front",
+          "camera": "A05",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "slot": "right45",
+          "camera": "F06",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "slot": "left45",
+          "camera": "B04",
+          "ok": true,
+          "errors": []
+        }
+      ],
+      "selected_photos": {
+        "front": "A05",
+        "right45": "F06",
+        "left45": "B04"
+      },
+      "engine": "hybrid",
+      "engine_version": "1.3",
+      "geometry_counts": {
+        "vertices": 12858,
+        "triangles": 25424,
+        "face_vertices": 8825,
+        "prior_vertices": 4033
+      },
+      "mesh_quality": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 3655673.210981356,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "photo_model": {
+        "all_face": {
+          "n": 7257,
+          "median_mm": 2.1953,
+          "p95_mm": 5.8488,
+          "mean_mm": 2.5035
+        },
+        "nasal": {
+          "n": 569,
+          "median_mm": 3.0167,
+          "p95_mm": 5.0778,
+          "mean_mm": 2.8018
+        },
+        "scale_after_similarity": 0.92644,
+        "anchor_rms_mm": 7.103
+      },
+      "unmodified_template": {
+        "all_face": {
+          "n": 7257,
+          "median_mm": 1.7958,
+          "p95_mm": 5.2429,
+          "mean_mm": 2.1531
+        },
+        "nasal": {
+          "n": 569,
+          "median_mm": 0.6742,
+          "p95_mm": 2.2883,
+          "mean_mm": 0.8498
+        },
+        "scale_after_similarity": 0.9886,
+        "anchor_rms_mm": 5.8894
+      },
+      "status": "scored"
+    },
+    {
+      "pose": "HSR0028-Body-010",
+      "attempts": [
+        {
+          "slot": "front",
+          "camera": "A05",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "slot": "right45",
+          "camera": "F06",
+          "ok": false,
+          "errors": [
+            "Sağ çapraz fotoğrafının açısı uygun değil (+19°). Hedef aralık +23° ile +70°. Aynalı çekim seçimini de kontrol edin.",
+            "Başınızı düz tutun ve kamerayı göz hizasına getirin."
+          ]
+        },
+        {
+          "slot": "left45",
+          "camera": "B04",
+          "ok": true,
+          "errors": []
+        }
+      ],
+      "selected_photos": {
+        "front": "A05",
+        "left45": "B04"
+      },
+      "status": "capture_rejected",
+      "reason": [
+        "Sağ çapraz fotoğrafı eksik."
+      ]
+    }
+  ]
+}

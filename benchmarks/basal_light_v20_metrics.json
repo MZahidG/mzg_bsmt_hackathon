@@ -1,0 +1,493 @@
+{
+  "tests": {
+    "fresh_capture_protocol": "Three people, two sets each. All sets independently submitted three images to /api/validate then /api/reconstruct with auto, 1024px atlas. Matched clean and perturbed sets share byte-identical front photo. Linear-light exposure, opposed white balance and broad two-dimensional brightness gradients were applied to opposing obliques before upload. No fourth photo or video entered these fits. 3 people \u00d7 2 inputs \u00d7 2 versions = 12 completed reconstruct jobs.",
+    "color": "CIE76 on common facial skin polygons in the metric space of the 512px-resampled texture atlas. Front\u2013oblique color compared only on jointly visible view pixels with alpha >196. Altered texture and nominal texture compared per texel at common UV coordinates on the same skin masks, which include bilateral cheeks/nose, forehead and chin.",
+    "geometry": "Absolute model-space displacement after similarity alignment to 14 nonnasal facial points. Subject mean over 28 canonical nasal points. Estimated model units; no clinical calipers or patient data are inferred. Rim centre and major-axis drift also reported.",
+    "holdout": "A separate genuine, manually traced lower camera frame of research volunteer 5 (Gros & Straub 2019, Mendeley Data xgg8xcscr5.v1; the three input stills came from a video recording) was kept out of fitting. PnP from 31 nonnasal landmarks (1536\u00d7864) used only for evaluation. Original trace frozen before new models were rendered. Projected area uses the boundary from the 3D geometry in that lower camera. Photometric metric uses a fixed field and relative local-contrast threshold inferred from the real, traced image and applied to both versions. One subject and uncertain camera calibration do not establish general individual accuracy.",
+    "clinical_image": "The person in the supplied screenshot is a different individual from the lower-view holdout. Original posted workspace was separately migrated using production endpoint and a new revision. Screenshot evaluation compares matched fixed WebGL camera+scale at bottom and free orbit; dark pixel count is measured relative to adjacent skin, not measured nostril size."
+  },
+  "fresh_illumination_test": {
+    "v1.9": {
+      "per_subject": {
+        "basal": {
+          "views_mean_deltaE76": {
+            "nominal": [
+              11.424,
+              9.168
+            ],
+            "altered": [
+              24.892,
+              14.396
+            ]
+          },
+          "common_atlas_deltaE76": 5.822,
+          "nose_motion_mm": 0.6446543335914612,
+          "ring": {
+            "left": {
+              "center": 0.23090060483289485,
+              "span_difference": 0.32674352443878085
+            },
+            "right": {
+              "center": 0.42191899681068473,
+              "span_difference": 0.24859713194314637
+            }
+          }
+        },
+        "clinic": {
+          "views_mean_deltaE76": {
+            "nominal": [
+              9.721,
+              24.505
+            ],
+            "altered": [
+              17.898,
+              22.763
+            ]
+          },
+          "common_atlas_deltaE76": 5.903,
+          "nose_motion_mm": 0.6877374649047852,
+          "ring": {
+            "left": {
+              "center": 0.4823952529815981,
+              "span_difference": 0.2864687803676418
+            },
+            "right": {
+              "center": 1.7521814968761635,
+              "span_difference": 0.11117063086832957
+            }
+          }
+        },
+        "london": {
+          "views_mean_deltaE76": {
+            "nominal": [
+              11.025,
+              10.332
+            ],
+            "altered": [
+              21.816,
+              17.353
+            ]
+          },
+          "common_atlas_deltaE76": 6.176,
+          "nose_motion_mm": 0.40806666016578674,
+          "ring": {
+            "left": {
+              "center": 0.2572792945608774,
+              "span_difference": 0.8013550789495749
+            },
+            "right": {
+              "center": 0.6026409436937473,
+              "span_difference": 0.023745252389046456
+            }
+          }
+        }
+      },
+      "mean_common_atlas_CIE76": 5.967,
+      "mean_perturbed_oblique_overlaps_CIE76": 19.853,
+      "mean_nasal_landmark_motion_mm": 0.58
+    },
+    "v1.10": {
+      "per_subject": {
+        "basal": {
+          "views_mean_deltaE76": {
+            "nominal": [
+              12.754,
+              9.026
+            ],
+            "altered": [
+              11.866,
+              14.956
+            ]
+          },
+          "common_atlas_deltaE76": 4.897,
+          "nose_motion_mm": 0.7798444032669067,
+          "ring": {
+            "left": {
+              "center": 0.29214019338056785,
+              "span_difference": 0.044681325781819936
+            },
+            "right": {
+              "center": 0.5949555680633264,
+              "span_difference": 0.17467144654103528
+            }
+          }
+        },
+        "clinic": {
+          "views_mean_deltaE76": {
+            "nominal": [
+              4.484,
+              6.545
+            ],
+            "altered": [
+              4.464,
+              7.331
+            ]
+          },
+          "common_atlas_deltaE76": 2.64,
+          "nose_motion_mm": 0.6955029368400574,
+          "ring": {
+            "left": {
+              "center": 0.2736753782130823,
+              "span_difference": 0.07320520655524376
+            },
+            "right": {
+              "center": 1.416595873546182,
+              "span_difference": 0.7932750526121053
+            }
+          }
+        },
+        "london": {
+          "views_mean_deltaE76": {
+            "nominal": [
+              8.398,
+              8.155
+            ],
+            "altered": [
+              8.575,
+              8.777
+            ]
+          },
+          "common_atlas_deltaE76": 2.583,
+          "nose_motion_mm": 0.19704626500606537,
+          "ring": {
+            "left": {
+              "center": 0.08468345881145381,
+              "span_difference": 0.01824226233580184
+            },
+            "right": {
+              "center": 0.9853807661653429,
+              "span_difference": 0.41283131803709594
+            }
+          }
+        }
+      },
+      "mean_common_atlas_CIE76": 3.373,
+      "mean_perturbed_oblique_overlaps_CIE76": 9.328,
+      "mean_nasal_landmark_motion_mm": 0.557
+    }
+  },
+  "held_out_basal_photo": {
+    "v1.9": {
+      "basal": {
+        "right": {
+          "manual_outline_area_px2": 286.5,
+          "predicted_outline_area_px2": 55.349,
+          "original_dark_pixels": 222,
+          "render_dark_pixels": 21,
+          "center_distance_px": 6.16,
+          "median_nonnasal_reprojection_residual_px": 7.15
+        },
+        "left": {
+          "manual_outline_area_px2": 293.0,
+          "predicted_outline_area_px2": 59.939,
+          "original_dark_pixels": 210,
+          "render_dark_pixels": 32,
+          "center_distance_px": 6.07,
+          "median_nonnasal_reprojection_residual_px": 7.15
+        }
+      },
+      "basal-light": {
+        "right": {
+          "manual_outline_area_px2": 286.5,
+          "predicted_outline_area_px2": 54.335,
+          "original_dark_pixels": 222,
+          "render_dark_pixels": 20,
+          "center_distance_px": 4.98,
+          "median_nonnasal_reprojection_residual_px": 6.8
+        },
+        "left": {
+          "manual_outline_area_px2": 293.0,
+          "predicted_outline_area_px2": 55.879,
+          "original_dark_pixels": 210,
+          "render_dark_pixels": 27,
+          "center_distance_px": 5.92,
+          "median_nonnasal_reprojection_residual_px": 6.8
+        }
+      }
+    },
+    "v1.10": {
+      "basal": {
+        "right": {
+          "manual_outline_area_px2": 286.5,
+          "predicted_outline_area_px2": 85.362,
+          "original_dark_pixels": 222,
+          "render_dark_pixels": 39,
+          "center_distance_px": 7.66,
+          "median_nonnasal_reprojection_residual_px": 7.3
+        },
+        "left": {
+          "manual_outline_area_px2": 293.0,
+          "predicted_outline_area_px2": 93.13,
+          "original_dark_pixels": 210,
+          "render_dark_pixels": 41,
+          "center_distance_px": 9.05,
+          "median_nonnasal_reprojection_residual_px": 7.3
+        }
+      },
+      "basal-light": {
+        "right": {
+          "manual_outline_area_px2": 286.5,
+          "predicted_outline_area_px2": 83.911,
+          "original_dark_pixels": 222,
+          "render_dark_pixels": 37,
+          "center_distance_px": 6.49,
+          "median_nonnasal_reprojection_residual_px": 7.2
+        },
+        "left": {
+          "manual_outline_area_px2": 293.0,
+          "predicted_outline_area_px2": 95.453,
+          "original_dark_pixels": 210,
+          "render_dark_pixels": 38,
+          "center_distance_px": 9.12,
+          "median_nonnasal_reprojection_residual_px": 7.2
+        }
+      }
+    }
+  },
+  "clinical_screenshot": {
+    "v1.9": {
+      "bottom": {
+        "right": {
+          "geometric_px2": 664,
+          "dark_px": 619,
+          "dark_axes_px": [
+            10.37,
+            87.75
+          ],
+          "center_over_rim_luma": 0.208,
+          "skin_luma": 72.9
+        },
+        "left": {
+          "geometric_px2": 2691,
+          "dark_px": 1973,
+          "dark_axes_px": [
+            25.67,
+            101.53
+          ],
+          "center_over_rim_luma": 0.464,
+          "skin_luma": 132.5
+        }
+      },
+      "rotate": {
+        "right": {
+          "geometric_px2": 256,
+          "dark_px": 207,
+          "dark_axes_px": [
+            6.48,
+            37.67
+          ],
+          "center_over_rim_luma": 0.49,
+          "skin_luma": 74.7
+        },
+        "left": {
+          "geometric_px2": 3525,
+          "dark_px": 2236,
+          "dark_axes_px": [
+            26.93,
+            85.85
+          ],
+          "center_over_rim_luma": 0.494,
+          "skin_luma": 132.8
+        }
+      }
+    },
+    "v1.10": {
+      "bottom": {
+        "right": {
+          "geometric_px2": 3768,
+          "dark_px": 3552,
+          "dark_axes_px": [
+            44.71,
+            99.93
+          ],
+          "center_over_rim_luma": 0.412,
+          "skin_luma": 70.5
+        },
+        "left": {
+          "geometric_px2": 4303,
+          "dark_px": 2641,
+          "dark_axes_px": [
+            32.36,
+            108.41
+          ],
+          "center_over_rim_luma": 0.599,
+          "skin_luma": 163.7
+        }
+      },
+      "rotate": {
+        "right": {
+          "geometric_px2": 2896,
+          "dark_px": 2705,
+          "dark_axes_px": [
+            41.47,
+            81.91
+          ],
+          "center_over_rim_luma": 0.417,
+          "skin_luma": 75.3
+        },
+        "left": {
+          "geometric_px2": 5006,
+          "dark_px": 3383,
+          "dark_axes_px": [
+            36.73,
+            89.75
+          ],
+          "center_over_rim_luma": 0.533,
+          "skin_luma": 166.6
+        }
+      }
+    }
+  },
+  "deformation_v6_guard": {
+    "archive": {
+      "endpoints_checked": 23,
+      "endpoints_with_intersecting_triangles": 0,
+      "full_mesh_combined_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 5.924,
+        "rim_mean_movement_mm": {
+          "left": 1.432,
+          "right": 2.152
+        },
+        "intersections": 0
+      },
+      "full_mesh_projection_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.054,
+        "rim_mean_movement_mm": {
+          "left": 1.25,
+          "right": 1.794
+        },
+        "intersections": 0
+      },
+      "max_browser_minus_api_mm": 3.805957035751817e-06,
+      "max_GLB_minus_api_mm": 7.3909759521484375e-06,
+      "geometry_vertices": 12858,
+      "texture_resolution": [
+        2048,
+        2048
+      ]
+    },
+    "basal": {
+      "endpoints_checked": 23,
+      "endpoints_with_intersecting_triangles": 0,
+      "full_mesh_combined_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 6.45,
+        "rim_mean_movement_mm": {
+          "left": 1.116,
+          "right": 1.451
+        },
+        "intersections": 0
+      },
+      "full_mesh_projection_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.04,
+        "rim_mean_movement_mm": {
+          "left": 1.006,
+          "right": 1.13
+        },
+        "intersections": 0
+      },
+      "max_browser_minus_api_mm": 3.813378910422216e-06,
+      "max_GLB_minus_api_mm": 7.3909759521484375e-06,
+      "geometry_vertices": 12858,
+      "texture_resolution": [
+        1024,
+        1024
+      ]
+    },
+    "clinic": {
+      "endpoints_checked": 23,
+      "endpoints_with_intersecting_triangles": 0,
+      "full_mesh_combined_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 5.904,
+        "rim_mean_movement_mm": {
+          "left": 1.393,
+          "right": 2.384
+        },
+        "intersections": 0
+      },
+      "full_mesh_projection_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.049,
+        "rim_mean_movement_mm": {
+          "left": 1.124,
+          "right": 1.801
+        },
+        "intersections": 0
+      },
+      "max_browser_minus_api_mm": 3.8106445288121904e-06,
+      "max_GLB_minus_api_mm": 7.3909759521484375e-06,
+      "geometry_vertices": 12858,
+      "texture_resolution": [
+        1024,
+        1024
+      ]
+    },
+    "london": {
+      "endpoints_checked": 23,
+      "endpoints_with_intersecting_triangles": 0,
+      "full_mesh_combined_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 5.825,
+        "rim_mean_movement_mm": {
+          "left": 2.166,
+          "right": 1.523
+        },
+        "intersections": 0
+      },
+      "full_mesh_projection_check": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.299,
+        "rim_mean_movement_mm": {
+          "left": 1.958,
+          "right": 1.36
+        },
+        "intersections": 0
+      },
+      "max_browser_minus_api_mm": 3.8130859394414074e-06,
+      "max_GLB_minus_api_mm": 7.3909759521484375e-06,
+      "geometry_vertices": 12858,
+      "texture_resolution": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "clinical_tip_prior_manual_trace_native_pixels": {
+    "v1.9": {
+      "right45": {
+        "mean_contour_distance_px": 1.42,
+        "p90_distance_px": 1.8,
+        "dome_mean_px": 1.39,
+        "lower_mean_px": 1.44,
+        "apex_horizontal_gap_px": 1.2
+      },
+      "left45": {
+        "mean_contour_distance_px": 0.61,
+        "p90_distance_px": 1.07,
+        "dome_mean_px": 0.61,
+        "lower_mean_px": 0.6,
+        "apex_horizontal_gap_px": 0.7
+      }
+    },
+    "v1.10": {
+      "right45": {
+        "mean_contour_distance_px": 1.39,
+        "p90_distance_px": 1.8,
+        "dome_mean_px": 1.39,
+        "lower_mean_px": 1.4,
+        "apex_horizontal_gap_px": 1.2
+      },
+      "left45": {
+        "mean_contour_distance_px": 0.6,
+        "p90_distance_px": 1.08,
+        "dome_mean_px": 0.61,
+        "lower_mean_px": 0.58,
+        "apex_horizontal_gap_px": 0.7
+      }
+    }
+  }
+}

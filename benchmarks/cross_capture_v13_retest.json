@@ -1,0 +1,99 @@
+{
+  "source": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+  "revision": "fe753f2eb34ec0194511eecebbcbffa2fddb67e1",
+  "license": "CC BY 4.0, Digital Reality Lab, consenting participants, research and development use",
+  "cohort": "diagnostic",
+  "detector_sources_sha256": {
+    "vision.py": "9d7daf202d234e46ebfef8a2860285438adaa2bc4da46383a9ef646643f7d917",
+    "localization.py": "05e2b35b42e2bddbd40c9a2fd394897d3ad88453be7f55f966dfbc3cc208d7c0"
+  },
+  "selection": "Repeat the originally rejected HSR0015 capture after changing face localization. The original failure informed debugging. This diagnostic is excluded from both independent scores.",
+  "captures": "Same three camera designations used on HSR0040. If the left photo is rejected, try adjacent left camera designations in fixed order, taking the first passing the ordinary validator. Errors and replacement recorded. No registration, subject parameters or capture settings tuned to scan scores.",
+  "distance": "LOD1 scan opened after reconstruction. Fit rotation, translation and isotropic scale to 18 non-nasal landmarks on the coloured scan projection. Report nearest scan-triangle distance from regular facial surface samples across 468 points (fast) or 7,257 (dense); dense nasal subset uses original 28 nasal landmark labels propagated over two subdivisions with cutoff 0.5. Excludes auxiliary alar/cranium vertices. Millimetres are in the aligned reference scan coordinates; includes scan processing, correspondence and registration error. No direct physical scale or clinical accuracy test.",
+  "counts": {
+    "attempted_people": 1,
+    "reconstructed_people": 1,
+    "scored_people": 1
+  },
+  "results": [
+    {
+      "pose": "HSR0015-Body-009",
+      "attempts": [
+        {
+          "slot": "front",
+          "camera": "A05",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "slot": "right45",
+          "camera": "F06",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "slot": "left45",
+          "camera": "B04",
+          "ok": true,
+          "errors": []
+        }
+      ],
+      "selected_photos": {
+        "front": "A05",
+        "right45": "F06",
+        "left45": "B04"
+      },
+      "engine": "hybrid",
+      "engine_version": "1.3",
+      "geometry_counts": {
+        "vertices": 12858,
+        "triangles": 25424,
+        "face_vertices": 8825,
+        "prior_vertices": 4033
+      },
+      "mesh_quality": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 2835052.077508298,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "photo_model": {
+        "all_face": {
+          "n": 7257,
+          "median_mm": 1.5556,
+          "p95_mm": 6.6902,
+          "mean_mm": 2.2178
+        },
+        "nasal": {
+          "n": 569,
+          "median_mm": 2.5109,
+          "p95_mm": 3.9893,
+          "mean_mm": 2.4084
+        },
+        "scale_after_similarity": 0.81814,
+        "anchor_rms_mm": 2.9066
+      },
+      "unmodified_template": {
+        "all_face": {
+          "n": 7257,
+          "median_mm": 1.5625,
+          "p95_mm": 6.9687,
+          "mean_mm": 2.3559
+        },
+        "nasal": {
+          "n": 569,
+          "median_mm": 1.0713,
+          "p95_mm": 2.6358,
+          "mean_mm": 1.1539
+        },
+        "scale_after_similarity": 0.91649,
+        "anchor_rms_mm": 4.9053
+      },
+      "status": "scored"
+    }
+  ]
+}

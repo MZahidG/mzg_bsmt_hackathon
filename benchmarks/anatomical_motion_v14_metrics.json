@@ -1,0 +1,393 @@
+{
+  "protocol": "On each immutable reconstructed head, test each of the 12 sliders at both endpoints, all minima, all maxima and 24 mixed extremes (seed 20261205). Count inverted triangles and intersections in the moving region after applying the same orientation guard as the studio. Also test the four widths at both endpoints on both individual sides; measure requested lateral excursion at the selected anchor and residual displacement of its contralateral mate. This is a geometry stress test. It does not measure postoperative or perceptual accuracy.",
+  "deformation_version": 3,
+  "deformation_source_sha256": {
+    "__init__.py": "e1f2762122eecce7cbc17febe7c8afe71b566da655295e77a370e1226d5de5a2",
+    "alar.py": "bcb72ecb1b8b06da77f659464e03b4fe23788b93a2fb8c608cb113aa64fa971c",
+    "basis.py": "8911444bb78a9a2bed3f358694fca30f9be8b40256ad35e58b1f86ddde7b4781",
+    "dorsum.py": "3e781c8bfd48440a0f4077bb7e33e008e9f6add03b3089a694f1386abc0f1039",
+    "tip.py": "146ae2ac7183525093c79d5e4ae212b157b4ae8251c5b37157fed6b6d1e84933"
+  },
+  "results": [
+    {
+      "subject": "London120",
+      "vertices": 12858,
+      "triangles": 25424,
+      "cases": 50,
+      "original": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 5703902.652057525,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "failures": [],
+      "cases_limited_by_geometry_guard": 0,
+      "maximum_intersections": 0,
+      "maximum_flips": 0,
+      "max_displacement_mm": 13.636161635442951,
+      "random_seed": 20261205,
+      "random_mixed_extremes": 24,
+      "single_tool_guard_fractions_min_max": {
+        "hump": [
+          1.0,
+          1.0
+        ],
+        "projection": [
+          1.0,
+          1.0
+        ],
+        "rotation": [
+          1.0,
+          1.0
+        ],
+        "tip_width": [
+          1.0,
+          1.0
+        ],
+        "base_width": [
+          1.0,
+          1.0
+        ],
+        "bridge_width": [
+          1.0,
+          1.0
+        ],
+        "root": [
+          1.0,
+          1.0
+        ],
+        "length": [
+          1.0,
+          1.0
+        ],
+        "columella": [
+          1.0,
+          1.0
+        ],
+        "flare": [
+          1.0,
+          1.0
+        ],
+        "straighten": [
+          1.0,
+          1.0
+        ],
+        "supratip": [
+          1.0,
+          1.0
+        ]
+      },
+      "unilateral_width_extremes": {
+        "tip_width": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "base_width": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "bridge_width": {
+          "max_applied_handle_error_mm": 1e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "flare": {
+          "max_applied_handle_error_mm": 1e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        }
+      }
+    },
+    {
+      "subject": "London083",
+      "vertices": 12858,
+      "triangles": 25424,
+      "cases": 50,
+      "original": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 5540777.693158113,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "failures": [],
+      "cases_limited_by_geometry_guard": 2,
+      "maximum_intersections": 0,
+      "maximum_flips": 0,
+      "max_displacement_mm": 13.561689552936524,
+      "random_seed": 20261205,
+      "random_mixed_extremes": 24,
+      "single_tool_guard_fractions_min_max": {
+        "hump": [
+          1.0,
+          1.0
+        ],
+        "projection": [
+          1.0,
+          1.0
+        ],
+        "rotation": [
+          1.0,
+          1.0
+        ],
+        "tip_width": [
+          1.0,
+          1.0
+        ],
+        "base_width": [
+          1.0,
+          1.0
+        ],
+        "bridge_width": [
+          1.0,
+          1.0
+        ],
+        "root": [
+          1.0,
+          1.0
+        ],
+        "length": [
+          1.0,
+          1.0
+        ],
+        "columella": [
+          1.0,
+          1.0
+        ],
+        "flare": [
+          1.0,
+          1.0
+        ],
+        "straighten": [
+          1.0,
+          1.0
+        ],
+        "supratip": [
+          1.0,
+          1.0
+        ]
+      },
+      "unilateral_width_extremes": {
+        "tip_width": {
+          "max_applied_handle_error_mm": 3e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "base_width": {
+          "max_applied_handle_error_mm": 4e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "bridge_width": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "flare": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        }
+      }
+    },
+    {
+      "subject": "HSR0015-Body-009",
+      "vertices": 12858,
+      "triangles": 25424,
+      "cases": 50,
+      "original": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 2835052.077508298,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "failures": [],
+      "cases_limited_by_geometry_guard": 0,
+      "maximum_intersections": 0,
+      "maximum_flips": 0,
+      "max_displacement_mm": 14.422137828352668,
+      "random_seed": 20261205,
+      "random_mixed_extremes": 24,
+      "single_tool_guard_fractions_min_max": {
+        "hump": [
+          1.0,
+          1.0
+        ],
+        "projection": [
+          1.0,
+          1.0
+        ],
+        "rotation": [
+          1.0,
+          1.0
+        ],
+        "tip_width": [
+          1.0,
+          1.0
+        ],
+        "base_width": [
+          1.0,
+          1.0
+        ],
+        "bridge_width": [
+          1.0,
+          1.0
+        ],
+        "root": [
+          1.0,
+          1.0
+        ],
+        "length": [
+          1.0,
+          1.0
+        ],
+        "columella": [
+          1.0,
+          1.0
+        ],
+        "flare": [
+          1.0,
+          1.0
+        ],
+        "straighten": [
+          1.0,
+          1.0
+        ],
+        "supratip": [
+          1.0,
+          1.0
+        ]
+      },
+      "unilateral_width_extremes": {
+        "tip_width": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "base_width": {
+          "max_applied_handle_error_mm": 3e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "bridge_width": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "flare": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        }
+      }
+    },
+    {
+      "subject": "HSR0027-Body-004",
+      "vertices": 12858,
+      "triangles": 25424,
+      "cases": 50,
+      "original": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 3655673.210981356,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "failures": [],
+      "cases_limited_by_geometry_guard": 0,
+      "maximum_intersections": 0,
+      "maximum_flips": 0,
+      "max_displacement_mm": 14.574633801691567,
+      "random_seed": 20261205,
+      "random_mixed_extremes": 24,
+      "single_tool_guard_fractions_min_max": {
+        "hump": [
+          1.0,
+          1.0
+        ],
+        "projection": [
+          1.0,
+          1.0
+        ],
+        "rotation": [
+          1.0,
+          1.0
+        ],
+        "tip_width": [
+          1.0,
+          1.0
+        ],
+        "base_width": [
+          1.0,
+          1.0
+        ],
+        "bridge_width": [
+          1.0,
+          1.0
+        ],
+        "root": [
+          1.0,
+          1.0
+        ],
+        "length": [
+          1.0,
+          1.0
+        ],
+        "columella": [
+          1.0,
+          1.0
+        ],
+        "flare": [
+          1.0,
+          1.0
+        ],
+        "straighten": [
+          1.0,
+          1.0
+        ],
+        "supratip": [
+          1.0,
+          1.0
+        ]
+      },
+      "unilateral_width_extremes": {
+        "tip_width": {
+          "max_applied_handle_error_mm": 2e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "base_width": {
+          "max_applied_handle_error_mm": 3e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "bridge_width": {
+          "max_applied_handle_error_mm": 1e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        },
+        "flare": {
+          "max_applied_handle_error_mm": 1e-07,
+          "max_opposite_handle_motion_mm": 0.0,
+          "minimum_guard_fraction": 1.0
+        }
+      }
+    }
+  ]
+}

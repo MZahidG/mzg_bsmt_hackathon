@@ -1,0 +1,300 @@
+{
+  "protocol": {
+    "clinical_case": "The two 1536x2048 native oblique photographs were hand-traced at 16 and 13 frozen points of the visible tip, before any new image was rendered. The archived camera rendered the original mesh in WebGL. Each trace point was compared to the nearest external foreground-boundary pixel. Pixel sampling and human tracing introduce approximately 1–2 px of uncertainty. The clinical camera setup has no independent 3D reference.",
+    "other_subjects": "POST /api/sessions, /api/validate (original source files), /api/reconstruct in fresh isolated stores on 1.8 and 1.9. HSRD0027 and London115 selected before the geometry implementation was complete. London142 and 144 selected as separate blind people, both reported and neither replaced. Independent source frames and LOD1 scan did not contribute to fitting. Initial London115 regression informed development, so this subject is diagnostic; HSRD0027 results were shared while improving safeguards.",
+    "profile_metric": "True lateral photos independently segmented and aligned by one shared non-nasal 2D similarity fit to the baseline. Mean horizontal error of both versions on the same outermost quartile of the photographed nasal silhouette in native pixels. Uncalibrated unseen cameras, no physical scale or clinical inference.",
+    "scan_metric": "HSRD0027 model registered by 18 pre-existing non-nasal landmarks and a 7-DoF similarity transform to independently supplied LOD1. Nearest triangle distances in aligned scan millimeters on the same 106 canonical tip-patch vertices. Includes scan and registration errors."
+  },
+  "scan_reference": {
+    "before": {
+      "nose": {
+        "n": 569,
+        "median_mm": 2.2168,
+        "p90_mm": 4.0889,
+        "mean_mm": 2.2339
+      },
+      "tip": {
+        "n": 106,
+        "median_mm": 3.997,
+        "p90_mm": 5.1412,
+        "mean_mm": 3.5722
+      }
+    },
+    "after": {
+      "nose": {
+        "n": 569,
+        "median_mm": 1.8062,
+        "p90_mm": 3.3511,
+        "mean_mm": 1.8071
+      },
+      "tip": {
+        "n": 106,
+        "median_mm": 1.4664,
+        "p90_mm": 3.883,
+        "mean_mm": 1.7884
+      }
+    }
+  },
+  "unseen_profiles": {
+    "London115": {
+      "left90": [
+        {
+          "nose_median_px": 22.984,
+          "tip_mean_px": 13.552,
+          "tip_signed_mean_px": -7.533,
+          "tip_nrows": 39
+        },
+        {
+          "nose_median_px": 22.984,
+          "tip_mean_px": 13.552,
+          "tip_signed_mean_px": -7.533,
+          "tip_nrows": 39
+        }
+      ],
+      "right90": [
+        {
+          "nose_median_px": 15.584,
+          "tip_mean_px": 6.293,
+          "tip_signed_mean_px": -2.758,
+          "tip_nrows": 38
+        },
+        {
+          "nose_median_px": 15.584,
+          "tip_mean_px": 6.293,
+          "tip_signed_mean_px": -2.758,
+          "tip_nrows": 38
+        }
+      ]
+    },
+    "142": {
+      "left90": [
+        {
+          "nose_median_px": 4.645,
+          "tip_mean_px": 4.292,
+          "tip_signed_mean_px": 4.292,
+          "tip_nrows": 37
+        },
+        {
+          "nose_median_px": 4.645,
+          "tip_mean_px": 4.292,
+          "tip_signed_mean_px": 4.292,
+          "tip_nrows": 37
+        }
+      ],
+      "right90": [
+        {
+          "nose_median_px": 27.907,
+          "tip_mean_px": 17.075,
+          "tip_signed_mean_px": 13.869,
+          "tip_nrows": 47
+        },
+        {
+          "nose_median_px": 27.907,
+          "tip_mean_px": 17.075,
+          "tip_signed_mean_px": 13.869,
+          "tip_nrows": 47
+        }
+      ]
+    },
+    "144": {
+      "left90": [
+        {
+          "nose_median_px": 26.425,
+          "tip_mean_px": 20.741,
+          "tip_signed_mean_px": 16.665,
+          "tip_nrows": 43
+        },
+        {
+          "nose_median_px": 26.425,
+          "tip_mean_px": 20.741,
+          "tip_signed_mean_px": 16.665,
+          "tip_nrows": 43
+        }
+      ],
+      "right90": [
+        {
+          "nose_median_px": 27.921,
+          "tip_mean_px": 20.326,
+          "tip_signed_mean_px": 16.245,
+          "tip_nrows": 43
+        },
+        {
+          "nose_median_px": 27.921,
+          "tip_mean_px": 20.326,
+          "tip_signed_mean_px": 16.245,
+          "tip_nrows": 43
+        }
+      ]
+    }
+  },
+  "unseen_profile_with_one_true_lateral_supplied": {
+    "London115": {
+      "right90": [
+        {
+          "nose_median_px": 28.089,
+          "tip_mean_px": 13.532,
+          "tip_signed_mean_px": -7.827,
+          "tip_nrows": 38
+        },
+        {
+          "nose_median_px": 28.089,
+          "tip_mean_px": 13.532,
+          "tip_signed_mean_px": -7.827,
+          "tip_nrows": 38
+        }
+      ]
+    }
+  },
+  "fresh_subject_outcomes": {
+    "London115": {
+      "photos_validated": 3,
+      "tip_status": "insufficient_tip_evidence",
+      "max_displacement_mm": 0.0
+    },
+    "HSR0027": {
+      "photos_validated": 3,
+      "tip_status": "fitted",
+      "max_displacement_mm": 3.8681
+    },
+    "142": {
+      "photos_validated": 3,
+      "tip_status": "insufficient_tip_evidence",
+      "max_displacement_mm": 0.0
+    },
+    "144": {
+      "photos_validated": 3,
+      "tip_status": "insufficient_tip_evidence",
+      "max_displacement_mm": 0.0
+    }
+  },
+  "coupled_controls": {
+    "London115": {
+      "projection": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.318,
+        "rim_mean_movement_mm": {
+          "left": 2.027,
+          "right": 1.314
+        },
+        "intersections": 0
+      },
+      "combined": {
+        "safety": 0.9873970832557118,
+        "peak_displacement_mm": 5.596,
+        "rim_mean_movement_mm": {
+          "left": 2.169,
+          "right": 1.512
+        },
+        "intersections": 0
+      }
+    },
+    "HSR0027": {
+      "projection": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.608,
+        "rim_mean_movement_mm": {
+          "left": 1.942,
+          "right": 1.633
+        },
+        "intersections": 0
+      },
+      "combined": {
+        "safety": 1.0,
+        "peak_displacement_mm": 5.413,
+        "rim_mean_movement_mm": {
+          "left": 1.755,
+          "right": 1.932
+        },
+        "intersections": 0
+      }
+    },
+    "142": {
+      "projection": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.048,
+        "rim_mean_movement_mm": {
+          "left": 1.301,
+          "right": 1.435
+        },
+        "intersections": 0
+      },
+      "combined": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.645,
+        "rim_mean_movement_mm": {
+          "left": 1.619,
+          "right": 1.698
+        },
+        "intersections": 0
+      }
+    },
+    "144": {
+      "projection": {
+        "safety": 1.0,
+        "peak_displacement_mm": 4.458,
+        "rim_mean_movement_mm": {
+          "left": 2.079,
+          "right": 1.704
+        },
+        "intersections": 0
+      },
+      "combined": {
+        "safety": 1.0,
+        "peak_displacement_mm": 5.381,
+        "rim_mean_movement_mm": {
+          "left": 2.222,
+          "right": 1.79
+        },
+        "intersections": 0
+      }
+    }
+  },
+  "clinical_photo_reference": {
+    "right45": {
+      "before": {
+        "points": 16,
+        "mean_contour_distance_px": 15.58,
+        "dome_mean_px": 16.1,
+        "lower_mean_px": 15.05,
+        "apex_horizontal_gap_px": 17.2
+      },
+      "v18": {
+        "points": 16,
+        "mean_contour_distance_px": 2.06,
+        "dome_mean_px": 1.89,
+        "lower_mean_px": 2.23,
+        "apex_horizontal_gap_px": 0.8
+      },
+      "final": {
+        "points": 16,
+        "mean_contour_distance_px": 1.42,
+        "dome_mean_px": 1.39,
+        "lower_mean_px": 1.44,
+        "apex_horizontal_gap_px": 1.2
+      }
+    },
+    "left45": {
+      "before": {
+        "points": 13,
+        "mean_contour_distance_px": 9.55,
+        "dome_mean_px": 10.83,
+        "lower_mean_px": 7.49,
+        "apex_horizontal_gap_px": 12.7
+      },
+      "v18": {
+        "points": 13,
+        "mean_contour_distance_px": 1.58,
+        "dome_mean_px": 0.71,
+        "lower_mean_px": 2.97,
+        "apex_horizontal_gap_px": 0.7
+      },
+      "final": {
+        "points": 13,
+        "mean_contour_distance_px": 0.61,
+        "dome_mean_px": 0.61,
+        "lower_mean_px": 0.6,
+        "apex_horizontal_gap_px": 0.7
+      }
+    }
+  }
+}

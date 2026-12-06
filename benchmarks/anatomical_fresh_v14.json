@@ -1,0 +1,458 @@
+{
+  "sample_selection": "Face Research Lab London Set v5. Same SHA-256 ordering of rhinova-1.3-heldout|ID among the five neutral view archives, excluding development identities 001, 083, 173. Ranks 1–5 were previously used. Ranks 6–7 (135, 016) were named before seeing either; rank 6 was tried first, rank 7 is a separately reported second attempt. All twelve tool fields and their gains fixed before examining either. No profile images or scan used to build these faces.",
+  "source": "https://figshare.com/articles/dataset/Face_Research_Lab_London_Set/5047666/5",
+  "observed_capture_count": {
+    "people_attempted": 2,
+    "textured_models_created": 1,
+    "people_with_verified_controls": 1
+  },
+  "first_observation": {
+    "subject": "135",
+    "capture_slots": {
+      "front": "accepted",
+      "right45": "multiple_faces",
+      "left45": "accepted"
+    },
+    "source_inputs": [
+      {
+        "slot": "front",
+        "archive": "neutral_front.zip",
+        "member": "neutral_front/135_03.jpg",
+        "sha256": "f099317ba93191ca7c6362b1439ce3f7169fa3be7019a7e77e3b1ad4b28982a7"
+      },
+      {
+        "slot": "right45",
+        "archive": "neutral_right_3quarter.zip",
+        "member": "neutral_right_3quarter/135_04.jpg",
+        "sha256": "607862f1b3f8574898676caab0d9d88ebadfd7cacd5e2a2939514f7fc8242cb2"
+      },
+      {
+        "slot": "left45",
+        "archive": "neutral_left_3quarter.zip",
+        "member": "neutral_left_3quarter/135_02.jpg",
+        "sha256": "b044d0ad12fb926797b0bd59a377848ec2e0a0b4a3aeba5ec44e213e7bb333ce"
+      }
+    ],
+    "outcome": "Capture gate stopped the build. After the frozen outcome, visual inspection of the original right portrait showed one person. An extra detection was over the visible ear and hair. No geometry or motion was claimed for this person.",
+    "triage": {
+      "full_frame_dense_count": 1,
+      "secondary_crop_against_full_face_median_corresponding_distance_px": 410.70448824
+    }
+  },
+  "second_observation": {
+    "subject": "016",
+    "source_inputs": [
+      {
+        "slot": "front",
+        "archive": "neutral_front.zip",
+        "member": "neutral_front/016_03.jpg",
+        "sha256": "2ee06de3cf9d1351d25f36e06618d2618fe9a19b281ab8340085dc2ad96dd7f4"
+      },
+      {
+        "slot": "right45",
+        "archive": "neutral_right_3quarter.zip",
+        "member": "neutral_right_3quarter/016_04.jpg",
+        "sha256": "4c8061d0fef16f508f3257cdfe8f4c8c9d601db98bc2e8097721c84da515c3e8"
+      },
+      {
+        "slot": "left45",
+        "archive": "neutral_left_3quarter.zip",
+        "member": "neutral_left_3quarter/016_02.jpg",
+        "sha256": "6537efbe2e206ea448a40426f18637cac2ed5341de5836a047700098524a1ba2"
+      }
+    ],
+    "protocol": "Unmodified three-photo upload, default auto engine and 2048 atlas. Chrome on M4 Pro, 1440×960, local inference. Stopwatch includes first file selection to textured WebGL and two subsequent animation frames, with other QA running. Sixty live range changes from −2 to +2 for frame intervals. Native range and symmetry controls for all available endpoints. For exact three-dimensional measurements replay actual POST /deform and exported original and edited GLB; test signed endpoint responses, selected side, rigid rotation of the same mesh and UV-welded topology. Clinical prediction or facial identity recognition were not assessed.",
+    "server_seconds": 30.23301621,
+    "capture_folder": "runtime/qa/dorsum-v14/london/016",
+    "browser": {
+      "subject": "London 016",
+      "browser": "158.0.8127.108",
+      "engine": "hybrid",
+      "deformation_version": 3,
+      "first_upload_to_textured_webgl_s": 50.20079329,
+      "geometry_counts": {
+        "vertices": 12858,
+        "triangles": 25424,
+        "face_vertices": 8825,
+        "prior_vertices": 4033
+      },
+      "input_camera_slots": [
+        "front",
+        "left45",
+        "right45"
+      ],
+      "timing": {
+        "updates": 60,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "over_33_ms": 0
+      },
+      "page_errors": [],
+      "external_requests": []
+    },
+    "control_summary": {
+      "count": 32,
+      "distinct_tools": 12,
+      "client_server_max_mm": 3.81e-06,
+      "segments_limited_by_signed_area_guard": 0
+    },
+    "controls": [
+      {
+        "tool": "hump",
+        "value": 2,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "hump",
+        "value": -4,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "projection",
+        "value": 4,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "projection",
+        "value": -4,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "rotation",
+        "value": 15,
+        "side": "both",
+        "client_server_max_mm": 3.8e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "rotation",
+        "value": -15,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "tip_width",
+        "value": 1,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "tip_width",
+        "value": -3,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "tip_width",
+        "value": -3,
+        "side": "left",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "tip_width",
+        "value": -3,
+        "side": "right",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "base_width",
+        "value": 2,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "base_width",
+        "value": -4,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "base_width",
+        "value": -4,
+        "side": "left",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "base_width",
+        "value": -4,
+        "side": "right",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "bridge_width",
+        "value": 2,
+        "side": "both",
+        "client_server_max_mm": 3.8e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "bridge_width",
+        "value": -2,
+        "side": "both",
+        "client_server_max_mm": 3.8e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "bridge_width",
+        "value": -2,
+        "side": "left",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "bridge_width",
+        "value": -2,
+        "side": "right",
+        "client_server_max_mm": 3.71e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "root",
+        "value": 3,
+        "side": "both",
+        "client_server_max_mm": 3.79e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "root",
+        "value": -3,
+        "side": "both",
+        "client_server_max_mm": 3.79e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "length",
+        "value": 5,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "length",
+        "value": -5,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "columella",
+        "value": 3,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "columella",
+        "value": -3,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "flare",
+        "value": 2,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "flare",
+        "value": -2,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "flare",
+        "value": -2,
+        "side": "left",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "flare",
+        "value": -2,
+        "side": "right",
+        "client_server_max_mm": 3.8e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "straighten",
+        "value": 100,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "straighten",
+        "value": 0,
+        "side": "both",
+        "client_server_max_mm": 0,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "supratip",
+        "value": 2,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      },
+      {
+        "tool": "supratip",
+        "value": -2,
+        "side": "both",
+        "client_server_max_mm": 3.81e-06,
+        "safety_fraction": 1
+      }
+    ],
+    "geometry": {
+      "subject": "016",
+      "baseline_mesh": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 5815574.03369904,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "hump_signed_response_mm": {
+        "-2": {
+          "both": {
+            "keystone_forward_mm": -1.99999993,
+            "wall_forward_mm": [
+              -1.01160405,
+              -1.01157426
+            ],
+            "wall_outward_mm": [
+              -0.32676364,
+              -0.32679596
+            ],
+            "supratip_forward_mm": -0.57999993,
+            "stationary_eye_alar_base_lip_mm_max": 0.0,
+            "safety_fraction": 1.0,
+            "self_intersections": 0,
+            "boundary_edges": 0,
+            "flipped_triangles": 0
+          },
+          "left": {
+            "keystone_forward_mm": -0.96463796,
+            "wall_forward_mm": [
+              0.0,
+              -1.01157426
+            ],
+            "wall_outward_mm": [
+              -0.0,
+              -0.32679596
+            ],
+            "supratip_forward_mm": -0.28707445,
+            "stationary_eye_alar_base_lip_mm_max": 0.0,
+            "safety_fraction": 1.0,
+            "self_intersections": 0,
+            "boundary_edges": 0,
+            "flipped_triangles": 0
+          },
+          "right": {
+            "keystone_forward_mm": -1.03536196,
+            "wall_forward_mm": [
+              -1.01160405,
+              0.0
+            ],
+            "wall_outward_mm": [
+              -0.32676364,
+              0.0
+            ],
+            "supratip_forward_mm": -0.29292549,
+            "stationary_eye_alar_base_lip_mm_max": 0.0,
+            "safety_fraction": 1.0,
+            "self_intersections": 0,
+            "boundary_edges": 0,
+            "flipped_triangles": 0
+          }
+        },
+        "2": {
+          "both": {
+            "keystone_forward_mm": 1.99999993,
+            "wall_forward_mm": [
+              1.01160405,
+              1.01157426
+            ],
+            "wall_outward_mm": [
+              0.32676364,
+              0.32679596
+            ],
+            "supratip_forward_mm": 0.57999993,
+            "stationary_eye_alar_base_lip_mm_max": 0.0,
+            "safety_fraction": 1.0,
+            "self_intersections": 0,
+            "boundary_edges": 0,
+            "flipped_triangles": 0
+          },
+          "left": {
+            "keystone_forward_mm": 0.96463796,
+            "wall_forward_mm": [
+              0.0,
+              1.01157426
+            ],
+            "wall_outward_mm": [
+              -0.0,
+              0.32679596
+            ],
+            "supratip_forward_mm": 0.28707445,
+            "stationary_eye_alar_base_lip_mm_max": 0.0,
+            "safety_fraction": 1.0,
+            "self_intersections": 0,
+            "boundary_edges": 0,
+            "flipped_triangles": 0
+          },
+          "right": {
+            "keystone_forward_mm": 1.03536196,
+            "wall_forward_mm": [
+              1.01160405,
+              0.0
+            ],
+            "wall_outward_mm": [
+              0.32676364,
+              0.0
+            ],
+            "supratip_forward_mm": 0.29292549,
+            "stationary_eye_alar_base_lip_mm_max": 0.0,
+            "safety_fraction": 1.0,
+            "self_intersections": 0,
+            "boundary_edges": 0,
+            "flipped_triangles": 0
+          }
+        }
+      },
+      "rotation_covariance_max_abs_mm": 3.6e-07,
+      "edited_glb_replayed_from_json": true,
+      "glb_positions_vs_api_max_mm": 7.39e-06,
+      "normal_slider_native_geometry": true,
+      "glb_original_immutable": true,
+      "edited_glb_faces": 25424,
+      "edited_glb_texture": [
+        2048,
+        2048
+      ],
+      "edited_photographic_texture_changed": true
+    }
+  }
+}

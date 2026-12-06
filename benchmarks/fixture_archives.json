@@ -1,0 +1,415 @@
+[
+  {
+    "group": "london",
+    "url": "https://ndownloader.figshare.com/files/8541961",
+    "files": [
+      {
+        "member": "neutral_front/001_03.jpg",
+        "destination": "london/001/front.jpg",
+        "offset": 1682,
+        "compressed": 388710,
+        "sha256": "bccc0f2594c27555d370988cc186c8706f65c15e2b95e2bf7ace01df3702e709"
+      },
+      {
+        "member": "neutral_front/083_03.jpg",
+        "destination": "london/083/front.jpg",
+        "offset": 15877799,
+        "compressed": 311102,
+        "sha256": "f5949e526822e1114d80aa896e8a8e22b1e8746f313e4d3ef730360dbcb23285"
+      },
+      {
+        "member": "neutral_front/173_03.jpg",
+        "destination": "london/173/front.jpg",
+        "offset": 33462719,
+        "compressed": 359629,
+        "sha256": "b567453adce09a9dd99e97390729d9731fde2617e02d3c84edd94e56d55e470e"
+      }
+    ]
+  },
+  {
+    "group": "london",
+    "url": "https://ndownloader.figshare.com/files/8545675",
+    "files": [
+      {
+        "member": "neutral_left_3quarter/001_02.jpg",
+        "destination": "london/001/left45.jpg",
+        "offset": 627,
+        "compressed": 298777,
+        "sha256": "f2d5853c66e6c4c6dc3f5a8e27ffc2e59ef10cd43eccf8cd2bc48e57588c438a"
+      },
+      {
+        "member": "neutral_left_3quarter/083_02.jpg",
+        "destination": "london/083/left45.jpg",
+        "offset": 12239077,
+        "compressed": 211299,
+        "sha256": "9b8da23c8e4bd4a06554d6c85fe71c2ef2592a70633b738017a05865ea2b03d6"
+      },
+      {
+        "member": "neutral_left_3quarter/173_02.jpg",
+        "destination": "london/173/left45.jpg",
+        "offset": 23935328,
+        "compressed": 231140,
+        "sha256": "20342805f78c823f589d257957767b166915b2ef47c344e57e7ea201aaedab86"
+      }
+    ]
+  },
+  {
+    "group": "london",
+    "url": "https://ndownloader.figshare.com/files/8545681",
+    "files": [
+      {
+        "member": "neutral_right_3quarter/001_04.jpg",
+        "destination": "london/001/right45.jpg",
+        "offset": 631,
+        "compressed": 263913,
+        "sha256": "59caaa38b8f0874b51939973dc214afe51206dcb21efe5db8d91067a803ed181"
+      },
+      {
+        "member": "neutral_right_3quarter/083_04.jpg",
+        "destination": "london/083/right45.jpg",
+        "offset": 12340633,
+        "compressed": 219171,
+        "sha256": "e6e41efdb29434f2d0677b61c3aeef1967bba7e2d11a10423be41174d5067da7"
+      },
+      {
+        "member": "neutral_right_3quarter/173_04.jpg",
+        "destination": "london/173/right45.jpg",
+        "offset": 24076464,
+        "compressed": 236919,
+        "sha256": "a7be54b12cc0e52f270e96b803d73b0a22285401189c2dd50f75b610df6f85ae"
+      }
+    ]
+  },
+  {
+    "group": "hsrd",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0040/HSR0040-Body-004/scans/HSR0040-Body-004-Scan-LOD1.zip",
+    "files": [
+      {
+        "member": "HSR0040-Body-004_LOD1.obj",
+        "destination": "validation/hsrd/HSR0040-Body-004/LOD1.obj",
+        "offset": 0,
+        "compressed": 3791243,
+        "sha256": "90ea7742ce47b2414ee4b5a8415f3475d8cc715770f030cf0416d83c1c4189bb"
+      }
+    ]
+  },
+  {
+    "group": "hsrd",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0040/HSR0040-Body-004/source/HSR0040-Body-004-Photos.zip",
+    "files": [
+      {
+        "member": "HSR0040-Body-004_A05.jpg",
+        "destination": "validation/hsrd/HSR0040-Body-004/A05.jpg",
+        "offset": 38192001,
+        "compressed": 10893225,
+        "sha256": "7bcfc70d95380d0ca718cb8dc839f74549ffffd286cf573b284c594ee130f973"
+      },
+      {
+        "member": "HSR0040-Body-004_F06.jpg",
+        "destination": "validation/hsrd/HSR0040-Body-004/F06.jpg",
+        "offset": 1026345271,
+        "compressed": 10053679,
+        "sha256": "f0e47764c8f3dddc3cf72e30130751b24970df1c6594b360708bbb3f515e080a"
+      },
+      {
+        "member": "HSR0040-Body-004_B04.jpg",
+        "destination": "validation/hsrd/HSR0040-Body-004/B04.jpg",
+        "offset": 252317361,
+        "compressed": 9467015,
+        "sha256": "723369c59bbe8e1bc9b7f651634fd4601c2405ea6bdc1792bca775f70c192480"
+      }
+    ]
+  },
+  {
+    "group": "profiles",
+    "url": "https://ndownloader.figshare.com/files/8545678",
+    "files": [
+      {
+        "member": "neutral_left_profile/001_01.jpg",
+        "destination": "london_profiles/001/left90.jpg",
+        "offset": 623,
+        "compressed": 289371,
+        "sha256": "bd79b979d377cc9e6da75e1136f46f0eaf1d5051b45ed4c1062a35e348ed1a4b"
+      },
+      {
+        "member": "neutral_left_profile/083_01.jpg",
+        "destination": "london_profiles/083/left90.jpg",
+        "offset": 12842511,
+        "compressed": 251836,
+        "sha256": "882e3cbebd02a44436a4edf738eadccf9a11cca99db40fce0dfcde1e36022860"
+      },
+      {
+        "member": "neutral_left_profile/173_01.jpg",
+        "destination": "london_profiles/173/left90.jpg",
+        "offset": 25198063,
+        "compressed": 249358,
+        "sha256": "e6b67b9fdbf4168bc7c797547ce9c9f616aef40cec11cddaf6ef3983038bbada"
+      }
+    ]
+  },
+  {
+    "group": "profiles",
+    "url": "https://ndownloader.figshare.com/files/8545684",
+    "files": [
+      {
+        "member": "neutral_right_profile/001_05.jpg",
+        "destination": "london_profiles/001/right90.jpg",
+        "offset": 627,
+        "compressed": 283636,
+        "sha256": "6852ce861b05bc2114cbc0dc8aded659906f181b54af52a9513494db2ded9747"
+      },
+      {
+        "member": "neutral_right_profile/083_05.jpg",
+        "destination": "london_profiles/083/right90.jpg",
+        "offset": 13016370,
+        "compressed": 269606,
+        "sha256": "da15f1c2d775333957f468ca103e1c1ca29ffacde5cd9223055c19598cbc5b24"
+      },
+      {
+        "member": "neutral_right_profile/173_05.jpg",
+        "destination": "london_profiles/173/right90.jpg",
+        "offset": 25571994,
+        "compressed": 241561,
+        "sha256": "988293e393b27125b187fc63c2b0bd6822fec4dfedb9c12bee1c620c5b3524d2"
+      }
+    ]
+  },
+  {
+    "group": "motion",
+    "url": "https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/1ac92242-bb0a-453a-a0b0-775698fb9414",
+    "files": [
+      {
+        "member": "5/high.MP4",
+        "destination": "validation/head_motion/subject5-bright.mp4",
+        "offset": 2119079041,
+        "compressed": 205925317,
+        "sha256": "c167362a4eaa4e19a69b8ad8f9c1583d6543112196036d8a4c7485451a9b4b4b"
+      },
+      {
+        "member": "5/med.MP4",
+        "destination": "validation/head_motion/subject5-medium.mp4",
+        "offset": 2325004426,
+        "compressed": 208801387,
+        "sha256": "b5c57f442514f2d08ff7d0c1317d150843bc63f7b7dfb16cd3f647ebbe6562e5"
+      }
+    ]
+  },
+  {
+    "group": "rear",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0040/HSR0040-Body-004/source/HSR0040-Body-004-Photos.zip",
+    "files": [
+      {
+        "member": "HSR0040-Body-004_D03.jpg",
+        "destination": "validation/hsrd/HSR0040-Body-004/D03.jpg",
+        "offset": 621898255,
+        "compressed": 9230807,
+        "sha256": "e7fa71eb2d2c1443be88cb41ec8618b4d5fc5d8e27f0869b5da8f422e641e18a"
+      }
+    ]
+  },
+  {
+    "group": "holdout",
+    "url": "https://ndownloader.figshare.com/files/8541961",
+    "files": [
+      {
+        "member": "neutral_front/120_03.jpg",
+        "destination": "validation/london-holdout/120/front.jpg",
+        "offset": 24588922,
+        "compressed": 373113,
+        "sha256": "e2d093e4500671168fc65da008f4baabe16fd494c36310ae80b69ab1a048fa36"
+      },
+      {
+        "member": "neutral_front/026_03.jpg",
+        "destination": "validation/london-holdout/026/front.jpg",
+        "offset": 6382676,
+        "compressed": 253642,
+        "sha256": "80b6a38185c2a651fe046775d426f321464174bd5b1f3178fe2e5b6a8ca0e684"
+      },
+      {
+        "member": "neutral_front/115_03.jpg",
+        "destination": "validation/london-holdout/115/front.jpg",
+        "offset": 23181230,
+        "compressed": 319437,
+        "sha256": "1540f8a3a5126cfdf027ec587e0bfcf2501a7d2f591f63d7040f6b0ed62d6ec4"
+      },
+      {
+        "member": "neutral_front/037_03.jpg",
+        "destination": "validation/london-holdout/037/front.jpg",
+        "offset": 8746730,
+        "compressed": 349734,
+        "sha256": "1934782ca229c530b48efbe7fc44ee102a2d7965dfa2421b4e0eeb14a4ebaed1"
+      },
+      {
+        "member": "neutral_front/041_03.jpg",
+        "destination": "validation/london-holdout/041/front.jpg",
+        "offset": 9899624,
+        "compressed": 407240,
+        "sha256": "844d1f16483acc0c6ccb900906db98cb95ee140ff96ae03eaec9586474f9cd9c"
+      }
+    ]
+  },
+  {
+    "group": "holdout",
+    "url": "https://ndownloader.figshare.com/files/8545675",
+    "files": [
+      {
+        "member": "neutral_left_3quarter/120_02.jpg",
+        "destination": "validation/london-holdout/120/left45.jpg",
+        "offset": 18135960,
+        "compressed": 225434,
+        "sha256": "1ca681edd503e29ee39bdd3694a0e570d15e452e60b6a3fffe3d4ddd964d1525"
+      },
+      {
+        "member": "neutral_left_3quarter/026_02.jpg",
+        "destination": "validation/london-holdout/026/left45.jpg",
+        "offset": 5605449,
+        "compressed": 227672,
+        "sha256": "c1732927f8f908f0f69845139550b873a2fcb297958e7d9328eba027fe0c316e"
+      },
+      {
+        "member": "neutral_left_3quarter/115_02.jpg",
+        "destination": "validation/london-holdout/115/left45.jpg",
+        "offset": 17181943,
+        "compressed": 221142,
+        "sha256": "148ef8df9d65d6cc0474e965d057fd552309c3b759a9fd98c5e2ac00a3a68b31"
+      },
+      {
+        "member": "neutral_left_3quarter/037_02.jpg",
+        "destination": "validation/london-holdout/037/left45.jpg",
+        "offset": 7727405,
+        "compressed": 233785,
+        "sha256": "6cedb35b22ca211e091ff31e463189be138a1fcc77ec0f700750c9cce60065cb"
+      },
+      {
+        "member": "neutral_left_3quarter/041_02.jpg",
+        "destination": "validation/london-holdout/041/left45.jpg",
+        "offset": 8480532,
+        "compressed": 239497,
+        "sha256": "f7d7105beb7b90a6962477dc079d32da2fad184b1949406e14c60feae7fcaff4"
+      }
+    ]
+  },
+  {
+    "group": "holdout",
+    "url": "https://ndownloader.figshare.com/files/8545681",
+    "files": [
+      {
+        "member": "neutral_right_3quarter/120_04.jpg",
+        "destination": "validation/london-holdout/120/right45.jpg",
+        "offset": 18269002,
+        "compressed": 234682,
+        "sha256": "4be33c16017757495558c7448567d3d8d84870c572fc19e4363dcdbc13cdfec4"
+      },
+      {
+        "member": "neutral_right_3quarter/026_04.jpg",
+        "destination": "validation/london-holdout/026/right45.jpg",
+        "offset": 5599361,
+        "compressed": 236001,
+        "sha256": "22d52261762421f5c0cf0e9d7f9bc4bb876e71eea9a80e90814edea30fa0b47f"
+      },
+      {
+        "member": "neutral_right_3quarter/115_04.jpg",
+        "destination": "validation/london-holdout/115/right45.jpg",
+        "offset": 17312945,
+        "compressed": 224842,
+        "sha256": "a38722417fb7e3f8c0db717eef3a3fa2b70860c64abd2c61bd9a925e5cb27099"
+      },
+      {
+        "member": "neutral_right_3quarter/037_04.jpg",
+        "destination": "validation/london-holdout/037/right45.jpg",
+        "offset": 7764074,
+        "compressed": 241710,
+        "sha256": "8d861690c326fa0d91f9e449d852bfcec078410c83ff8d8be5c5ac8833709108"
+      },
+      {
+        "member": "neutral_right_3quarter/041_04.jpg",
+        "destination": "validation/london-holdout/041/right45.jpg",
+        "offset": 8537589,
+        "compressed": 240781,
+        "sha256": "6aaa2922b764018792f23b302009e5b13ed04fc68b36cdaaeff3f37352234a76"
+      }
+    ]
+  },
+  {
+    "group": "holdout",
+    "url": "https://ndownloader.figshare.com/files/8545678",
+    "files": [
+      {
+        "member": "neutral_left_profile/120_01.jpg",
+        "destination": "validation/london-holdout/120/left90.jpg",
+        "offset": 19124662,
+        "compressed": 255524,
+        "sha256": "2e4e5042ff8c811bbd1432f5be0b869aa7a6a6e9b85add3de69db89de33bd86a"
+      },
+      {
+        "member": "neutral_left_profile/026_01.jpg",
+        "destination": "validation/london-holdout/026/left90.jpg",
+        "offset": 5880462,
+        "compressed": 249882,
+        "sha256": "ccaca17868b722831740ba617d91a991bf786d8467edadc919b3fd99888b7692"
+      },
+      {
+        "member": "neutral_left_profile/115_01.jpg",
+        "destination": "validation/london-holdout/115/left90.jpg",
+        "offset": 18139011,
+        "compressed": 229702,
+        "sha256": "b4c8503c3e2ddd8b21d1afb05ca36d2c4ee51680f441bbe32389105046791095"
+      },
+      {
+        "member": "neutral_left_profile/037_01.jpg",
+        "destination": "validation/london-holdout/037/left90.jpg",
+        "offset": 8192291,
+        "compressed": 247823,
+        "sha256": "aa32c8123b4e6754d603772420159f667bdee49860f539059c437cadc29d67a7"
+      },
+      {
+        "member": "neutral_left_profile/041_01.jpg",
+        "destination": "validation/london-holdout/041/left90.jpg",
+        "offset": 8979330,
+        "compressed": 248785,
+        "sha256": "b47a9707d4eb011394f4739a8066f6673346c78c37e0f08745a7d40b2c6057b0"
+      }
+    ]
+  },
+  {
+    "group": "holdout",
+    "url": "https://ndownloader.figshare.com/files/8545684",
+    "files": [
+      {
+        "member": "neutral_right_profile/120_05.jpg",
+        "destination": "validation/london-holdout/120/right90.jpg",
+        "offset": 19409352,
+        "compressed": 273807,
+        "sha256": "cfab70432301bc1d279de3d3329cea0d999639c5068e28a833917da9a3a5fc70"
+      },
+      {
+        "member": "neutral_right_profile/026_05.jpg",
+        "destination": "validation/london-holdout/026/right90.jpg",
+        "offset": 5951758,
+        "compressed": 253122,
+        "sha256": "6f615daf2ef36dd87bf5451ccdb52e96f1ef0be8bd5360a7f2c69d14ccdfc112"
+      },
+      {
+        "member": "neutral_right_profile/115_05.jpg",
+        "destination": "validation/london-holdout/115/right90.jpg",
+        "offset": 18413947,
+        "compressed": 229272,
+        "sha256": "bad45ac101c0134e24f5f8e073b646baff0fabe6f43630b4eba6a4849ff6a3d4"
+      },
+      {
+        "member": "neutral_right_profile/037_05.jpg",
+        "destination": "validation/london-holdout/037/right90.jpg",
+        "offset": 8269737,
+        "compressed": 252151,
+        "sha256": "52493cc385eca8c297c4c24a124d4b83ff4e016cdfea5dace652b271e395d50a"
+      },
+      {
+        "member": "neutral_right_profile/041_05.jpg",
+        "destination": "validation/london-holdout/041/right90.jpg",
+        "offset": 9090165,
+        "compressed": 250942,
+        "sha256": "65e355d431185d0509b48789cdfaff8d38561984c90986dd460f5bf1b681b4b9"
+      }
+    ]
+  }
+]

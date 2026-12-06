@@ -1,0 +1,55 @@
+{
+  "dataset": "HSR0040-Body-004",
+  "cameras": {
+    "front": "A05",
+    "right45": "F06",
+    "left45": "B04"
+  },
+  "engine": "detail",
+  "fast_interpolated": {
+    "all_face": {
+      "n": 7257,
+      "median_mm": 1.6588,
+      "p95_mm": 4.5348,
+      "mean_mm": 1.9094
+    },
+    "nasal": {
+      "n": 569,
+      "median_mm": 2.0166,
+      "p95_mm": 4.727,
+      "mean_mm": 2.1927
+    }
+  },
+  "photo_refined": {
+    "all_face": {
+      "n": 7257,
+      "median_mm": 1.6022,
+      "p95_mm": 4.5427,
+      "mean_mm": 1.8793
+    },
+    "nasal": {
+      "n": 569,
+      "median_mm": 1.9679,
+      "p95_mm": 4.8056,
+      "mean_mm": 2.1798
+    }
+  },
+  "actual_displacement": {
+    "method": "multi_view_patch_sweep",
+    "candidate_offsets_mm": [
+      -2.4,
+      -1.7999999999999998,
+      -1.2,
+      -0.6000000000000001,
+      0.0,
+      0.6000000000000001,
+      1.1999999999999997,
+      1.8000000000000003,
+      2.4
+    ],
+    "vertices_displaced_over_0_05_mm": 3197,
+    "max_applied_mm": 1.9996543114289755,
+    "supported_dense_fraction": 0.4631020768890853
+  },
+  "protocol": "Same image-conditioned sparse fit and same independently estimated 7-DOF registration for both surfaces. First 468 landmarks are unchanged, so both methods use the same 18 non-nasal anchors. Nasal mask interpolates the 28 predefined sparse nasal landmarks at 0.5 threshold. Includes interpolated vertices. One-sided closest scan surface; single person, no clinical or generalization claim."
+}

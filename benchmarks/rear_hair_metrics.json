@@ -1,0 +1,9 @@
+{
+  "source": "HSRD-100 HSR0040-Body-004; A05, B04 and F06 as facial sources, D03 as optional rear.",
+  "protocol": "Same registered posterior camera for both unlit textured renders; mean absolute RGB difference (0\u2013255) over eroded photographed hair visible in both. D03 is an input to the four-photo model, so this measures reproduction of observed hair, not unseen-view accuracy.",
+  "compared_pixels": 122379,
+  "three_photo_mean_abs_rgb": 32.08220364605038,
+  "with_rear_mean_abs_rgb": 3.87144036149993,
+  "rear_weight_in_scalp_atlas": 0.4435422937670429,
+  "camera_upper_silhouette_support_median_px": 9.953288480768492
+}

@@ -1,0 +1,100 @@
+{
+  "method": "Paired comparison with v1.1.0-rc.1 (a9fe053), identical three source photographs, sparse fit, cameras and UV coordinates in both runs. Hybrid engine. Evaluate regular dense facial surface before optional vestibule shaping.",
+  "synthetic_unilateral_pigment": {
+    "description": "Single red disk, radius 5 px, on one of three views of a fixed face with otherwise uniform color. No measurable cross-view depth information.",
+    "vertices_displaced_over_0_05_model_mm_before": 14,
+    "vertices_displaced_over_0_05_model_mm_after": 0,
+    "max_photometric_displacement_model_mm_before": 0.11176,
+    "max_photometric_displacement_model_mm_after": 0.0
+  },
+  "london_withheld_profiles": {
+    "protocol": "Independent left and right profile capture withheld from fit, non-nasal camera registration estimated on the identical original 468 landmarks for both models. Sample 40 supported scanlines across nasal height in each of six 1350x1350 photos. Pixel error includes camera and extracted silhouette error.",
+    "views": [
+      {
+        "subject": "001",
+        "slot": "left90",
+        "rows": 40,
+        "mean_abs_px_before": 10.697,
+        "mean_abs_px_after": 10.093,
+        "median_abs_px_before": 7.939,
+        "median_abs_px_after": 7.46
+      },
+      {
+        "subject": "001",
+        "slot": "right90",
+        "rows": 40,
+        "mean_abs_px_before": 15.267,
+        "mean_abs_px_after": 15.317,
+        "median_abs_px_before": 14.63,
+        "median_abs_px_after": 15.031
+      },
+      {
+        "subject": "083",
+        "slot": "left90",
+        "rows": 40,
+        "mean_abs_px_before": 12.075,
+        "mean_abs_px_after": 11.931,
+        "median_abs_px_before": 12.077,
+        "median_abs_px_after": 11.718
+      },
+      {
+        "subject": "083",
+        "slot": "right90",
+        "rows": 40,
+        "mean_abs_px_before": 16.566,
+        "mean_abs_px_after": 16.425,
+        "median_abs_px_before": 18.972,
+        "median_abs_px_after": 18.76
+      },
+      {
+        "subject": "173",
+        "slot": "left90",
+        "rows": 40,
+        "mean_abs_px_before": 17.735,
+        "mean_abs_px_after": 17.567,
+        "median_abs_px_before": 14.989,
+        "median_abs_px_after": 15.11
+      },
+      {
+        "subject": "173",
+        "slot": "right90",
+        "rows": 40,
+        "mean_abs_px_before": 17.77,
+        "mean_abs_px_after": 17.542,
+        "median_abs_px_before": 17.599,
+        "median_abs_px_after": 17.19
+      }
+    ]
+  },
+  "hsrd_independent_scan": {
+    "protocol": "One static rig, HSR0040-Body-004. Same 18 non-nasal alignment anchors; one-sided distance from regular dense surface to LOD1 triangles in approximate scan-scale mm, also evaluated on 569 nasal points.",
+    "before": {
+      "all_face": {
+        "n": 7257,
+        "median_mm": 1.6465,
+        "p95_mm": 4.539,
+        "mean_mm": 1.8957
+      },
+      "nasal": {
+        "n": 569,
+        "median_mm": 2.0166,
+        "p95_mm": 4.7326,
+        "mean_mm": 2.1901
+      }
+    },
+    "after": {
+      "all_face": {
+        "n": 7257,
+        "median_mm": 1.622,
+        "p95_mm": 4.5199,
+        "mean_mm": 1.8946
+      },
+      "nasal": {
+        "n": 569,
+        "median_mm": 2.0641,
+        "p95_mm": 4.8571,
+        "mean_mm": 2.211
+      }
+    }
+  }
+}

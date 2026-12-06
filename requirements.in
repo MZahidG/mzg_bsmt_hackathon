@@ -1,0 +1,14 @@
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+scipy==1.15.3
+pillow==12.2.0
+fastapi==0.135.1
+uvicorn==0.41.0
+python-multipart==0.0.22
+trimesh==4.11.3
+reportlab==4.4.9
+psutil==7.2.2
+pytest==9.0.2
+httpx==0.28.1
+pillow-heif==1.2.0

@@ -1,0 +1,134 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0027/HSR0027-Body-004/source/HSR0027-Body-004-Photos.zip",
+    "files": [
+      {
+        "member": "HSR0027-Body-004_A05.jpg",
+        "offset": 36638857,
+        "compressed": 11164800,
+        "sha256": "4fe829a21439c94e5a4d554637471a1d094ddaf420091aba3006b322c0d27f27",
+        "destination": "HSR0027-Body-004/A05.jpg"
+      },
+      {
+        "member": "HSR0027-Body-004_F06.jpg",
+        "offset": 951716085,
+        "compressed": 9300676,
+        "sha256": "168fd0ceb92ae321254f66e687394f3294579fe77eef86ff3f9278bc701df2ce",
+        "destination": "HSR0027-Body-004/F06.jpg"
+      },
+      {
+        "member": "HSR0027-Body-004_B04.jpg",
+        "offset": 238594644,
+        "compressed": 8266081,
+        "sha256": "29b3a0061cd2e8d9c965b954b251a87219416e2e21eee50a0a43770bd9fb21d4",
+        "destination": "HSR0027-Body-004/B04.jpg"
+      },
+      {
+        "member": "HSR0027-Body-004_B05.jpg",
+        "offset": 247018312,
+        "compressed": 10439784,
+        "sha256": "88756bdff96d909e96a4627bfb34c7aaa39ce4ffdcbdc44c29f91d24b50234b0",
+        "destination": "HSR0027-Body-004/B05.jpg"
+      },
+      {
+        "member": "HSR0027-Body-004_B06.jpg",
+        "offset": 257669367,
+        "compressed": 8595474,
+        "sha256": "17a032bd99d5f75136be7fabf28778e547d5ee92e60560c74b6d451510711b31",
+        "destination": "HSR0027-Body-004/B06.jpg"
+      },
+      {
+        "member": "HSR0027-Body-004_AB04.jpg",
+        "offset": 198095473,
+        "compressed": 11270221,
+        "sha256": "0d3e47c5024ae2bd0220b03478661ba9b304173fc283b9218a17ae92c7ce4e88",
+        "destination": "HSR0027-Body-004/AB04.jpg"
+      },
+      {
+        "member": "HSR0027-Body-004_B03.jpg",
+        "offset": 228559376,
+        "compressed": 9832207,
+        "sha256": "7a4129a0da885bb4a0b87226abb7f727d0b440ecacfafdc8f5a24096dd2fbeb6",
+        "destination": "HSR0027-Body-004/B03.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0027/HSR0027-Body-004/scans/HSR0027-Body-004-Scan-LOD1.zip",
+    "files": [
+      {
+        "member": "HSR0027-Body-004_LOD1.obj",
+        "offset": 0,
+        "compressed": 3833919,
+        "sha256": "cb9ed999aea5d62c9ec26cfceccdc3cc68a9fce239472d91999ab50ea74083de",
+        "destination": "HSR0027-Body-004/LOD1.obj"
+      }
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0028/HSR0028-Body-010/source/HSR0028-Body-010-Photos.zip",
+    "files": [
+      {
+        "member": "HSR0028-Body-010_A05.jpg",
+        "offset": 38419461,
+        "compressed": 11182222,
+        "sha256": "f742e8ede57a328b0de5cf33785cb29f4118bcd21e2b1617906fd1f568a6d5e8",
+        "destination": "HSR0028-Body-010/A05.jpg"
+      },
+      {
+        "member": "HSR0028-Body-010_F06.jpg",
+        "offset": 928946502,
+        "compressed": 9946623,
+        "sha256": "3189ad1628b73a30091c74715c1bb0e1e5cd38d8a64d18f460da0e944c0bfd76",
+        "destination": "HSR0028-Body-010/F06.jpg"
+      },
+      {
+        "member": "HSR0028-Body-010_B04.jpg",
+        "offset": 231403043,
+        "compressed": 8580733,
+        "sha256": "33bc88e8f471fb303aea11f6526338045085ea989f2d5cc191686c62ae7ac63f",
+        "destination": "HSR0028-Body-010/B04.jpg"
+      },
+      {
+        "member": "HSR0028-Body-010_B05.jpg",
+        "offset": 240073341,
+        "compressed": 9882918,
+        "sha256": "edc0a717f6103abc62a146537a90309df9c63f68bdaf31bdf05513701831e173",
+        "destination": "HSR0028-Body-010/B05.jpg"
+      },
+      {
+        "member": "HSR0028-Body-010_B06.jpg",
+        "offset": 250049903,
+        "compressed": 9113690,
+        "sha256": "2b45d44d67e8e6223619429227da1027f4abebec359bf30c4f5fca8a9d83bfd7",
+        "destination": "HSR0028-Body-010/B06.jpg"
+      },
+      {
+        "member": "HSR0028-Body-010_AB04.jpg",
+        "offset": 189689364,
+        "compressed": 11519057,
+        "sha256": "076282c529434b8151aa58d6f916202b7bf0dc89d705aadd5f69626a5fc0f6d2",
+        "destination": "HSR0028-Body-010/AB04.jpg"
+      },
+      {
+        "member": "HSR0028-Body-010_B03.jpg",
+        "offset": 220283180,
+        "compressed": 10997481,
+        "sha256": "f3e188cb1f6b338aea242b720a1458806a90d4acf505ee208b6263c521990360",
+        "destination": "HSR0028-Body-010/B03.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/fe753f2eb34ec0194511eecebbcbffa2fddb67e1/data/HSR0028/HSR0028-Body-010/scans/HSR0028-Body-010-Scan-LOD1.zip",
+    "files": [
+      {
+        "member": "HSR0028-Body-010_LOD1.obj",
+        "offset": 0,
+        "compressed": 4089436,
+        "sha256": "d68956cddaee2e52cc3052c093c148bbc128a284337ce0ff1eb4962939509be2",
+        "destination": "HSR0028-Body-010/LOD1.obj"
+      }
+    ]
+  }
+]

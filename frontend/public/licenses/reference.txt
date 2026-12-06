@@ -1,0 +1,4 @@
+The RHINOVA capture guide uses a rounded mesh and a newly illustrated rendering derived from canonical_face_model.obj.
+Source: Google MediaPipe v0.10.21
+https://github.com/google-ai-edge/mediapipe/blob/v0.10.21/mediapipe/modules/face_geometry/data/canonical_face_model.obj
+License: Apache License 2.0. See mediapipe.txt.

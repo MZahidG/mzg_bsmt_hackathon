@@ -1,0 +1,57 @@
+{
+  "method": "Sample 72 equally spaced angles on each subject's UV footprint ellipse, map every sample by barycentric interpolation on the reconstructed facial mesh, and use polygon vector area projected onto the fixed original vestibule plane. Reuse the same triangle indices, UV weights and plane at -2, 0 and +2 mm bilateral flare. Measures the modeled visible opening, not the person's physiological cross-sectional area or air flow.",
+  "research_participants": {
+    "London120": {
+      "right": {
+        "aperture_area_in_rest_plane_model_mm2": {
+          "-2": 26.65422,
+          "0": 28.53891,
+          "2": 30.46064
+        },
+        "change_percent": {
+          "-2": -6.604,
+          "0": 0.0,
+          "2": 6.734
+        }
+      },
+      "left": {
+        "aperture_area_in_rest_plane_model_mm2": {
+          "-2": 29.12255,
+          "0": 30.28693,
+          "2": 31.4958
+        },
+        "change_percent": {
+          "-2": -3.845,
+          "0": 0.0,
+          "2": 3.991
+        }
+      }
+    },
+    "HSR0040-Body-004": {
+      "right": {
+        "aperture_area_in_rest_plane_model_mm2": {
+          "-2": 24.29079,
+          "0": 25.22771,
+          "2": 26.19899
+        },
+        "change_percent": {
+          "-2": -3.714,
+          "0": 0.0,
+          "2": 3.85
+        }
+      },
+      "left": {
+        "aperture_area_in_rest_plane_model_mm2": {
+          "-2": 25.31367,
+          "0": 26.64457,
+          "2": 27.99526
+        },
+        "change_percent": {
+          "-2": -4.995,
+          "0": 0.0,
+          "2": 5.069
+        }
+      }
+    }
+  }
+}

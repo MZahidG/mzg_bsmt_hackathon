@@ -1,0 +1,331 @@
+{
+  "selection": "From the five London neutral archives, intersect available subject IDs, exclude development IDs 001, 083, 173, sort by SHA-256 of 'rhinova-1.3-heldout|'+ID and take the first five before image inspection. No changes were fitted to these participants.",
+  "protocol": "Three required photos, auto and 2048 atlas. Both full-profile images excluded from reconstruction. Orthographic profile registered by scale/roll/translation using non-nasal forehead, lip and chin rows. Compare horizontal nasal contour in common source rows with a separately registered canonical control. These are photo pixels, not 3D distances. Mesh topology checked after welding duplicated UV boundaries.",
+  "rows": [
+    {
+      "subject": "120",
+      "mesh": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 5703902.652057525,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "profiles": [
+        {
+          "slot": "left90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": -1,
+            "non_nasal_anchor_samples": 151,
+            "nasal_samples": 73,
+            "segmented_face_height_px": 639.1,
+            "alignment_median_abs_x_px": 2.8,
+            "scale_px_per_model_mm": 2.911,
+            "roll_deg": 4.24,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 34.94,
+            "nasal_p95_abs_x_px": 50.62,
+            "nasal_mean_signed_x_px": 29.49,
+            "nasal_median_percent_of_segmented_face_height": 5.47
+          },
+          "same_source_rows": {
+            "source_scanlines": 109,
+            "y_start": 622,
+            "y_end": 730,
+            "fitted_median_abs_x_px": 41.61,
+            "template_median_abs_x_px": 27.85
+          }
+        },
+        {
+          "slot": "right90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": 1,
+            "non_nasal_anchor_samples": 151,
+            "nasal_samples": 73,
+            "segmented_face_height_px": 643.4,
+            "alignment_median_abs_x_px": 7.6,
+            "scale_px_per_model_mm": 3.838,
+            "roll_deg": 6.93,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 25.44,
+            "nasal_p95_abs_x_px": 40.58,
+            "nasal_mean_signed_x_px": 13.94,
+            "nasal_median_percent_of_segmented_face_height": 3.95
+          },
+          "same_source_rows": {
+            "source_scanlines": 138,
+            "y_start": 626,
+            "y_end": 763,
+            "fitted_median_abs_x_px": 31.38,
+            "template_median_abs_x_px": 28.19
+          }
+        }
+      ]
+    },
+    {
+      "subject": "026",
+      "mesh": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 6112202.349800966,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "profiles": [
+        {
+          "slot": "left90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": -1,
+            "non_nasal_anchor_samples": 151,
+            "nasal_samples": 73,
+            "segmented_face_height_px": 611.7,
+            "alignment_median_abs_x_px": 3.26,
+            "scale_px_per_model_mm": 2.612,
+            "roll_deg": 8.31,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 11.21,
+            "nasal_p95_abs_x_px": 15.81,
+            "nasal_mean_signed_x_px": 6.64,
+            "nasal_median_percent_of_segmented_face_height": 1.83
+          },
+          "same_source_rows": {
+            "source_scanlines": 127,
+            "y_start": 646,
+            "y_end": 772,
+            "fitted_median_abs_x_px": 11.12,
+            "template_median_abs_x_px": 22.11
+          }
+        },
+        {
+          "slot": "right90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": 1,
+            "non_nasal_anchor_samples": 151,
+            "nasal_samples": 73,
+            "segmented_face_height_px": 516.8,
+            "alignment_median_abs_x_px": 2.77,
+            "scale_px_per_model_mm": 2.538,
+            "roll_deg": 8.16,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 15.8,
+            "nasal_p95_abs_x_px": 20.66,
+            "nasal_mean_signed_x_px": 11.29,
+            "nasal_median_percent_of_segmented_face_height": 3.06
+          },
+          "same_source_rows": {
+            "source_scanlines": 121,
+            "y_start": 642,
+            "y_end": 762,
+            "fitted_median_abs_x_px": 16.04,
+            "template_median_abs_x_px": 24.95
+          }
+        }
+      ]
+    },
+    {
+      "subject": "115",
+      "mesh": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 6852914.784267154,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "profiles": [
+        {
+          "slot": "left90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": -1,
+            "non_nasal_anchor_samples": 152,
+            "nasal_samples": 73,
+            "segmented_face_height_px": 615.9,
+            "alignment_median_abs_x_px": 3.58,
+            "scale_px_per_model_mm": 3.277,
+            "roll_deg": -4.63,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 16.26,
+            "nasal_p95_abs_x_px": 34.79,
+            "nasal_mean_signed_x_px": -0.61,
+            "nasal_median_percent_of_segmented_face_height": 2.64
+          },
+          "same_source_rows": {
+            "source_scanlines": 146,
+            "y_start": 593,
+            "y_end": 738,
+            "fitted_median_abs_x_px": 15.64,
+            "template_median_abs_x_px": 23.36
+          }
+        },
+        {
+          "slot": "right90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": 1,
+            "non_nasal_anchor_samples": 152,
+            "nasal_samples": 73,
+            "segmented_face_height_px": 615.9,
+            "alignment_median_abs_x_px": 3.28,
+            "scale_px_per_model_mm": 3.157,
+            "roll_deg": -5.97,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 10.07,
+            "nasal_p95_abs_x_px": 31.97,
+            "nasal_mean_signed_x_px": -3.25,
+            "nasal_median_percent_of_segmented_face_height": 1.63
+          },
+          "same_source_rows": {
+            "source_scanlines": 107,
+            "y_start": 629,
+            "y_end": 735,
+            "fitted_median_abs_x_px": 10.66,
+            "template_median_abs_x_px": 7.59
+          }
+        }
+      ]
+    },
+    {
+      "subject": "037",
+      "mesh": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 5295216.07574567,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "profiles": [
+        {
+          "slot": "left90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": -1,
+            "non_nasal_anchor_samples": 152,
+            "nasal_samples": 72,
+            "segmented_face_height_px": 710.9,
+            "alignment_median_abs_x_px": 1.84,
+            "scale_px_per_model_mm": 3.336,
+            "roll_deg": -2.41,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 11.6,
+            "nasal_p95_abs_x_px": 13.82,
+            "nasal_mean_signed_x_px": 6.71,
+            "nasal_median_percent_of_segmented_face_height": 1.63
+          },
+          "same_source_rows": {
+            "source_scanlines": 150,
+            "y_start": 537,
+            "y_end": 686,
+            "fitted_median_abs_x_px": 11.62,
+            "template_median_abs_x_px": 20.59
+          }
+        },
+        {
+          "slot": "right90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": 1,
+            "non_nasal_anchor_samples": 152,
+            "nasal_samples": 72,
+            "segmented_face_height_px": 725.6,
+            "alignment_median_abs_x_px": 2.09,
+            "scale_px_per_model_mm": 3.691,
+            "roll_deg": 0.46,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 25.42,
+            "nasal_p95_abs_x_px": 31.98,
+            "nasal_mean_signed_x_px": 11.47,
+            "nasal_median_percent_of_segmented_face_height": 3.5
+          },
+          "same_source_rows": {
+            "source_scanlines": 147,
+            "y_start": 558,
+            "y_end": 704,
+            "fitted_median_abs_x_px": 26.16,
+            "template_median_abs_x_px": 27.78
+          }
+        }
+      ]
+    },
+    {
+      "subject": "041",
+      "mesh": {
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "degenerate_triangles": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 6041976.423893832,
+        "valid_uv": true,
+        "self_intersecting_pairs": 0,
+        "first_intersections": []
+      },
+      "profiles": [
+        {
+          "slot": "left90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": -1,
+            "non_nasal_anchor_samples": 153,
+            "nasal_samples": 71,
+            "segmented_face_height_px": 603.3,
+            "alignment_median_abs_x_px": 3.13,
+            "scale_px_per_model_mm": 3.158,
+            "roll_deg": -5.46,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 27.04,
+            "nasal_p95_abs_x_px": 28.67,
+            "nasal_mean_signed_x_px": -22.08,
+            "nasal_median_percent_of_segmented_face_height": 4.48
+          },
+          "same_source_rows": {
+            "source_scanlines": 140,
+            "y_start": 583,
+            "y_end": 722,
+            "fitted_median_abs_x_px": 27.01,
+            "template_median_abs_x_px": 11.68
+          }
+        },
+        {
+          "slot": "right90",
+          "surface": {
+            "pose_fit": "fixed orthographic profile + four-parameter 2D similarity",
+            "signed_orientation": 1,
+            "non_nasal_anchor_samples": 153,
+            "nasal_samples": 71,
+            "segmented_face_height_px": 641.2,
+            "alignment_median_abs_x_px": 3.01,
+            "scale_px_per_model_mm": 3.185,
+            "roll_deg": -6.22,
+            "scoreable": true,
+            "nasal_median_abs_x_px": 33.84,
+            "nasal_p95_abs_x_px": 36.47,
+            "nasal_mean_signed_x_px": -24.65,
+            "nasal_median_percent_of_segmented_face_height": 5.28
+          },
+          "same_source_rows": {
+            "source_scanlines": 141,
+            "y_start": 595,
+            "y_end": 735,
+            "fitted_median_abs_x_px": 33.17,
+            "template_median_abs_x_px": 14.74
+          }
+        }
+      ]
+    }
+  ]
+}
